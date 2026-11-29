@@ -47,6 +47,7 @@ proxy-groups:
   - 故障转移
   - ✅ 🇹🇼 台湾2
   - ✅ 🇹🇼 台湾3
+  - ✅ 🇭🇰 香港2
   - ✅ 🇹🇼 台湾
   - ✅ 🇦🇺AU_3|3.4MB/s|YT-AU|GPT⁺-AU|GM-AU
   - ✅ 🇸🇬SG_6|5.1MB/s|TK-SG|YT-SG|GPT⁺-JP|GM-SG
@@ -101,13 +102,12 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #6'
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #3'
   - ✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA
-  - ✅ 🇷🇸_塞尔维亚
   - ✅ 🇷🇺_俄罗斯 (12)
   - ✅ 🇷🇺_俄罗斯 (18)
   - ✅ 🇳🇱 荷兰 | NLD
-  - ✅ CA加拿大(mibei77.com 米贝节点分享)
   - '✅ 🇩🇪 德国 | DEU #1'
   - '✅ 🇳🇱 荷兰 | NLD #3'
+  - ✅ RU俄罗斯(mibei77.com 米贝节点分享) (14)
   - ✅ 🇩🇪 德国 | DEU_8
   - ✅ 🇮🇷_伊朗
 - name: 自动选择
@@ -115,6 +115,7 @@ proxy-groups:
   proxies:
   - ✅ 🇹🇼 台湾2
   - ✅ 🇹🇼 台湾3
+  - ✅ 🇭🇰 香港2
   - ✅ 🇹🇼 台湾
   - ✅ 🇦🇺AU_3|3.4MB/s|YT-AU|GPT⁺-AU|GM-AU
   - ✅ 🇸🇬SG_6|5.1MB/s|TK-SG|YT-SG|GPT⁺-JP|GM-SG
@@ -169,13 +170,12 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #6'
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #3'
   - ✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA
-  - ✅ 🇷🇸_塞尔维亚
   - ✅ 🇷🇺_俄罗斯 (12)
   - ✅ 🇷🇺_俄罗斯 (18)
   - ✅ 🇳🇱 荷兰 | NLD
-  - ✅ CA加拿大(mibei77.com 米贝节点分享)
   - '✅ 🇩🇪 德国 | DEU #1'
   - '✅ 🇳🇱 荷兰 | NLD #3'
+  - ✅ RU俄罗斯(mibei77.com 米贝节点分享) (14)
   - ✅ 🇩🇪 德国 | DEU_8
   - ✅ 🇮🇷_伊朗
   url: http://www.gstatic.com/generate_204
@@ -185,6 +185,7 @@ proxy-groups:
   proxies:
   - ✅ 🇹🇼 台湾2
   - ✅ 🇹🇼 台湾3
+  - ✅ 🇭🇰 香港2
   - ✅ 🇹🇼 台湾
   - ✅ 🇦🇺AU_3|3.4MB/s|YT-AU|GPT⁺-AU|GM-AU
   - ✅ 🇸🇬SG_6|5.1MB/s|TK-SG|YT-SG|GPT⁺-JP|GM-SG
@@ -239,13 +240,12 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #6'
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #3'
   - ✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA
-  - ✅ 🇷🇸_塞尔维亚
   - ✅ 🇷🇺_俄罗斯 (12)
   - ✅ 🇷🇺_俄罗斯 (18)
   - ✅ 🇳🇱 荷兰 | NLD
-  - ✅ CA加拿大(mibei77.com 米贝节点分享)
   - '✅ 🇩🇪 德国 | DEU #1'
   - '✅ 🇳🇱 荷兰 | NLD #3'
+  - ✅ RU俄罗斯(mibei77.com 米贝节点分享) (14)
   - ✅ 🇩🇪 德国 | DEU_8
   - ✅ 🇮🇷_伊朗
   url: http://www.gstatic.com/generate_204
@@ -785,6 +785,15 @@ proxies:
   udp: true
   sni: px.ads.linkedin.com
   skip-cert-verify: true
+- name: ✅ 🇭🇰 香港2
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 2902c46c8493
+  client-fingerprint: chrome
+  udp: true
+  sni: docs.microsoft.com
+  skip-cert-verify: true
 - name: ✅ 🇹🇼 台湾
   server: rtifgjdr.df6h451rh.xin
   port: 443
@@ -1179,22 +1188,6 @@ proxies:
   security_scheme: aead
   proto: ss
   peer: 202.50.253.99
-- name: ✅ 🇷🇸_塞尔维亚
-  type: trojan
-  server: 178.208.86.182
-  port: 443
-  password: f426d3c9-fb43-43c0-868b-898dfa451a74
-  tls: true
-  network: ws
-  sni: likejennie.pages.dev
-  skip-cert-verify: true
-  ws-opts:
-    path: /
-    headers:
-      Host: likejennie.pages.dev
-  security_scheme: tls
-  proto: trojan
-  peer: likejennie.pages.dev
 - name: ✅ 🇷🇺_俄罗斯 (12)
   type: vless
   server: 136.148.83.70
@@ -1233,22 +1226,6 @@ proxies:
   security_scheme: none
   proto: vless
   peer: 160.5.217.204
-- type: vless
-  name: ✅ CA加拿大(mibei77.com 米贝节点分享)
-  server: 172.64.149.88
-  port: 443
-  uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
-  udp: true
-  tls: true
-  servername: top-e4s.pages.dev
-  sni: top-e4s.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: unsafe
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: top-e4s.pages.dev
 - name: '✅ 🇩🇪 德国 | DEU #1'
   type: vless
   server: 196.198.111.166
@@ -1275,6 +1252,21 @@ proxies:
   security_scheme: tls
   proto: vless
   peer: api-v2-6b09ce88.vmagnum.win
+- type: vless
+  name: ✅ RU俄罗斯(mibei77.com 米贝节点分享) (14)
+  server: xinnusvpn.duckdns.org
+  port: 8443
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  udp: true
+  tls: true
+  servername: xinnusvpn.duckdns.org
+  sni: xinnusvpn.duckdns.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /wsnl
+    headers:
+      Host: xinnusvpn.duckdns.org
 - name: ✅ 🇩🇪 德国 | DEU_8
   type: vmess
   server: 109.94.164.74
