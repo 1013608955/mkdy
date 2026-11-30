@@ -1,5 +1,5 @@
 # Auto-merged verified subscription (mkdy) — 中国出口验证通过节点
-# verified=71
+# verified=70
 mode: rule
 log-level: info
 mixed-port: 7890
@@ -46,7 +46,6 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - ✅ 🇹🇼 台湾2
-  - ✅ 🇭🇰 香港2
   - ✅ 🇦🇺AU_2|3.0MB/s|YT-AU|GPT⁺|GM-AU
   - ✅ 🇦🇺AU_1|2.7MB/s|YT-AU|GPT⁺-AU|GM-AU
   - ✅ 🇸🇬SG_6|5.1MB/s|TK-SG|YT-SG|GPT⁺-JP|GM-SG
@@ -111,16 +110,15 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #6'
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #3'
   - ✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA
-  - ✅ US美国(mibei77.com 米贝节点分享) (6)
-  - ✅ 🇺🇸_美国 (4)
+  - ✅ 🇨🇳 CN_192
   - ✅ 🇷🇺_俄罗斯 (26)
   - ✅ 🇷🇺_俄罗斯 (27)
+  - ✅ 🇩🇪 德国 | DEU_2
   - ✅ 🇳🇱 荷兰 | NLD_3
 - name: 自动选择
   type: url-test
   proxies:
   - ✅ 🇹🇼 台湾2
-  - ✅ 🇭🇰 香港2
   - ✅ 🇦🇺AU_2|3.0MB/s|YT-AU|GPT⁺|GM-AU
   - ✅ 🇦🇺AU_1|2.7MB/s|YT-AU|GPT⁺-AU|GM-AU
   - ✅ 🇸🇬SG_6|5.1MB/s|TK-SG|YT-SG|GPT⁺-JP|GM-SG
@@ -185,10 +183,10 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #6'
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #3'
   - ✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA
-  - ✅ US美国(mibei77.com 米贝节点分享) (6)
-  - ✅ 🇺🇸_美国 (4)
+  - ✅ 🇨🇳 CN_192
   - ✅ 🇷🇺_俄罗斯 (26)
   - ✅ 🇷🇺_俄罗斯 (27)
+  - ✅ 🇩🇪 德国 | DEU_2
   - ✅ 🇳🇱 荷兰 | NLD_3
   url: http://www.gstatic.com/generate_204
   interval: 86400
@@ -196,7 +194,6 @@ proxy-groups:
   type: fallback
   proxies:
   - ✅ 🇹🇼 台湾2
-  - ✅ 🇭🇰 香港2
   - ✅ 🇦🇺AU_2|3.0MB/s|YT-AU|GPT⁺|GM-AU
   - ✅ 🇦🇺AU_1|2.7MB/s|YT-AU|GPT⁺-AU|GM-AU
   - ✅ 🇸🇬SG_6|5.1MB/s|TK-SG|YT-SG|GPT⁺-JP|GM-SG
@@ -261,10 +258,10 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #6'
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #3'
   - ✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA
-  - ✅ US美国(mibei77.com 米贝节点分享) (6)
-  - ✅ 🇺🇸_美国 (4)
+  - ✅ 🇨🇳 CN_192
   - ✅ 🇷🇺_俄罗斯 (26)
   - ✅ 🇷🇺_俄罗斯 (27)
+  - ✅ 🇩🇪 德国 | DEU_2
   - ✅ 🇳🇱 荷兰 | NLD_3
   url: http://www.gstatic.com/generate_204
   interval: 7200
@@ -795,15 +792,6 @@ proxies:
   udp: true
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: ✅ 🇭🇰 香港2
-  server: ibsdsf.df6h451rh.xin
-  port: 443
-  type: anytls
-  password: 2902c46c8493
-  client-fingerprint: chrome
-  udp: true
-  sni: docs.microsoft.com
-  skip-cert-verify: true
 - name: ✅ 🇦🇺AU_2|3.0MB/s|YT-AU|GPT⁺|GM-AU
   port: 443
   server: 103.1.213.210
@@ -1254,38 +1242,18 @@ proxies:
   security_scheme: aead
   proto: ss
   peer: 202.50.253.99
-- type: vless
-  name: ✅ US美国(mibei77.com 米贝节点分享) (6)
-  server: 104.26.14.111
-  port: 443
-  uuid: 30610baf-4645-4c7b-9a22-0d0a0a79eab5
-  udp: true
+- name: ✅ 🇨🇳 CN_192
+  type: trojan
+  server: sclass-01.catcat321.com
+  port: 20172
+  password: 2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8
   tls: true
-  servername: mao.kipfelmao.de5.net
-  sni: mao.kipfelmao.de5.net
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /api/v1/guests/profiles/5de14443985f/
-    headers:
-      Host: mao.kipfelmao.de5.net
-- name: ✅ 🇺🇸_美国 (4)
-  type: vless
-  server: 108.158.198.2
-  port: 443
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
-  tls: true
-  network: ws
-  sni: dkfsoyk9ju2as.cloudfront.net
-  servername: dkfsoyk9ju2as.cloudfront.net
-  ws-opts:
-    path: /
-    headers:
-      Host: dkfsoyk9ju2as.cloudfront.net
+  network: tcp
+  sni: hk.catxstar.com
+  skip-cert-verify: true
   security_scheme: tls
-  proto: vless
-  peer: dkfsoyk9ju2as.cloudfront.net
+  proto: trojan
+  peer: hk.catxstar.com
 - name: ✅ 🇷🇺_俄罗斯 (26)
   type: vless
   server: 136.148.83.70
@@ -1310,6 +1278,22 @@ proxies:
   security_scheme: tls
   proto: vless
   peer: wccfu-ru-79dc.my-fade.cloud
+- name: ✅ 🇩🇪 德国 | DEU_2
+  type: vless
+  server: foliose.merlano.monster
+  port: 443
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  network: ws
+  sni: bookcloth.merlano.monster
+  servername: bookcloth.merlano.monster
+  ws-opts:
+    path: /api/de2/stream
+    headers:
+      Host: foliose.merlano.monster
+  security_scheme: tls
+  proto: vless
+  peer: bookcloth.merlano.monster
 - name: ✅ 🇳🇱 荷兰 | NLD_3
   type: vless
   server: nl.alpheratzz.org
