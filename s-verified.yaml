@@ -1,5 +1,5 @@
 # Auto-merged verified subscription (mkdy) — 中国出口验证通过节点
-# verified=70
+# verified=69
 mode: rule
 log-level: info
 mixed-port: 7890
@@ -113,7 +113,6 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #3'
   - ✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA
   - '✅ 🇳🇱 荷兰 | NLD #3'
-  - ✅ 俄罗斯 (23)
   - ✅ 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
 - name: 自动选择
   type: url-test
@@ -186,7 +185,6 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #3'
   - ✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA
   - '✅ 🇳🇱 荷兰 | NLD #3'
-  - ✅ 俄罗斯 (23)
   - ✅ 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
   url: http://www.gstatic.com/generate_204
   interval: 86400
@@ -261,7 +259,6 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #3'
   - ✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA
   - '✅ 🇳🇱 荷兰 | NLD #3'
-  - ✅ 俄罗斯 (23)
   - ✅ 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
   url: http://www.gstatic.com/generate_204
   interval: 7200
@@ -1271,19 +1268,6 @@ proxies:
   security_scheme: tls
   proto: vless
   peer: api-v1-6b09ce88.vmagnum.win
-- name: ✅ 俄罗斯 (23)
-  type: vless
-  server: one.alpheratzz.org
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  flow: xtls-rprx-vision
-  tls: true
-  network: tcp
-  sni: usr-6b09ce88-api-v3.alcors.net
-  servername: usr-6b09ce88-api-v3.alcors.net
-  security_scheme: tls
-  proto: vless
-  peer: usr-6b09ce88-api-v3.alcors.net
 - name: ✅ 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
   type: vmess
   server: 188.114.99.137
