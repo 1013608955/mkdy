@@ -1,5 +1,5 @@
 # Auto-merged verified subscription (mkdy) — 中国出口验证通过节点
-# verified=58
+# verified=57
 mode: rule
 log-level: info
 mixed-port: 7890
@@ -87,7 +87,6 @@ proxy-groups:
   - ✅ 🇱🇻LV_2|2.8MB/s|TK-LV|YT-US|GPT⁺-LV
   - ✅ ❓Other_21|2.0MB/s|TK-DE|GPT⁺-DE|GM-DE
   - ✅ ❓Other_37|2.2MB/s|TK-EE|GPT⁺-EE
-  - ✅ 美国 (56)
   - ✅ [ermaozi/get_subscribe]🇮🇹IT_9|2.7MB/s
   - ✅ 意大利2|@ripaojiedian
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #5'
@@ -99,8 +98,8 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #3'
   - ✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA
   - '✅ 🇪🇪 爱沙尼亚 | EST #2'
+  - ✅ 意大利(mibei77.com 米贝节点分享) (8)
   - '✅ 🇳🇱[www.v2nodes.com] vless-NL-1... #4'
-  - ✅ 俄罗斯 (23)
   - ✅ 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
   - ✅ 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
 - name: 自动选择
@@ -148,7 +147,6 @@ proxy-groups:
   - ✅ 🇱🇻LV_2|2.8MB/s|TK-LV|YT-US|GPT⁺-LV
   - ✅ ❓Other_21|2.0MB/s|TK-DE|GPT⁺-DE|GM-DE
   - ✅ ❓Other_37|2.2MB/s|TK-EE|GPT⁺-EE
-  - ✅ 美国 (56)
   - ✅ [ermaozi/get_subscribe]🇮🇹IT_9|2.7MB/s
   - ✅ 意大利2|@ripaojiedian
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #5'
@@ -160,8 +158,8 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #3'
   - ✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA
   - '✅ 🇪🇪 爱沙尼亚 | EST #2'
+  - ✅ 意大利(mibei77.com 米贝节点分享) (8)
   - '✅ 🇳🇱[www.v2nodes.com] vless-NL-1... #4'
-  - ✅ 俄罗斯 (23)
   - ✅ 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
   - ✅ 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
   url: http://www.gstatic.com/generate_204
@@ -211,7 +209,6 @@ proxy-groups:
   - ✅ 🇱🇻LV_2|2.8MB/s|TK-LV|YT-US|GPT⁺-LV
   - ✅ ❓Other_21|2.0MB/s|TK-DE|GPT⁺-DE|GM-DE
   - ✅ ❓Other_37|2.2MB/s|TK-EE|GPT⁺-EE
-  - ✅ 美国 (56)
   - ✅ [ermaozi/get_subscribe]🇮🇹IT_9|2.7MB/s
   - ✅ 意大利2|@ripaojiedian
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #5'
@@ -223,8 +220,8 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #3'
   - ✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA
   - '✅ 🇪🇪 爱沙尼亚 | EST #2'
+  - ✅ 意大利(mibei77.com 米贝节点分享) (8)
   - '✅ 🇳🇱[www.v2nodes.com] vless-NL-1... #4'
-  - ✅ 俄罗斯 (23)
   - ✅ 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
   - ✅ 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
   url: http://www.gstatic.com/generate_204
@@ -1034,17 +1031,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- name: ✅ 美国 (56)
-  type: hysteria2
-  server: starlink-ft.251313.xyz
-  port: 443
-  password: https://xship.2fa.cat
-  sni: xship.top
-  skip-cert-verify: true
-  tls: true
-  security_scheme: tls
-  proto: hysteria2
-  peer: xship.top
 - name: ✅ [ermaozi/get_subscribe]🇮🇹IT_9|2.7MB/s
   type: ss
   server: 202.50.253.18
@@ -1148,6 +1134,22 @@ proxies:
   security_scheme: tls
   proto: vless
   peer: usr-6b09ce88-api-v3.alcors.net
+- type: vless
+  name: ✅ 意大利(mibei77.com 米贝节点分享) (8)
+  server: 43.170.8.95
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  sni: jp3.yohototo.top
+  skip-cert-verify: false
+  client-fingerprint: unsafe
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 - name: '✅ 🇳🇱[www.v2nodes.com] vless-NL-1... #4'
   type: vless
   server: nl.alpheratzz.org
@@ -1161,19 +1163,6 @@ proxies:
   security_scheme: tls
   proto: vless
   peer: api-v1-6b09ce88.vmagnum.win
-- name: ✅ 俄罗斯 (23)
-  type: vless
-  server: one.alpheratzz.org
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  flow: xtls-rprx-vision
-  tls: true
-  network: tcp
-  sni: usr-6b09ce88-api-v3.alcors.net
-  servername: usr-6b09ce88-api-v3.alcors.net
-  security_scheme: tls
-  proto: vless
-  peer: usr-6b09ce88-api-v3.alcors.net
 - name: ✅ 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
   type: vmess
   server: 172.67.190.164
