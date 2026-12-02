@@ -1,5 +1,5 @@
 # Auto-merged verified subscription (mkdy) — 中国出口验证通过节点
-# verified=53
+# verified=51
 mode: rule
 log-level: info
 mixed-port: 7890
@@ -92,11 +92,9 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #6'
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #3'
   - ✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA
-  - '✅ 🇨🇿 捷克 | CZE #3'
-  - ✅ F法国(mibei77.com 米贝节点分享)
+  - '✅ 🇳🇱[www.v2nodes.com] vless-NL-1... #4'
   - ✅ 🇺🇸_US_美国_IPV4 (9)
   - ✅ @DeltaKroneckerGithub_3021_IPV4
-  - ✅ 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
   - ✅ 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
 - name: 自动选择
   type: url-test
@@ -148,11 +146,9 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #6'
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #3'
   - ✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA
-  - '✅ 🇨🇿 捷克 | CZE #3'
-  - ✅ F法国(mibei77.com 米贝节点分享)
+  - '✅ 🇳🇱[www.v2nodes.com] vless-NL-1... #4'
   - ✅ 🇺🇸_US_美国_IPV4 (9)
   - ✅ @DeltaKroneckerGithub_3021_IPV4
-  - ✅ 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
   - ✅ 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
   url: http://www.gstatic.com/generate_204
   interval: 86400
@@ -206,11 +202,9 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #6'
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #3'
   - ✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA
-  - '✅ 🇨🇿 捷克 | CZE #3'
-  - ✅ F法国(mibei77.com 米贝节点分享)
+  - '✅ 🇳🇱[www.v2nodes.com] vless-NL-1... #4'
   - ✅ 🇺🇸_US_美国_IPV4 (9)
   - ✅ @DeltaKroneckerGithub_3021_IPV4
-  - ✅ 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
   - ✅ 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
   url: http://www.gstatic.com/generate_204
   interval: 7200
@@ -1085,34 +1079,19 @@ proxies:
   security_scheme: aead
   proto: ss
   peer: 202.50.253.99
-- name: '✅ 🇨🇿 捷克 | CZE #3'
+- name: '✅ 🇳🇱[www.v2nodes.com] vless-NL-1... #4'
   type: vless
-  server: 91.199.147.41
-  port: 443
-  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
+  server: nl.alpheratzz.org
+  port: 8443
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  flow: xtls-rprx-vision
   tls: true
-  network: ws
-  sni: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
-  servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
-  ws-opts:
-    path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chromefp=chrome
-    headers:
-      Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+  network: tcp
+  sni: api-v1-6b09ce88.vmagnum.win
+  servername: api-v1-6b09ce88.vmagnum.win
   security_scheme: tls
   proto: vless
-  peer: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
-- name: ✅ F法国(mibei77.com 米贝节点分享)
-  type: vless
-  server: elsa.netvia.ir
-  port: 2053
-  uuid: a3174fd7-cc06-4134-80ee-ebd585ca4739
-  tls: true
-  network: xhttp
-  sni: neo.netvia.ir
-  servername: neo.netvia.ir
-  security_scheme: tls
-  proto: vless
-  peer: neo.netvia.ir
+  peer: api-v1-6b09ce88.vmagnum.win
 - name: ✅ 🇺🇸_US_美国_IPV4 (9)
   type: vmess
   server: 104.18.42.163
@@ -1134,24 +1113,6 @@ proxies:
 - name: ✅ @DeltaKroneckerGithub_3021_IPV4
   type: vmess
   server: 172.64.145.93
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-  servername: guanwang.awsno.com
-  security_scheme: tls
-  sni: guanwang.awsno.com
-  proto: vmess
-  peer: guanwang.awsno.com
-- name: ✅ 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-  type: vmess
-  server: 172.67.190.164
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   alterId: 0
