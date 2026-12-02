@@ -1,5 +1,5 @@
 # Auto-merged verified subscription (mkdy) — 中国出口验证通过节点
-# verified=44
+# verified=42
 mode: rule
 log-level: info
 mixed-port: 7890
@@ -85,8 +85,6 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #6'
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #3'
   - ✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA
-  - ✅ 🇸🇨_塞舌尔 (5)
-  - ✅ 🇷🇺_俄罗斯 (4)_2
   - ✅ @DeltaKroneckerGithub_3021_IPV4
   - ✅ 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
 - name: 自动选择
@@ -132,8 +130,6 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #6'
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #3'
   - ✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA
-  - ✅ 🇸🇨_塞舌尔 (5)
-  - ✅ 🇷🇺_俄罗斯 (4)_2
   - ✅ @DeltaKroneckerGithub_3021_IPV4
   - ✅ 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
   url: http://www.gstatic.com/generate_204
@@ -181,8 +177,6 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #6'
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #3'
   - ✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA
-  - ✅ 🇸🇨_塞舌尔 (5)
-  - ✅ 🇷🇺_俄罗斯 (4)_2
   - ✅ @DeltaKroneckerGithub_3021_IPV4
   - ✅ 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
   url: http://www.gstatic.com/generate_204
@@ -1002,32 +996,6 @@ proxies:
   security_scheme: aead
   proto: ss
   peer: 202.50.253.99
-- name: ✅ 🇸🇨_塞舌尔 (5)
-  type: vless
-  server: nl.alpheratzz.org
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  flow: xtls-rprx-vision
-  tls: true
-  network: tcp
-  sni: api-v1-6b09ce88.vmagnum.win
-  servername: api-v1-6b09ce88.vmagnum.win
-  security_scheme: tls
-  proto: vless
-  peer: api-v1-6b09ce88.vmagnum.win
-- name: ✅ 🇷🇺_俄罗斯 (4)_2
-  type: vless
-  server: one.alpheratzz.org
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  flow: xtls-rprx-vision
-  tls: true
-  network: tcp
-  sni: usr-6b09ce88-api-v3.alcors.net
-  servername: usr-6b09ce88-api-v3.alcors.net
-  security_scheme: tls
-  proto: vless
-  peer: usr-6b09ce88-api-v3.alcors.net
 - name: ✅ @DeltaKroneckerGithub_3021_IPV4
   type: vmess
   server: 172.64.145.93
