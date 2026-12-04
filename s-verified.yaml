@@ -1,5 +1,5 @@
 # Auto-merged verified subscription (mkdy) — 中国出口验证通过节点
-# verified=53
+# verified=56
 mode: rule
 log-level: info
 mixed-port: 7890
@@ -94,9 +94,12 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #6'
   - ✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #1'
-  - ✅ DE德国(mibei77.com 米贝节点分享) (7)
+  - ✅ US美国(mibei77.com 米贝节点分享) (11)
+  - ✅ DE德国(mibei77.com 米贝节点分享) (6)
+  - ✅ US美国(mibei77.com 米贝节点分享) (8)
   - ✅ 🇷🇺_俄罗斯 (9)
-  - ✅ 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  - ✅ 🇸🇨_塞舌尔 (6)
+  - ✅ 🇮🇳 印度 | IND
   - ✅ 🇺🇸 美国 | USA_4
 - name: 自动选择
   type: url-test
@@ -150,9 +153,12 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #6'
   - ✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #1'
-  - ✅ DE德国(mibei77.com 米贝节点分享) (7)
+  - ✅ US美国(mibei77.com 米贝节点分享) (11)
+  - ✅ DE德国(mibei77.com 米贝节点分享) (6)
+  - ✅ US美国(mibei77.com 米贝节点分享) (8)
   - ✅ 🇷🇺_俄罗斯 (9)
-  - ✅ 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  - ✅ 🇸🇨_塞舌尔 (6)
+  - ✅ 🇮🇳 印度 | IND
   - ✅ 🇺🇸 美国 | USA_4
   url: http://www.gstatic.com/generate_204
   interval: 86400
@@ -208,9 +214,12 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #6'
   - ✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #1'
-  - ✅ DE德国(mibei77.com 米贝节点分享) (7)
+  - ✅ US美国(mibei77.com 米贝节点分享) (11)
+  - ✅ DE德国(mibei77.com 米贝节点分享) (6)
+  - ✅ US美国(mibei77.com 米贝节点分享) (8)
   - ✅ 🇷🇺_俄罗斯 (9)
-  - ✅ 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  - ✅ 🇸🇨_塞舌尔 (6)
+  - ✅ 🇮🇳 印度 | IND
   - ✅ 🇺🇸 美国 | USA_4
   url: http://www.gstatic.com/generate_204
   interval: 7200
@@ -1088,8 +1097,26 @@ proxies:
   proto: ss
   peer: 202.50.253.99
 - type: ss
-  name: ✅ DE德国(mibei77.com 米贝节点分享) (7)
-  server: 47.254.149.216
+  name: ✅ US美国(mibei77.com 米贝节点分享) (11)
+  server: 47.254.143.169
+  port: 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: ✅ DE德国(mibei77.com 米贝节点分享) (6)
+  server: 47.254.149.88
+  port: 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: ✅ US美国(mibei77.com 米贝节点分享) (8)
+  server: 47.254.171.1
   port: 443
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   cipher: 2022-blake3-chacha20-poly1305
@@ -1108,24 +1135,35 @@ proxies:
   security_scheme: tls
   proto: vless
   peer: hhilnutrflfrukmlno.fcloudservices.site
-- name: ✅ 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-  type: vmess
-  server: 188.114.99.137
+- name: ✅ 🇸🇨_塞舌尔 (6)
+  type: vless
+  server: nl.alpheratzz.org
+  port: 8443
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  flow: xtls-rprx-vision
+  tls: true
+  network: tcp
+  sni: api-v1-6b10251e.vmagnum.win
+  servername: api-v1-6b10251e.vmagnum.win
+  security_scheme: tls
+  proto: vless
+  peer: api-v1-6b10251e.vmagnum.win
+- name: ✅ 🇮🇳 印度 | IND
+  type: vless
+  server: wallweb1.shipzo.tech
   port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
+  uuid: 4735a740-a86d-428d-aeee-95e2e14c238d
   tls: true
   network: ws
+  sni: wallweb1.shipzo.tech
+  servername: wallweb1.shipzo.tech
   ws-opts:
-    path: /hls/cctv5phd.m3u8
+    path: /vless
     headers:
-      Host: guanwang.awsno.com
-  servername: guanwang.awsno.com
+      Host: wallweb1.shipzo.tech
   security_scheme: tls
-  sni: guanwang.awsno.com
-  proto: vmess
-  peer: guanwang.awsno.com
+  proto: vless
+  peer: wallweb1.shipzo.tech
 - name: ✅ 🇺🇸 美国 | USA_4
   type: vmess
   server: 43.173.67.42
