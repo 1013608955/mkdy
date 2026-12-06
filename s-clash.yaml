@@ -1,6 +1,6 @@
 # Auto-merged subscription (mkdy) — full Clash config with rules
 # sources: s.txt, s1.txt, s2.txt + s2-clash-1.yaml, s2-clash-2.yaml, s2-clash-3.yaml, s2-clash-4.yaml, s2-clash-5.yaml, s2-clash-6.yaml
-# raw=998 unique=775 groups=3 rules=516
+# raw=1014 unique=790 groups=3 rules=516
 mode: rule
 log-level: info
 mixed-port: 7890
@@ -80,7 +80,7 @@ proxy-groups:
   - ✅ ❓Other_28|2.9MB/s|TK-NL|GPT⁺-NL|GM-NL
   - ✅ ❓Other_38|1.8MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - ✅ ❓Other_17|1.6MB/s|TK-CH|GPT⁺-CH|GM-CH
-  - ✅ ❓Other_31|2.4MB/s|GPT⁺-SG|GM-GB
+  - ❓Other_31|2.4MB/s|GPT⁺-SG|GM-GB
   - 🇨🇦CA_1|2.3MB/s|YT-CA|GPT⁺-CA|GM-CA
   - ❓Other_64|2.2MB/s|YT-CA|GPT⁺-CA|GM-CA
   - ✅ ❓Other_27|1.1MB/s|TK-DE|GPT⁺-DE|GM-DE
@@ -129,7 +129,7 @@ proxy-groups:
   - 🇺🇸US_7|3.5MB/s|YT-US|GPT⁺-US|GM-US
   - 🇺🇸US_6|5.0MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - ✅ ❓Other_32|2.5MB/s|TK-SE|GPT⁺-SE|GM-SE
-  - 🇸🇬SG_4|3.4MB/s|YT-SG|GPT⁺-JP|GM-SG
+  - ✅ 🇸🇬SG_4|3.4MB/s|YT-SG|GPT⁺-JP|GM-SG
   - 🇸🇬SG_5|4.6MB/s|YT-US|GPT⁺-JP
   - ❓Other_54|2.6MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - ✅ 🇬🇧GB_4|2.3MB/s|TK-GB|GPT⁺-GB|GM-GB
@@ -152,6 +152,7 @@ proxy-groups:
   - 🇯🇵JP_2|477KB/s|YT-JP|GPT⁺|NF|2%
   - 美国|@ripaojiedian
   - 新加坡2|@ripaojiedian
+  - 🇲🇾 马来西亚2
   - FRANKFURT-3-1B
   - FRANKFURT-3-1A
   - FRANKFURT-3-1C
@@ -181,14 +182,20 @@ proxy-groups:
   - 🇧🇷BR_2|758KB/s|YT-RU|GPT⁺|NF|3%
   - 韩国2|@ripaojiedian
   - 🇳🇱NL_2|390KB/s
+  - 🇺🇸 美国2
+  - 🇰🇷 韩国2
+  - 🇹🇼 台湾7
   - 🇹🇼_台湾 (14)
+  - 🇹🇼 台湾4
   - 🇨🇦CA_1|548KB/s|YT-CA|GPT⁺|NF|12%
   - '@VPsave #6'
+  - 🇹🇼 台湾9
   - '[ermaozi/get_subscribe]🇿🇦[www.v2nodes.com] ss-ZA-1333...'
   - '[peasoft/NoMoreWalls]🇿🇦[www.v2nodes.com] ss-ZA-1336...'
   - 🇹🇭 泰国-BANGKOK-1
   - DE德国(mibei77.com 米贝节点分享) (14)
   - '[peasoft/NoMoreWalls]🇪🇸[www.v2nodes.com] ss-ES-1443...'
+  - 加拿大+V2CROSS.COM
   - 🇰🇷KR_2|1.5MB/s
   - 🇬🇧GB_2|3.4MB/s|TK-GB|YT-GB|GPT⁺-GB|GM-GB
   - CHILE-1B
@@ -226,6 +233,7 @@ proxy-groups:
   - '[peasoft/NoMoreWalls]🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   - '[ermaozi/get_subscribe]🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
   - '[peasoft/NoMoreWalls]🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
+  - ⚡ b2n.ir/v2ray-configs | 979
   - ⚡ b2n.ir/v2ray-configs | 182
   - '[ermaozi/get_subscribe]🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   - '[peasoft/NoMoreWalls]🏳[www.v2nodes.com] ss- #7'
@@ -247,7 +255,7 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #1'
   - '[ermaozi/get_subscribe]🇰🇷[www.v2nodes.com] ss-KR-1624...'
   - 🇮🇹IT_1|1.6MB/s|YT-RO|GPT⁺-IT|GM-RO
-  - 🇳🇱NL_7|4.5MB/s
+  - ✅ 🇳🇱NL_7|4.5MB/s
   - '[peasoft/NoMoreWalls]🏳[www.v2nodes.com] ss- #4'
   - '[ermaozi/get_subscribe]🏳[www.v2nodes.com] ss-'
   - '[ermaozi/get_subscribe]🇺🇸[www.v2nodes.com] ss-US-1616...'
@@ -257,14 +265,13 @@ proxy-groups:
   - ⚡ b2n.ir/v2ray-configs | 256
   - '[ermaozi/get_subscribe]🇫🇷[www.v2nodes.com] ss-FR-1615...'
   - '[peasoft/NoMoreWalls]🇬🇧[www.v2nodes.com] ss-GB-1615...'
-  - '[ermaozi/get_subscribe]🇺🇸[www.v2nodes.com] ss-US-1615... #1'
   - '[peasoft/NoMoreWalls]🇺🇸[www.v2nodes.com] ss-US-1616...'
   - '[peasoft/NoMoreWalls]🏳[www.v2nodes.com] ss- #8'
   - ✅ US美国(mibei77.com 米贝节点分享) (4)
   - ✅ DE德国(mibei77.com 米贝节点分享) (4)
   - ✅ DE德国(mibei77.com 米贝节点分享) (3)
   - US美国(mibei77.com 米贝节点分享) (3)
-  - DE德国(mibei77.com 米贝节点分享) (19)
+  - ✅ DE德国(mibei77.com 米贝节点分享) (19)
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
   - '[peasoft/NoMoreWalls]🇨🇦[www.v2nodes.com] ss-CA-1557...'
   - '[peasoft/NoMoreWalls]🏳[www.v2nodes.com] ss-'
@@ -316,50 +323,51 @@ proxy-groups:
   - 🇫🇷FR_2|302KB/s|GPT⁺|NF
   - ✅ 🇨🇦_加拿大
   - 🇺🇸 美国 | USA 18
-  - 🇺🇸 美国 | USA 15
-  - 🇺🇸 美国 | USA 9
-  - 🇺🇸 美国 | USA 21
+  - ✅ 🇺🇸 美国 | USA 15
+  - ✅ 🇺🇸 美国 | USA 9
+  - ✅ 🇺🇸 美国 | USA 21
   - 🇸🇬 新加坡-SINGAPORE-1-1B
   - 🇫🇷FR_16|261KB/s|GPT
   - 🇭🇰 香港 | HKG 7
-  - 🇺🇸 美国 | USA 7
-  - 🇺🇸 美国 | USA 2
-  - 🇳🇱NL_8|2.8MB/s
-  - 🇬🇧GB_2|1.8MB/s
-  - 🇺🇸 美国 | USA
+  - ✅ 🇺🇸 美国 | USA 7
+  - ✅ 🇺🇸 美国 | USA 2
+  - ✅ 🇳🇱NL_8|2.8MB/s
+  - ✅ 🇬🇧GB_2|1.8MB/s
+  - ✅ 🇺🇸 美国 | USA
   - 🇬🇧 英国 | GBR 2
   - 🇭🇰 香港 | HKG 3
-  - 🇺🇸 美国 | USA_2
+  - 🇺🇸 美国 | USA
   - 🇫🇷FR_13|372KB/s|YT-US|GPT⁺|NF
   - 🇺🇸 美国 | USA 8
   - 🇸🇬_新加坡 (3)
   - 🇭🇰 香港 | HKG 6
-  - 🇲🇾 马来西亚 | MYS 3
+  - ✅ 🇲🇾 马来西亚 | MYS 3
   - '🇺🇸 美国 | USA #3'
   - ✅ US美国(mibei77.com 米贝节点分享) (36)
-  - 🇺🇸 美国 | USA 4
+  - ✅ 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 16
-  - 🇸🇬 新加坡 | SGP 2
-  - 🇲🇾 马来西亚 | MYS_3
+  - ✅ 🇸🇬 新加坡 | SGP 2
+  - 🇲🇾 马来西亚 | MYS_4
+  - 🇺🇸 美国 | USA 12
   - 🇭🇰 香港 | HKG 4
   - 🇫🇮_芬兰 (2)
-  - 🇺🇸 美国 | USA 11
-  - 🇺🇸 美国 | USA_6
+  - ✅ 🇺🇸 美国 | USA 11
+  - 🇺🇸 美国 | USA_5
+  - 🇲🇾 马来西亚 | MYS_3
   - 🇲🇾 马来西亚 | MYS_2
-  - 🇲🇾 马来西亚 | MYS_4
   - 🇫🇷FR_4|299KB/s|GPT⁺|NF
-  - 🇺🇸 美国 | USA 10
-  - 🇲🇾 马来西亚 | MYS 5
-  - 🇺🇸 美国 | USA 22
+  - ✅ 🇺🇸 美国 | USA 10
+  - ✅ 🇲🇾 马来西亚 | MYS 5
+  - ✅ 🇺🇸 美国 | USA 22
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
-  - 🇺🇸 美国 | USA 13
-  - 🇺🇸 美国 | USA_4
-  - 🇲🇾 马来西亚 | MYS 2
+  - ✅ 🇺🇸 美国 | USA 13
+  - 🇺🇸 美国 | USA_2
+  - ✅ 🇲🇾 马来西亚 | MYS 2
   - ⚡ b2n.ir/v2ray-configs | 447
   - 🇲🇾 马来西亚 | MYS
   - 🇬🇧 英国 | GBR 4
   - 🇫🇷FR_17|257KB/s|GPT⁺
-  - 🇲🇾 马来西亚 | MYS 4
+  - ✅ 🇲🇾 马来西亚 | MYS 4
   - 🇬🇧 英国 | GBR
   - 🇺🇸 美国 | USA_3
   - 🇭🇰 香港 | HKG 5
@@ -367,23 +375,22 @@ proxy-groups:
   - 🇸🇬_新加坡 (2)
   - '✅ [peasoft/NoMoreWalls]🇩🇪 德国 | DEU #1'
   - 🇺🇸 美国高速-AI专用-1A
-  - 🇹🇼 🇨🇳 台湾 | TWN
+  - ✅ 🇹🇼 🇨🇳 台湾 | TWN
   - 🇩🇪DE_1|762KB/s
   - US美国(mibei77.com 米贝节点分享) (43)
-  - 🇹🇼 🇨🇳 台湾 | TWN 2
+  - ✅ 🇹🇼 🇨🇳 台湾 | TWN 2
   - US美国(mibei77.com 米贝节点分享) (10)
+  - 🇭🇰 香港
   - ⚡ b2n.ir/v2ray-configs | 95
-  - 🇭🇰 香港1
-  - ✅ US美国(mibei77.com 米贝节点分享) (38)
+  - US美国(mibei77.com 米贝节点分享) (38)
   - US美国(mibei77.com 米贝节点分享) (26)
   - ✅ FR法国(mibei77.com 米贝节点分享) (3)
   - 🇺🇸US_1|354KB/s|YT-US|GPT⁺|NF|20%
   - ✅ US美国(mibei77.com 米贝节点分享) (44)
   - FR法国(mibei77.com 米贝节点分享) (2)
   - 🇳🇱NL_9|1.5MB/s
-  - 🇭🇰 香港
   - US美国(mibei77.com 米贝节点分享) (13)
-  - 🇫🇷 法国 | FRA
+  - ✅ 🇫🇷 法国 | FRA
   - 🇧🇪_比利时 (2)
   - 🇧🇪_比利时
   - 🇧🇪_比利时 (3)
@@ -414,8 +421,9 @@ proxy-groups:
   - 🇵🇱PL_1|1.5MB/s
   - 🇨🇱_智利
   - 新加坡|@ripaojiedian
+  - 🇲🇾 马来西亚
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #9'
-  - ✅ SG新加坡(mibei77.com 米贝节点分享)
+  - SG新加坡(mibei77.com 米贝节点分享)
   - 🇺🇸_美国 (2)
   - 🇷🇺_俄罗斯 (9)
   - 🇷🇺_俄罗斯 (10)
@@ -428,10 +436,11 @@ proxy-groups:
   - 🇺🇸_美国 (15)
   - CA加拿大(mibei77.com 米贝节点分享)
   - RU俄罗斯(mibei77.com 米贝节点分享) (13)
-  - ✅ US美国(mibei77.com 米贝节点分享) (19)
-  - ✅ US美国(mibei77.com 米贝节点分享) (15)
-  - ✅ US美国(mibei77.com 米贝节点分享) (29)
-  - ✅ US美国(mibei77.com 米贝节点分享) (14)
+  - US美国(mibei77.com 米贝节点分享) (19)
+  - US美国(mibei77.com 米贝节点分享) (15)
+  - US美国(mibei77.com 米贝节点分享) (29)
+  - US美国(mibei77.com 米贝节点分享) (14)
+  - 🇸🇬[www.v2nodes.com] vless-SG-2...
   - US美国(mibei77.com 米贝节点分享) (17)
   - 🇷🇺_俄罗斯 (7)
   - 🇷🇺_俄罗斯 (6)
@@ -440,7 +449,7 @@ proxy-groups:
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
   - 🇩🇪[www.v2nodes.com] vless-DE-1...
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
-  - ✅ 🇩🇴_多米尼加共和国
+  - 🇩🇴_多米尼加共和国
   - 🇩🇪_德国 (10)
   - 🇩🇪_德国 (25)
   - DE德国(mibei77.com 米贝节点分享) (13)
@@ -482,10 +491,10 @@ proxy-groups:
   - LOS ANGELES-1C
   - 🇰🇷KR_1|1.1MB/s
   - 🇦🇪_阿拉伯联合酋长国 (25)
-  - ✅ 🇩🇪_德国 (26)
+  - 🇩🇪_德国 (26)
   - ✅ 🇯🇵_日本 (3)
   - 电报群：t.me/vvkj11
-  - 🇺🇸 美国 | USA_5
+  - 🇺🇸 美国 | USA_4
   - 🇸🇬_新加坡 (6)
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #10'
   - 🇩🇪_德国 (4)
@@ -562,7 +571,7 @@ proxy-groups:
   - 🇷🇺_俄罗斯 (11)
   - 塞舌尔(mibei77.com 米贝节点分享) (10)
   - 🇲🇩_摩尔多瓦
-  - ✅ US美国(mibei77.com 米贝节点分享) (39)
+  - US美国(mibei77.com 米贝节点分享) (39)
   - 🇨🇾_塞浦路斯 (3)
   - 🇹🇷_土耳其 (2)
   - '🇸🇪 瑞典 | SWE #1'
@@ -686,7 +695,7 @@ proxy-groups:
   - FV2026-7-7-4A
   - FV2026-7-7-3V
   - 🇩🇪DE_2|3.7MB/s
-  - '🏳[www.v2nodes.com] vless- #1'
+  - '✅ 🏳[www.v2nodes.com] vless- #1'
   - US美国(mibei77.com 米贝节点分享) (23)
   - US美国(mibei77.com 米贝节点分享) (2)
   - 🇺🇸US_6|268KB/s|YT-NL|GPT⁺|0%
@@ -701,7 +710,10 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (40)
   - 🇷🇺RU_1|3.5MB/s
   - 🇯🇵_日本 (4)
+  - 🇰🇷 韩国
+  - 🇹🇼 台湾6
   - 🇹🇼_台湾 (13)
+  - 🇹🇼 台湾1
   - 🇺🇸US_8|259KB/s|YT-US|GPT⁺|NF|0%
   - DE德国(mibei77.com 米贝节点分享) (10)
   - 🇩🇪_德国
@@ -761,14 +773,16 @@ proxy-groups:
   - 10G试用智能线路-1C
   - 10G试用智能线路-1D
   - ✅ US美国(mibei77.com 米贝节点分享) (35)
-  - ✅ 🇸🇮_斯洛文尼亚
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
+  - 🇸🇮_斯洛文尼亚
+  - 英国+V2CROSS.COM
   - 🇮🇳_印度
   - 🇮🇳_印度 (2)
   - 🇷🇺[www.v2nodes.com] vless-RU-1...
   - ❓Other_6|1.8MB/s|YT-US|GPT⁺-US|GM-US
   - 🇺🇸US_5|2.9MB/s|YT-US|GPT⁺-US|GM-US
   - 🇺🇸US_4|2.4MB/s|YT-US|GPT⁺-US|GM-US
+  - 🇹🇼 台湾5
+  - 🇹🇼 台湾8
   - BR 🇧🇷 | @Raydikalx | AC00FD
   - US 🇺🇸 | @Raydikalx | 375870
   - US 🇺🇸 | @Raydikalx | 71C30A
@@ -784,6 +798,7 @@ proxy-groups:
   - US 🇺🇸 | @Raydikalx | C5EEAC
   - US 🇺🇸 | @Raydikalx | F5B1CA
   - US 🇺🇸 | @Raydikalx | 44FFA2
+  - DE 🇩🇪 | @Raydikalx | FBE84C
   - US 🇺🇸 | @Raydikalx | C8BB96
   - US 🇺🇸 | @Raydikalx | 9F829F
   - 🇺🇸 硅谷-01-1A
@@ -858,7 +873,7 @@ proxy-groups:
   - ✅ ❓Other_28|2.9MB/s|TK-NL|GPT⁺-NL|GM-NL
   - ✅ ❓Other_38|1.8MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - ✅ ❓Other_17|1.6MB/s|TK-CH|GPT⁺-CH|GM-CH
-  - ✅ ❓Other_31|2.4MB/s|GPT⁺-SG|GM-GB
+  - ❓Other_31|2.4MB/s|GPT⁺-SG|GM-GB
   - 🇨🇦CA_1|2.3MB/s|YT-CA|GPT⁺-CA|GM-CA
   - ❓Other_64|2.2MB/s|YT-CA|GPT⁺-CA|GM-CA
   - ✅ ❓Other_27|1.1MB/s|TK-DE|GPT⁺-DE|GM-DE
@@ -907,7 +922,7 @@ proxy-groups:
   - 🇺🇸US_7|3.5MB/s|YT-US|GPT⁺-US|GM-US
   - 🇺🇸US_6|5.0MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - ✅ ❓Other_32|2.5MB/s|TK-SE|GPT⁺-SE|GM-SE
-  - 🇸🇬SG_4|3.4MB/s|YT-SG|GPT⁺-JP|GM-SG
+  - ✅ 🇸🇬SG_4|3.4MB/s|YT-SG|GPT⁺-JP|GM-SG
   - 🇸🇬SG_5|4.6MB/s|YT-US|GPT⁺-JP
   - ❓Other_54|2.6MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - ✅ 🇬🇧GB_4|2.3MB/s|TK-GB|GPT⁺-GB|GM-GB
@@ -930,6 +945,7 @@ proxy-groups:
   - 🇯🇵JP_2|477KB/s|YT-JP|GPT⁺|NF|2%
   - 美国|@ripaojiedian
   - 新加坡2|@ripaojiedian
+  - 🇲🇾 马来西亚2
   - FRANKFURT-3-1B
   - FRANKFURT-3-1A
   - FRANKFURT-3-1C
@@ -959,14 +975,20 @@ proxy-groups:
   - 🇧🇷BR_2|758KB/s|YT-RU|GPT⁺|NF|3%
   - 韩国2|@ripaojiedian
   - 🇳🇱NL_2|390KB/s
+  - 🇺🇸 美国2
+  - 🇰🇷 韩国2
+  - 🇹🇼 台湾7
   - 🇹🇼_台湾 (14)
+  - 🇹🇼 台湾4
   - 🇨🇦CA_1|548KB/s|YT-CA|GPT⁺|NF|12%
   - '@VPsave #6'
+  - 🇹🇼 台湾9
   - '[ermaozi/get_subscribe]🇿🇦[www.v2nodes.com] ss-ZA-1333...'
   - '[peasoft/NoMoreWalls]🇿🇦[www.v2nodes.com] ss-ZA-1336...'
   - 🇹🇭 泰国-BANGKOK-1
   - DE德国(mibei77.com 米贝节点分享) (14)
   - '[peasoft/NoMoreWalls]🇪🇸[www.v2nodes.com] ss-ES-1443...'
+  - 加拿大+V2CROSS.COM
   - 🇰🇷KR_2|1.5MB/s
   - 🇬🇧GB_2|3.4MB/s|TK-GB|YT-GB|GPT⁺-GB|GM-GB
   - CHILE-1B
@@ -1004,6 +1026,7 @@ proxy-groups:
   - '[peasoft/NoMoreWalls]🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   - '[ermaozi/get_subscribe]🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
   - '[peasoft/NoMoreWalls]🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
+  - ⚡ b2n.ir/v2ray-configs | 979
   - ⚡ b2n.ir/v2ray-configs | 182
   - '[ermaozi/get_subscribe]🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   - '[peasoft/NoMoreWalls]🏳[www.v2nodes.com] ss- #7'
@@ -1025,7 +1048,7 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #1'
   - '[ermaozi/get_subscribe]🇰🇷[www.v2nodes.com] ss-KR-1624...'
   - 🇮🇹IT_1|1.6MB/s|YT-RO|GPT⁺-IT|GM-RO
-  - 🇳🇱NL_7|4.5MB/s
+  - ✅ 🇳🇱NL_7|4.5MB/s
   - '[peasoft/NoMoreWalls]🏳[www.v2nodes.com] ss- #4'
   - '[ermaozi/get_subscribe]🏳[www.v2nodes.com] ss-'
   - '[ermaozi/get_subscribe]🇺🇸[www.v2nodes.com] ss-US-1616...'
@@ -1035,14 +1058,13 @@ proxy-groups:
   - ⚡ b2n.ir/v2ray-configs | 256
   - '[ermaozi/get_subscribe]🇫🇷[www.v2nodes.com] ss-FR-1615...'
   - '[peasoft/NoMoreWalls]🇬🇧[www.v2nodes.com] ss-GB-1615...'
-  - '[ermaozi/get_subscribe]🇺🇸[www.v2nodes.com] ss-US-1615... #1'
   - '[peasoft/NoMoreWalls]🇺🇸[www.v2nodes.com] ss-US-1616...'
   - '[peasoft/NoMoreWalls]🏳[www.v2nodes.com] ss- #8'
   - ✅ US美国(mibei77.com 米贝节点分享) (4)
   - ✅ DE德国(mibei77.com 米贝节点分享) (4)
   - ✅ DE德国(mibei77.com 米贝节点分享) (3)
   - US美国(mibei77.com 米贝节点分享) (3)
-  - DE德国(mibei77.com 米贝节点分享) (19)
+  - ✅ DE德国(mibei77.com 米贝节点分享) (19)
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
   - '[peasoft/NoMoreWalls]🇨🇦[www.v2nodes.com] ss-CA-1557...'
   - '[peasoft/NoMoreWalls]🏳[www.v2nodes.com] ss-'
@@ -1094,50 +1116,51 @@ proxy-groups:
   - 🇫🇷FR_2|302KB/s|GPT⁺|NF
   - ✅ 🇨🇦_加拿大
   - 🇺🇸 美国 | USA 18
-  - 🇺🇸 美国 | USA 15
-  - 🇺🇸 美国 | USA 9
-  - 🇺🇸 美国 | USA 21
+  - ✅ 🇺🇸 美国 | USA 15
+  - ✅ 🇺🇸 美国 | USA 9
+  - ✅ 🇺🇸 美国 | USA 21
   - 🇸🇬 新加坡-SINGAPORE-1-1B
   - 🇫🇷FR_16|261KB/s|GPT
   - 🇭🇰 香港 | HKG 7
-  - 🇺🇸 美国 | USA 7
-  - 🇺🇸 美国 | USA 2
-  - 🇳🇱NL_8|2.8MB/s
-  - 🇬🇧GB_2|1.8MB/s
-  - 🇺🇸 美国 | USA
+  - ✅ 🇺🇸 美国 | USA 7
+  - ✅ 🇺🇸 美国 | USA 2
+  - ✅ 🇳🇱NL_8|2.8MB/s
+  - ✅ 🇬🇧GB_2|1.8MB/s
+  - ✅ 🇺🇸 美国 | USA
   - 🇬🇧 英国 | GBR 2
   - 🇭🇰 香港 | HKG 3
-  - 🇺🇸 美国 | USA_2
+  - 🇺🇸 美国 | USA
   - 🇫🇷FR_13|372KB/s|YT-US|GPT⁺|NF
   - 🇺🇸 美国 | USA 8
   - 🇸🇬_新加坡 (3)
   - 🇭🇰 香港 | HKG 6
-  - 🇲🇾 马来西亚 | MYS 3
+  - ✅ 🇲🇾 马来西亚 | MYS 3
   - '🇺🇸 美国 | USA #3'
   - ✅ US美国(mibei77.com 米贝节点分享) (36)
-  - 🇺🇸 美国 | USA 4
+  - ✅ 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 16
-  - 🇸🇬 新加坡 | SGP 2
-  - 🇲🇾 马来西亚 | MYS_3
+  - ✅ 🇸🇬 新加坡 | SGP 2
+  - 🇲🇾 马来西亚 | MYS_4
+  - 🇺🇸 美国 | USA 12
   - 🇭🇰 香港 | HKG 4
   - 🇫🇮_芬兰 (2)
-  - 🇺🇸 美国 | USA 11
-  - 🇺🇸 美国 | USA_6
+  - ✅ 🇺🇸 美国 | USA 11
+  - 🇺🇸 美国 | USA_5
+  - 🇲🇾 马来西亚 | MYS_3
   - 🇲🇾 马来西亚 | MYS_2
-  - 🇲🇾 马来西亚 | MYS_4
   - 🇫🇷FR_4|299KB/s|GPT⁺|NF
-  - 🇺🇸 美国 | USA 10
-  - 🇲🇾 马来西亚 | MYS 5
-  - 🇺🇸 美国 | USA 22
+  - ✅ 🇺🇸 美国 | USA 10
+  - ✅ 🇲🇾 马来西亚 | MYS 5
+  - ✅ 🇺🇸 美国 | USA 22
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
-  - 🇺🇸 美国 | USA 13
-  - 🇺🇸 美国 | USA_4
-  - 🇲🇾 马来西亚 | MYS 2
+  - ✅ 🇺🇸 美国 | USA 13
+  - 🇺🇸 美国 | USA_2
+  - ✅ 🇲🇾 马来西亚 | MYS 2
   - ⚡ b2n.ir/v2ray-configs | 447
   - 🇲🇾 马来西亚 | MYS
   - 🇬🇧 英国 | GBR 4
   - 🇫🇷FR_17|257KB/s|GPT⁺
-  - 🇲🇾 马来西亚 | MYS 4
+  - ✅ 🇲🇾 马来西亚 | MYS 4
   - 🇬🇧 英国 | GBR
   - 🇺🇸 美国 | USA_3
   - 🇭🇰 香港 | HKG 5
@@ -1145,23 +1168,22 @@ proxy-groups:
   - 🇸🇬_新加坡 (2)
   - '✅ [peasoft/NoMoreWalls]🇩🇪 德国 | DEU #1'
   - 🇺🇸 美国高速-AI专用-1A
-  - 🇹🇼 🇨🇳 台湾 | TWN
+  - ✅ 🇹🇼 🇨🇳 台湾 | TWN
   - 🇩🇪DE_1|762KB/s
   - US美国(mibei77.com 米贝节点分享) (43)
-  - 🇹🇼 🇨🇳 台湾 | TWN 2
+  - ✅ 🇹🇼 🇨🇳 台湾 | TWN 2
   - US美国(mibei77.com 米贝节点分享) (10)
+  - 🇭🇰 香港
   - ⚡ b2n.ir/v2ray-configs | 95
-  - 🇭🇰 香港1
-  - ✅ US美国(mibei77.com 米贝节点分享) (38)
+  - US美国(mibei77.com 米贝节点分享) (38)
   - US美国(mibei77.com 米贝节点分享) (26)
   - ✅ FR法国(mibei77.com 米贝节点分享) (3)
   - 🇺🇸US_1|354KB/s|YT-US|GPT⁺|NF|20%
   - ✅ US美国(mibei77.com 米贝节点分享) (44)
   - FR法国(mibei77.com 米贝节点分享) (2)
   - 🇳🇱NL_9|1.5MB/s
-  - 🇭🇰 香港
   - US美国(mibei77.com 米贝节点分享) (13)
-  - 🇫🇷 法国 | FRA
+  - ✅ 🇫🇷 法国 | FRA
   - 🇧🇪_比利时 (2)
   - 🇧🇪_比利时
   - 🇧🇪_比利时 (3)
@@ -1192,8 +1214,9 @@ proxy-groups:
   - 🇵🇱PL_1|1.5MB/s
   - 🇨🇱_智利
   - 新加坡|@ripaojiedian
+  - 🇲🇾 马来西亚
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #9'
-  - ✅ SG新加坡(mibei77.com 米贝节点分享)
+  - SG新加坡(mibei77.com 米贝节点分享)
   - 🇺🇸_美国 (2)
   - 🇷🇺_俄罗斯 (9)
   - 🇷🇺_俄罗斯 (10)
@@ -1206,10 +1229,11 @@ proxy-groups:
   - 🇺🇸_美国 (15)
   - CA加拿大(mibei77.com 米贝节点分享)
   - RU俄罗斯(mibei77.com 米贝节点分享) (13)
-  - ✅ US美国(mibei77.com 米贝节点分享) (19)
-  - ✅ US美国(mibei77.com 米贝节点分享) (15)
-  - ✅ US美国(mibei77.com 米贝节点分享) (29)
-  - ✅ US美国(mibei77.com 米贝节点分享) (14)
+  - US美国(mibei77.com 米贝节点分享) (19)
+  - US美国(mibei77.com 米贝节点分享) (15)
+  - US美国(mibei77.com 米贝节点分享) (29)
+  - US美国(mibei77.com 米贝节点分享) (14)
+  - 🇸🇬[www.v2nodes.com] vless-SG-2...
   - US美国(mibei77.com 米贝节点分享) (17)
   - 🇷🇺_俄罗斯 (7)
   - 🇷🇺_俄罗斯 (6)
@@ -1218,7 +1242,7 @@ proxy-groups:
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
   - 🇩🇪[www.v2nodes.com] vless-DE-1...
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
-  - ✅ 🇩🇴_多米尼加共和国
+  - 🇩🇴_多米尼加共和国
   - 🇩🇪_德国 (10)
   - 🇩🇪_德国 (25)
   - DE德国(mibei77.com 米贝节点分享) (13)
@@ -1260,10 +1284,10 @@ proxy-groups:
   - LOS ANGELES-1C
   - 🇰🇷KR_1|1.1MB/s
   - 🇦🇪_阿拉伯联合酋长国 (25)
-  - ✅ 🇩🇪_德国 (26)
+  - 🇩🇪_德国 (26)
   - ✅ 🇯🇵_日本 (3)
   - 电报群：t.me/vvkj11
-  - 🇺🇸 美国 | USA_5
+  - 🇺🇸 美国 | USA_4
   - 🇸🇬_新加坡 (6)
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #10'
   - 🇩🇪_德国 (4)
@@ -1340,7 +1364,7 @@ proxy-groups:
   - 🇷🇺_俄罗斯 (11)
   - 塞舌尔(mibei77.com 米贝节点分享) (10)
   - 🇲🇩_摩尔多瓦
-  - ✅ US美国(mibei77.com 米贝节点分享) (39)
+  - US美国(mibei77.com 米贝节点分享) (39)
   - 🇨🇾_塞浦路斯 (3)
   - 🇹🇷_土耳其 (2)
   - '🇸🇪 瑞典 | SWE #1'
@@ -1464,7 +1488,7 @@ proxy-groups:
   - FV2026-7-7-4A
   - FV2026-7-7-3V
   - 🇩🇪DE_2|3.7MB/s
-  - '🏳[www.v2nodes.com] vless- #1'
+  - '✅ 🏳[www.v2nodes.com] vless- #1'
   - US美国(mibei77.com 米贝节点分享) (23)
   - US美国(mibei77.com 米贝节点分享) (2)
   - 🇺🇸US_6|268KB/s|YT-NL|GPT⁺|0%
@@ -1479,7 +1503,10 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (40)
   - 🇷🇺RU_1|3.5MB/s
   - 🇯🇵_日本 (4)
+  - 🇰🇷 韩国
+  - 🇹🇼 台湾6
   - 🇹🇼_台湾 (13)
+  - 🇹🇼 台湾1
   - 🇺🇸US_8|259KB/s|YT-US|GPT⁺|NF|0%
   - DE德国(mibei77.com 米贝节点分享) (10)
   - 🇩🇪_德国
@@ -1539,14 +1566,16 @@ proxy-groups:
   - 10G试用智能线路-1C
   - 10G试用智能线路-1D
   - ✅ US美国(mibei77.com 米贝节点分享) (35)
-  - ✅ 🇸🇮_斯洛文尼亚
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
+  - 🇸🇮_斯洛文尼亚
+  - 英国+V2CROSS.COM
   - 🇮🇳_印度
   - 🇮🇳_印度 (2)
   - 🇷🇺[www.v2nodes.com] vless-RU-1...
   - ❓Other_6|1.8MB/s|YT-US|GPT⁺-US|GM-US
   - 🇺🇸US_5|2.9MB/s|YT-US|GPT⁺-US|GM-US
   - 🇺🇸US_4|2.4MB/s|YT-US|GPT⁺-US|GM-US
+  - 🇹🇼 台湾5
+  - 🇹🇼 台湾8
   - BR 🇧🇷 | @Raydikalx | AC00FD
   - US 🇺🇸 | @Raydikalx | 375870
   - US 🇺🇸 | @Raydikalx | 71C30A
@@ -1562,6 +1591,7 @@ proxy-groups:
   - US 🇺🇸 | @Raydikalx | C5EEAC
   - US 🇺🇸 | @Raydikalx | F5B1CA
   - US 🇺🇸 | @Raydikalx | 44FFA2
+  - DE 🇩🇪 | @Raydikalx | FBE84C
   - US 🇺🇸 | @Raydikalx | C8BB96
   - US 🇺🇸 | @Raydikalx | 9F829F
   - 🇺🇸 硅谷-01-1A
@@ -1638,7 +1668,7 @@ proxy-groups:
   - ✅ ❓Other_28|2.9MB/s|TK-NL|GPT⁺-NL|GM-NL
   - ✅ ❓Other_38|1.8MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - ✅ ❓Other_17|1.6MB/s|TK-CH|GPT⁺-CH|GM-CH
-  - ✅ ❓Other_31|2.4MB/s|GPT⁺-SG|GM-GB
+  - ❓Other_31|2.4MB/s|GPT⁺-SG|GM-GB
   - 🇨🇦CA_1|2.3MB/s|YT-CA|GPT⁺-CA|GM-CA
   - ❓Other_64|2.2MB/s|YT-CA|GPT⁺-CA|GM-CA
   - ✅ ❓Other_27|1.1MB/s|TK-DE|GPT⁺-DE|GM-DE
@@ -1687,7 +1717,7 @@ proxy-groups:
   - 🇺🇸US_7|3.5MB/s|YT-US|GPT⁺-US|GM-US
   - 🇺🇸US_6|5.0MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - ✅ ❓Other_32|2.5MB/s|TK-SE|GPT⁺-SE|GM-SE
-  - 🇸🇬SG_4|3.4MB/s|YT-SG|GPT⁺-JP|GM-SG
+  - ✅ 🇸🇬SG_4|3.4MB/s|YT-SG|GPT⁺-JP|GM-SG
   - 🇸🇬SG_5|4.6MB/s|YT-US|GPT⁺-JP
   - ❓Other_54|2.6MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - ✅ 🇬🇧GB_4|2.3MB/s|TK-GB|GPT⁺-GB|GM-GB
@@ -1710,6 +1740,7 @@ proxy-groups:
   - 🇯🇵JP_2|477KB/s|YT-JP|GPT⁺|NF|2%
   - 美国|@ripaojiedian
   - 新加坡2|@ripaojiedian
+  - 🇲🇾 马来西亚2
   - FRANKFURT-3-1B
   - FRANKFURT-3-1A
   - FRANKFURT-3-1C
@@ -1739,14 +1770,20 @@ proxy-groups:
   - 🇧🇷BR_2|758KB/s|YT-RU|GPT⁺|NF|3%
   - 韩国2|@ripaojiedian
   - 🇳🇱NL_2|390KB/s
+  - 🇺🇸 美国2
+  - 🇰🇷 韩国2
+  - 🇹🇼 台湾7
   - 🇹🇼_台湾 (14)
+  - 🇹🇼 台湾4
   - 🇨🇦CA_1|548KB/s|YT-CA|GPT⁺|NF|12%
   - '@VPsave #6'
+  - 🇹🇼 台湾9
   - '[ermaozi/get_subscribe]🇿🇦[www.v2nodes.com] ss-ZA-1333...'
   - '[peasoft/NoMoreWalls]🇿🇦[www.v2nodes.com] ss-ZA-1336...'
   - 🇹🇭 泰国-BANGKOK-1
   - DE德国(mibei77.com 米贝节点分享) (14)
   - '[peasoft/NoMoreWalls]🇪🇸[www.v2nodes.com] ss-ES-1443...'
+  - 加拿大+V2CROSS.COM
   - 🇰🇷KR_2|1.5MB/s
   - 🇬🇧GB_2|3.4MB/s|TK-GB|YT-GB|GPT⁺-GB|GM-GB
   - CHILE-1B
@@ -1784,6 +1821,7 @@ proxy-groups:
   - '[peasoft/NoMoreWalls]🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   - '[ermaozi/get_subscribe]🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
   - '[peasoft/NoMoreWalls]🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
+  - ⚡ b2n.ir/v2ray-configs | 979
   - ⚡ b2n.ir/v2ray-configs | 182
   - '[ermaozi/get_subscribe]🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   - '[peasoft/NoMoreWalls]🏳[www.v2nodes.com] ss- #7'
@@ -1805,7 +1843,7 @@ proxy-groups:
   - '✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #1'
   - '[ermaozi/get_subscribe]🇰🇷[www.v2nodes.com] ss-KR-1624...'
   - 🇮🇹IT_1|1.6MB/s|YT-RO|GPT⁺-IT|GM-RO
-  - 🇳🇱NL_7|4.5MB/s
+  - ✅ 🇳🇱NL_7|4.5MB/s
   - '[peasoft/NoMoreWalls]🏳[www.v2nodes.com] ss- #4'
   - '[ermaozi/get_subscribe]🏳[www.v2nodes.com] ss-'
   - '[ermaozi/get_subscribe]🇺🇸[www.v2nodes.com] ss-US-1616...'
@@ -1815,14 +1853,13 @@ proxy-groups:
   - ⚡ b2n.ir/v2ray-configs | 256
   - '[ermaozi/get_subscribe]🇫🇷[www.v2nodes.com] ss-FR-1615...'
   - '[peasoft/NoMoreWalls]🇬🇧[www.v2nodes.com] ss-GB-1615...'
-  - '[ermaozi/get_subscribe]🇺🇸[www.v2nodes.com] ss-US-1615... #1'
   - '[peasoft/NoMoreWalls]🇺🇸[www.v2nodes.com] ss-US-1616...'
   - '[peasoft/NoMoreWalls]🏳[www.v2nodes.com] ss- #8'
   - ✅ US美国(mibei77.com 米贝节点分享) (4)
   - ✅ DE德国(mibei77.com 米贝节点分享) (4)
   - ✅ DE德国(mibei77.com 米贝节点分享) (3)
   - US美国(mibei77.com 米贝节点分享) (3)
-  - DE德国(mibei77.com 米贝节点分享) (19)
+  - ✅ DE德国(mibei77.com 米贝节点分享) (19)
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
   - '[peasoft/NoMoreWalls]🇨🇦[www.v2nodes.com] ss-CA-1557...'
   - '[peasoft/NoMoreWalls]🏳[www.v2nodes.com] ss-'
@@ -1874,50 +1911,51 @@ proxy-groups:
   - 🇫🇷FR_2|302KB/s|GPT⁺|NF
   - ✅ 🇨🇦_加拿大
   - 🇺🇸 美国 | USA 18
-  - 🇺🇸 美国 | USA 15
-  - 🇺🇸 美国 | USA 9
-  - 🇺🇸 美国 | USA 21
+  - ✅ 🇺🇸 美国 | USA 15
+  - ✅ 🇺🇸 美国 | USA 9
+  - ✅ 🇺🇸 美国 | USA 21
   - 🇸🇬 新加坡-SINGAPORE-1-1B
   - 🇫🇷FR_16|261KB/s|GPT
   - 🇭🇰 香港 | HKG 7
-  - 🇺🇸 美国 | USA 7
-  - 🇺🇸 美国 | USA 2
-  - 🇳🇱NL_8|2.8MB/s
-  - 🇬🇧GB_2|1.8MB/s
-  - 🇺🇸 美国 | USA
+  - ✅ 🇺🇸 美国 | USA 7
+  - ✅ 🇺🇸 美国 | USA 2
+  - ✅ 🇳🇱NL_8|2.8MB/s
+  - ✅ 🇬🇧GB_2|1.8MB/s
+  - ✅ 🇺🇸 美国 | USA
   - 🇬🇧 英国 | GBR 2
   - 🇭🇰 香港 | HKG 3
-  - 🇺🇸 美国 | USA_2
+  - 🇺🇸 美国 | USA
   - 🇫🇷FR_13|372KB/s|YT-US|GPT⁺|NF
   - 🇺🇸 美国 | USA 8
   - 🇸🇬_新加坡 (3)
   - 🇭🇰 香港 | HKG 6
-  - 🇲🇾 马来西亚 | MYS 3
+  - ✅ 🇲🇾 马来西亚 | MYS 3
   - '🇺🇸 美国 | USA #3'
   - ✅ US美国(mibei77.com 米贝节点分享) (36)
-  - 🇺🇸 美国 | USA 4
+  - ✅ 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 16
-  - 🇸🇬 新加坡 | SGP 2
-  - 🇲🇾 马来西亚 | MYS_3
+  - ✅ 🇸🇬 新加坡 | SGP 2
+  - 🇲🇾 马来西亚 | MYS_4
+  - 🇺🇸 美国 | USA 12
   - 🇭🇰 香港 | HKG 4
   - 🇫🇮_芬兰 (2)
-  - 🇺🇸 美国 | USA 11
-  - 🇺🇸 美国 | USA_6
+  - ✅ 🇺🇸 美国 | USA 11
+  - 🇺🇸 美国 | USA_5
+  - 🇲🇾 马来西亚 | MYS_3
   - 🇲🇾 马来西亚 | MYS_2
-  - 🇲🇾 马来西亚 | MYS_4
   - 🇫🇷FR_4|299KB/s|GPT⁺|NF
-  - 🇺🇸 美国 | USA 10
-  - 🇲🇾 马来西亚 | MYS 5
-  - 🇺🇸 美国 | USA 22
+  - ✅ 🇺🇸 美国 | USA 10
+  - ✅ 🇲🇾 马来西亚 | MYS 5
+  - ✅ 🇺🇸 美国 | USA 22
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
-  - 🇺🇸 美国 | USA 13
-  - 🇺🇸 美国 | USA_4
-  - 🇲🇾 马来西亚 | MYS 2
+  - ✅ 🇺🇸 美国 | USA 13
+  - 🇺🇸 美国 | USA_2
+  - ✅ 🇲🇾 马来西亚 | MYS 2
   - ⚡ b2n.ir/v2ray-configs | 447
   - 🇲🇾 马来西亚 | MYS
   - 🇬🇧 英国 | GBR 4
   - 🇫🇷FR_17|257KB/s|GPT⁺
-  - 🇲🇾 马来西亚 | MYS 4
+  - ✅ 🇲🇾 马来西亚 | MYS 4
   - 🇬🇧 英国 | GBR
   - 🇺🇸 美国 | USA_3
   - 🇭🇰 香港 | HKG 5
@@ -1925,23 +1963,22 @@ proxy-groups:
   - 🇸🇬_新加坡 (2)
   - '✅ [peasoft/NoMoreWalls]🇩🇪 德国 | DEU #1'
   - 🇺🇸 美国高速-AI专用-1A
-  - 🇹🇼 🇨🇳 台湾 | TWN
+  - ✅ 🇹🇼 🇨🇳 台湾 | TWN
   - 🇩🇪DE_1|762KB/s
   - US美国(mibei77.com 米贝节点分享) (43)
-  - 🇹🇼 🇨🇳 台湾 | TWN 2
+  - ✅ 🇹🇼 🇨🇳 台湾 | TWN 2
   - US美国(mibei77.com 米贝节点分享) (10)
+  - 🇭🇰 香港
   - ⚡ b2n.ir/v2ray-configs | 95
-  - 🇭🇰 香港1
-  - ✅ US美国(mibei77.com 米贝节点分享) (38)
+  - US美国(mibei77.com 米贝节点分享) (38)
   - US美国(mibei77.com 米贝节点分享) (26)
   - ✅ FR法国(mibei77.com 米贝节点分享) (3)
   - 🇺🇸US_1|354KB/s|YT-US|GPT⁺|NF|20%
   - ✅ US美国(mibei77.com 米贝节点分享) (44)
   - FR法国(mibei77.com 米贝节点分享) (2)
   - 🇳🇱NL_9|1.5MB/s
-  - 🇭🇰 香港
   - US美国(mibei77.com 米贝节点分享) (13)
-  - 🇫🇷 法国 | FRA
+  - ✅ 🇫🇷 法国 | FRA
   - 🇧🇪_比利时 (2)
   - 🇧🇪_比利时
   - 🇧🇪_比利时 (3)
@@ -1972,8 +2009,9 @@ proxy-groups:
   - 🇵🇱PL_1|1.5MB/s
   - 🇨🇱_智利
   - 新加坡|@ripaojiedian
+  - 🇲🇾 马来西亚
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #9'
-  - ✅ SG新加坡(mibei77.com 米贝节点分享)
+  - SG新加坡(mibei77.com 米贝节点分享)
   - 🇺🇸_美国 (2)
   - 🇷🇺_俄罗斯 (9)
   - 🇷🇺_俄罗斯 (10)
@@ -1986,10 +2024,11 @@ proxy-groups:
   - 🇺🇸_美国 (15)
   - CA加拿大(mibei77.com 米贝节点分享)
   - RU俄罗斯(mibei77.com 米贝节点分享) (13)
-  - ✅ US美国(mibei77.com 米贝节点分享) (19)
-  - ✅ US美国(mibei77.com 米贝节点分享) (15)
-  - ✅ US美国(mibei77.com 米贝节点分享) (29)
-  - ✅ US美国(mibei77.com 米贝节点分享) (14)
+  - US美国(mibei77.com 米贝节点分享) (19)
+  - US美国(mibei77.com 米贝节点分享) (15)
+  - US美国(mibei77.com 米贝节点分享) (29)
+  - US美国(mibei77.com 米贝节点分享) (14)
+  - 🇸🇬[www.v2nodes.com] vless-SG-2...
   - US美国(mibei77.com 米贝节点分享) (17)
   - 🇷🇺_俄罗斯 (7)
   - 🇷🇺_俄罗斯 (6)
@@ -1998,7 +2037,7 @@ proxy-groups:
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
   - 🇩🇪[www.v2nodes.com] vless-DE-1...
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
-  - ✅ 🇩🇴_多米尼加共和国
+  - 🇩🇴_多米尼加共和国
   - 🇩🇪_德国 (10)
   - 🇩🇪_德国 (25)
   - DE德国(mibei77.com 米贝节点分享) (13)
@@ -2040,10 +2079,10 @@ proxy-groups:
   - LOS ANGELES-1C
   - 🇰🇷KR_1|1.1MB/s
   - 🇦🇪_阿拉伯联合酋长国 (25)
-  - ✅ 🇩🇪_德国 (26)
+  - 🇩🇪_德国 (26)
   - ✅ 🇯🇵_日本 (3)
   - 电报群：t.me/vvkj11
-  - 🇺🇸 美国 | USA_5
+  - 🇺🇸 美国 | USA_4
   - 🇸🇬_新加坡 (6)
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #10'
   - 🇩🇪_德国 (4)
@@ -2120,7 +2159,7 @@ proxy-groups:
   - 🇷🇺_俄罗斯 (11)
   - 塞舌尔(mibei77.com 米贝节点分享) (10)
   - 🇲🇩_摩尔多瓦
-  - ✅ US美国(mibei77.com 米贝节点分享) (39)
+  - US美国(mibei77.com 米贝节点分享) (39)
   - 🇨🇾_塞浦路斯 (3)
   - 🇹🇷_土耳其 (2)
   - '🇸🇪 瑞典 | SWE #1'
@@ -2244,7 +2283,7 @@ proxy-groups:
   - FV2026-7-7-4A
   - FV2026-7-7-3V
   - 🇩🇪DE_2|3.7MB/s
-  - '🏳[www.v2nodes.com] vless- #1'
+  - '✅ 🏳[www.v2nodes.com] vless- #1'
   - US美国(mibei77.com 米贝节点分享) (23)
   - US美国(mibei77.com 米贝节点分享) (2)
   - 🇺🇸US_6|268KB/s|YT-NL|GPT⁺|0%
@@ -2259,7 +2298,10 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (40)
   - 🇷🇺RU_1|3.5MB/s
   - 🇯🇵_日本 (4)
+  - 🇰🇷 韩国
+  - 🇹🇼 台湾6
   - 🇹🇼_台湾 (13)
+  - 🇹🇼 台湾1
   - 🇺🇸US_8|259KB/s|YT-US|GPT⁺|NF|0%
   - DE德国(mibei77.com 米贝节点分享) (10)
   - 🇩🇪_德国
@@ -2319,14 +2361,16 @@ proxy-groups:
   - 10G试用智能线路-1C
   - 10G试用智能线路-1D
   - ✅ US美国(mibei77.com 米贝节点分享) (35)
-  - ✅ 🇸🇮_斯洛文尼亚
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
+  - 🇸🇮_斯洛文尼亚
+  - 英国+V2CROSS.COM
   - 🇮🇳_印度
   - 🇮🇳_印度 (2)
   - 🇷🇺[www.v2nodes.com] vless-RU-1...
   - ❓Other_6|1.8MB/s|YT-US|GPT⁺-US|GM-US
   - 🇺🇸US_5|2.9MB/s|YT-US|GPT⁺-US|GM-US
   - 🇺🇸US_4|2.4MB/s|YT-US|GPT⁺-US|GM-US
+  - 🇹🇼 台湾5
+  - 🇹🇼 台湾8
   - BR 🇧🇷 | @Raydikalx | AC00FD
   - US 🇺🇸 | @Raydikalx | 375870
   - US 🇺🇸 | @Raydikalx | 71C30A
@@ -2342,6 +2386,7 @@ proxy-groups:
   - US 🇺🇸 | @Raydikalx | C5EEAC
   - US 🇺🇸 | @Raydikalx | F5B1CA
   - US 🇺🇸 | @Raydikalx | 44FFA2
+  - DE 🇩🇪 | @Raydikalx | FBE84C
   - US 🇺🇸 | @Raydikalx | C8BB96
   - US 🇺🇸 | @Raydikalx | 9F829F
   - 🇺🇸 硅谷-01-1A
@@ -3133,7 +3178,7 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- name: ✅ ❓Other_31|2.4MB/s|GPT⁺-SG|GM-GB
+- name: ❓Other_31|2.4MB/s|GPT⁺-SG|GM-GB
   port: 9443
   server: 149.88.99.209
   skip-cert-verify: true
@@ -3459,7 +3504,7 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇸🇬SG_4|3.4MB/s|YT-SG|GPT⁺-JP|GM-SG
+- name: ✅ 🇸🇬SG_4|3.4MB/s|YT-SG|GPT⁺-JP|GM-SG
   port: 443
   server: 82.102.25.210
   sin: https://t.me/WangCai2🇨🇳
@@ -3624,6 +3669,15 @@ proxies:
   security_scheme: tls
   proto: hysteria2
   peer: sg.zen.fastline0927.com
+- name: 🇲🇾 马来西亚2
+  server: 156.59.62.115
+  port: 443
+  type: hysteria2
+  password: N1_cT1DWTo8QV5q0GckpOynd
+  auth: N1_cT1DWTo8QV5q0GckpOynd
+  sni: my.zen.fastline0927.com
+  skip-cert-verify: true
+  udp: true
 - name: FRANKFURT-3-1B
   server: 157.228.137.81
   port: 443
@@ -3893,6 +3947,33 @@ proxies:
   server: nl1.xiaoliyu.cyou
   skip-cert-verify: true
   type: hysteria2
+- name: 🇺🇸 美国2
+  server: ra1.us.fastinterbf.com
+  port: 443
+  type: hysteria2
+  password: Bo9mapZ4CC6Xb4JQyWIWsyoF
+  auth: Bo9mapZ4CC6Xb4JQyWIWsyoF
+  sni: ra1.us.fastinterbf.com
+  skip-cert-verify: true
+  udp: true
+- name: 🇰🇷 韩国2
+  server: se1.kr.fastline0927.com
+  port: 443
+  type: hysteria2
+  password: N9kW-AdFjlHU9gmKKqGa0bxN
+  auth: N9kW-AdFjlHU9gmKKqGa0bxN
+  sni: se1.kr.fastline0927.com
+  skip-cert-verify: true
+  udp: true
+- name: 🇹🇼 台湾7
+  server: se1.tw.fastline0927.com
+  port: 443
+  type: hysteria2
+  password: VY9hhRzFmJB5-lsWGx7BZwop
+  auth: VY9hhRzFmJB5-lsWGx7BZwop
+  sni: se1.tw.fastline0927.com
+  skip-cert-verify: true
+  udp: true
 - name: 🇹🇼_台湾 (14)
   type: hysteria2
   server: sky1.tw.fastline0927.com
@@ -3903,6 +3984,15 @@ proxies:
   security_scheme: tls
   proto: hysteria2
   peer: sky1.tw.fastline0927.com
+- name: 🇹🇼 台湾4
+  server: sky2.tw.fastline0927.com
+  port: 443
+  type: hysteria2
+  password: kmFFq58o-3S3CApfRMdeNjnA
+  auth: kmFFq58o-3S3CApfRMdeNjnA
+  sni: sky2.tw.fastline0927.com
+  skip-cert-verify: true
+  udp: true
 - auth: qQe1z5kU8kN6SlKnDt9Ru3Qp
   name: 🇨🇦CA_1|548KB/s|YT-CA|GPT⁺|NF|12%
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
@@ -3921,6 +4011,15 @@ proxies:
   security_scheme: tls
   proto: hysteria2
   peer: vps.wannian.fun
+- name: 🇹🇼 台湾9
+  server: xw600.tw.fastinterbf.com
+  port: 443
+  type: hysteria2
+  password: APvw2anQUzbMc2SW8xa4dlyC
+  auth: APvw2anQUzbMc2SW8xa4dlyC
+  sni: xw600.tw.fastinterbf.com
+  skip-cert-verify: true
+  udp: true
 - name: '[ermaozi/get_subscribe]🇿🇦[www.v2nodes.com] ss-ZA-1333...'
   type: ss
   server: 102.133.165.160
@@ -3964,6 +4063,15 @@ proxies:
   security_scheme: aead
   proto: ss
   peer: 108.181.121.170
+- name: 加拿大+V2CROSS.COM
+  type: ss
+  server: 108.181.124.226
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 6daLqV3AjUb3
+  security_scheme: aead
+  proto: ss
+  peer: 108.181.124.226
 - cipher: aes-256-cfb
   name: 🇰🇷KR_2|1.5MB/s
   password: 7eadc6dbe2ae
@@ -4259,6 +4367,15 @@ proxies:
   security_scheme: aead
   proto: ss
   peer: 167.17.64.27
+- name: ⚡ b2n.ir/v2ray-configs | 979
+  type: ss
+  server: 167.88.62.62
+  port: 8080
+  cipher: aes-256-gcm
+  password: KixLvKzwjekG00rm
+  security_scheme: aead
+  proto: ss
+  peer: 167.88.62.62
 - name: ⚡ b2n.ir/v2ray-configs | 182
   type: ss
   server: 167.88.62.68
@@ -4443,7 +4560,7 @@ proxies:
   server: 211.91.158.26
   type: ss
   udp: true
-- name: 🇳🇱NL_7|4.5MB/s
+- name: ✅ 🇳🇱NL_7|4.5MB/s
   type: ss
   server: 213.176.16.147
   port: 1080
@@ -4533,15 +4650,6 @@ proxies:
   security_scheme: aead
   proto: ss
   peer: 38.114.120.221
-- name: '[ermaozi/get_subscribe]🇺🇸[www.v2nodes.com] ss-US-1615... #1'
-  type: ss
-  server: 38.128.66.32
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  security_scheme: aead
-  proto: ss
-  peer: 38.128.66.32
 - name: '[peasoft/NoMoreWalls]🇺🇸[www.v2nodes.com] ss-US-1616...'
   type: ss
   server: 38.91.107.188
@@ -4597,7 +4705,7 @@ proxies:
   tls: false
   skip-cert-verify: false
 - type: ss
-  name: DE德国(mibei77.com 米贝节点分享) (19)
+  name: ✅ DE德国(mibei77.com 米贝节点分享) (19)
   server: 47.254.183.65
   port: 443
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
@@ -5140,7 +5248,7 @@ proxies:
   security_scheme: tls
   proto: trojan
   peer: uuu-2-8uuu.ccc3cosmo.top
-- name: 🇺🇸 美国 | USA 15
+- name: ✅ 🇺🇸 美国 | USA 15
   type: trojan
   server: 107.170.49.53
   port: 443
@@ -5156,7 +5264,7 @@ proxies:
   security_scheme: tls
   proto: trojan
   peer: uuu-2-8uuu.ccc3cosmo.top
-- name: 🇺🇸 美国 | USA 9
+- name: ✅ 🇺🇸 美国 | USA 9
   type: trojan
   server: 131.196.254.151
   port: 443
@@ -5172,7 +5280,7 @@ proxies:
   security_scheme: tls
   proto: trojan
   peer: uuu-2-8uuu.ccc3cosmo.top
-- name: 🇺🇸 美国 | USA 21
+- name: ✅ 🇺🇸 美国 | USA 21
   type: trojan
   server: 132.243.28.205
   port: 443
@@ -5226,7 +5334,7 @@ proxies:
   security_scheme: tls
   proto: trojan
   peer: hkk-2-8hhh.ccc3cosmo.top
-- name: 🇺🇸 美国 | USA 7
+- name: ✅ 🇺🇸 美国 | USA 7
   type: trojan
   server: 141.98.41.29
   port: 443
@@ -5242,7 +5350,7 @@ proxies:
   security_scheme: tls
   proto: trojan
   peer: uuu-2-8uuu.ccc3cosmo.top
-- name: 🇺🇸 美国 | USA 2
+- name: ✅ 🇺🇸 美国 | USA 2
   type: trojan
   server: 141.98.41.80
   port: 443
@@ -5258,7 +5366,7 @@ proxies:
   security_scheme: tls
   proto: trojan
   peer: uuu-2-8uuu.ccc3cosmo.top
-- name: 🇳🇱NL_8|2.8MB/s
+- name: ✅ 🇳🇱NL_8|2.8MB/s
   type: trojan
   server: 159.194.246.98
   port: 2053
@@ -5269,7 +5377,7 @@ proxies:
   security_scheme: tls
   proto: trojan
   peer: 159.194.246.98
-- name: 🇬🇧GB_2|1.8MB/s
+- name: ✅ 🇬🇧GB_2|1.8MB/s
   type: trojan
   server: 159.194.246.98
   port: 2095
@@ -5280,7 +5388,7 @@ proxies:
   security_scheme: tls
   proto: trojan
   peer: 159.194.246.98
-- name: 🇺🇸 美国 | USA
+- name: ✅ 🇺🇸 美国 | USA
   type: trojan
   server: 159.195.76.131
   port: 443
@@ -5328,7 +5436,7 @@ proxies:
   security_scheme: tls
   proto: trojan
   peer: hkk-2-8hhh.ccc3cosmo.top
-- name: 🇺🇸 美国 | USA_2
+- name: 🇺🇸 美国 | USA
   type: trojan
   server: 167.233.92.34
   port: 443
@@ -5397,7 +5505,7 @@ proxies:
   security_scheme: tls
   proto: trojan
   peer: hkk-2-8hhh.ccc3cosmo.top
-- name: 🇲🇾 马来西亚 | MYS 3
+- name: ✅ 🇲🇾 马来西亚 | MYS 3
   type: trojan
   server: 179.43.156.121
   port: 443
@@ -5441,7 +5549,7 @@ proxies:
   network: ws
   ws-opts:
     path: /tr/ZFttmjSqvda5ohOQ?ed=2560
-- name: 🇺🇸 美国 | USA 4
+- name: ✅ 🇺🇸 美国 | USA 4
   type: trojan
   server: 193.219.97.183
   port: 443
@@ -5473,7 +5581,7 @@ proxies:
   security_scheme: tls
   proto: trojan
   peer: uuu-2-8uuu.ccc3cosmo.top
-- name: 🇸🇬 新加坡 | SGP 2
+- name: ✅ 🇸🇬 新加坡 | SGP 2
   type: trojan
   server: 206.189.151.133
   port: 443
@@ -5489,7 +5597,7 @@ proxies:
   security_scheme: tls
   proto: trojan
   peer: hkk-2-8hhh.ccc3cosmo.top
-- name: 🇲🇾 马来西亚 | MYS_3
+- name: 🇲🇾 马来西亚 | MYS_4
   type: trojan
   server: 213.239.156.175
   port: 443
@@ -5501,6 +5609,22 @@ proxies:
   security_scheme: tls
   proto: trojan
   peer: 44-ml-2.ccc4vortex.top
+- name: 🇺🇸 美国 | USA 12
+  type: trojan
+  server: 216.238.79.83
+  port: 8443
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  tls: true
+  network: ws
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: true
+  ws-opts:
+    path: /images
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+  security_scheme: tls
+  proto: trojan
+  peer: uuu-2-8uuu.ccc3cosmo.top
 - name: 🇭🇰 香港 | HKG 4
   type: trojan
   server: 23.147.232.7
@@ -5528,7 +5652,7 @@ proxies:
   security_scheme: tls
   proto: trojan
   peer: fl.global-cdn.org
-- name: 🇺🇸 美国 | USA 11
+- name: ✅ 🇺🇸 美国 | USA 11
   type: trojan
   server: 35.78.169.69
   port: 443
@@ -5544,7 +5668,7 @@ proxies:
   security_scheme: tls
   proto: trojan
   peer: uuu-2-8uuu.ccc3cosmo.top
-- name: 🇺🇸 美国 | USA_6
+- name: 🇺🇸 美国 | USA_5
   type: trojan
   server: 37.203.209.18
   port: 8443
@@ -5556,7 +5680,7 @@ proxies:
   security_scheme: tls
   proto: trojan
   peer: uuu-2-8uuu.ccc3cosmo.top
-- name: 🇲🇾 马来西亚 | MYS_2
+- name: 🇲🇾 马来西亚 | MYS_3
   type: trojan
   server: 43.174.195.1
   port: 443
@@ -5568,7 +5692,7 @@ proxies:
   security_scheme: tls
   proto: trojan
   peer: 44-ml-2.ccc4vortex.top
-- name: 🇲🇾 马来西亚 | MYS_4
+- name: 🇲🇾 马来西亚 | MYS_2
   type: trojan
   server: 44.240.99.186
   port: 443
@@ -5594,7 +5718,7 @@ proxies:
     headers:
       User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; vivo 1603 Build/MMB29M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.83 Mobile Safari/537.36
     path: /assignment
-- name: 🇺🇸 美国 | USA 10
+- name: ✅ 🇺🇸 美国 | USA 10
   type: trojan
   server: 45.192.200.133
   port: 443
@@ -5610,7 +5734,7 @@ proxies:
   security_scheme: tls
   proto: trojan
   peer: uuu-2-8uuu.ccc3cosmo.top
-- name: 🇲🇾 马来西亚 | MYS 5
+- name: ✅ 🇲🇾 马来西亚 | MYS 5
   type: trojan
   server: 46.250.244.12
   port: 443
@@ -5626,7 +5750,7 @@ proxies:
   security_scheme: tls
   proto: trojan
   peer: 44-ml-2.ccc4vortex.top
-- name: 🇺🇸 美国 | USA 22
+- name: ✅ 🇺🇸 美国 | USA 22
   type: trojan
   server: 47.250.81.46
   port: 2087
@@ -5652,7 +5776,7 @@ proxies:
   security_scheme: tls
   proto: trojan
   peer: 47.250.84.25
-- name: 🇺🇸 美国 | USA 13
+- name: ✅ 🇺🇸 美国 | USA 13
   type: trojan
   server: 5.181.158.96
   port: 443
@@ -5668,7 +5792,7 @@ proxies:
   security_scheme: tls
   proto: trojan
   peer: uuu-2-8uuu.ccc3cosmo.top
-- name: 🇺🇸 美国 | USA_4
+- name: 🇺🇸 美国 | USA_2
   type: trojan
   server: 5.223.51.84
   port: 443
@@ -5680,7 +5804,7 @@ proxies:
   security_scheme: tls
   proto: trojan
   peer: uuu-2-8uuu.ccc3cosmo.top
-- name: 🇲🇾 马来西亚 | MYS 2
+- name: ✅ 🇲🇾 马来西亚 | MYS 2
   type: trojan
   server: 62.171.141.237
   port: 2053
@@ -5757,7 +5881,7 @@ proxies:
     headers:
       User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/45.0.2454.101 Safari/537.36
     path: /assignment
-- name: 🇲🇾 马来西亚 | MYS 4
+- name: ✅ 🇲🇾 马来西亚 | MYS 4
   type: trojan
   server: 85.237.207.141
   port: 443
@@ -5856,7 +5980,7 @@ proxies:
   sni: suyun.laowu.life
   skip-cert-verify: false
   udp: true
-- name: 🇹🇼 🇨🇳 台湾 | TWN
+- name: ✅ 🇹🇼 🇨🇳 台湾 | TWN
   type: trojan
   server: t2w2t2w2.bpca2026.top
   port: 443
@@ -5902,7 +6026,7 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: 🇹🇼 🇨🇳 台湾 | TWN 2
+- name: ✅ 🇹🇼 🇨🇳 台湾 | TWN 2
   type: trojan
   server: zhilegelian444.bpca2026.top
   port: 443
@@ -5935,6 +6059,22 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: 🇭🇰 香港
+  server: 103.103.245.195
+  port: 443
+  type: vless
+  uuid: 0f5e46f5-195b-4c70-b04d-b2471d715d9b
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Nt_InxIol1BtTXG8wLPCwITwkLJmNGCguzhp8H6omm0
+    short-id: f31ed813a822380e
+  servername: www.vollcloud.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
 - name: ⚡ b2n.ir/v2ray-configs | 95
   type: vless
   server: 103.162.14.250
@@ -5952,24 +6092,8 @@ proxies:
   security_scheme: reality
   proto: vless
   peer: www.cloudflare.com
-- name: 🇭🇰 香港1
-  server: 103.234.53.85
-  port: 443
-  type: vless
-  uuid: 6495846c-991c-4e99-a555-da4f06599c4b
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: QWNeFVmJBxtOl64IBIAY5o1ism_k7QxxIFvxo3ogoRg
-    short-id: ad9b6a66314311a0
-  servername: www.apple.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
 - type: vless
-  name: ✅ US美国(mibei77.com 米贝节点分享) (38)
+  name: US美国(mibei77.com 米贝节点分享) (38)
   server: 104.17.139.12
   port: 8443
   uuid: b69cf773-da16-486e-afce-a45b94f998b3
@@ -6076,22 +6200,6 @@ proxies:
   security_scheme: tls
   proto: vless
   peer: crops-video.download
-- name: 🇭🇰 香港
-  server: 106.52.219.230
-  port: 20000
-  type: vless
-  uuid: d1c0feb6-2823-40cd-a86c-e3ed55e73ff2
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: FJSgf63ieakASGl03gZbFtB1pHVG8okvjw-pn-PxTQY
-    short-id: c41d95f02d4d56df
-  servername: www.apple.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
 - type: vless
   name: US美国(mibei77.com 米贝节点分享) (13)
   server: 107.149.188.211
@@ -6107,7 +6215,7 @@ proxies:
   reality-opts:
     public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
     short-id: d775f62d2182fd20
-- name: 🇫🇷 法国 | FRA
+- name: ✅ 🇫🇷 法国 | FRA
   type: vless
   server: 108.158.198.2
   port: 443
@@ -6590,6 +6698,22 @@ proxies:
   security_scheme: tls
   proto: vless
   peer: www.apple.com
+- name: 🇲🇾 马来西亚
+  server: 156.59.62.115
+  port: 443
+  type: vless
+  uuid: 5deae1c9-3e07-49ad-b71c-41bcd526796d
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: xHQGSWfxnwfQpiFfGcdj57iLNLx8E-DqLrx7RQ9uaFI
+    short-id: 7a42cb565ee4630a
+  servername: www.apple.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
 - name: '🇩🇪[www.v2nodes.com] vless-DE-1... #9'
   type: vless
   server: 159.195.207.238
@@ -6601,7 +6725,7 @@ proxies:
   proto: vless
   peer: 159.195.207.238
 - type: vless
-  name: ✅ SG新加坡(mibei77.com 米贝节点分享)
+  name: SG新加坡(mibei77.com 米贝节点分享)
   server: 161.118.227.139
   port: 8443
   uuid: b69cf773-da16-486e-afce-a45b94f998b3
@@ -6845,7 +6969,7 @@ proxies:
   ws-opts:
     path: /tyxyws
 - type: vless
-  name: ✅ US美国(mibei77.com 米贝节点分享) (19)
+  name: US美国(mibei77.com 米贝节点分享) (19)
   server: 172.66.0.118
   port: 8443
   uuid: b69cf773-da16-486e-afce-a45b94f998b3
@@ -6861,7 +6985,7 @@ proxies:
     headers:
       Host: senflarelink-node-m3bfbn.pages.dev
 - type: vless
-  name: ✅ US美国(mibei77.com 米贝节点分享) (15)
+  name: US美国(mibei77.com 米贝节点分享) (15)
   server: 172.66.0.172
   port: 443
   uuid: e53eacb6-cd30-4964-a57c-febcb5151b98
@@ -6877,7 +7001,7 @@ proxies:
     headers:
       Host: wallweb-4r0.pages.dev
 - type: vless
-  name: ✅ US美国(mibei77.com 米贝节点分享) (29)
+  name: US美国(mibei77.com 米贝节点分享) (29)
   server: 172.67.156.147
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
@@ -6893,7 +7017,7 @@ proxies:
     headers:
       Host: jp3.yohototo.top
 - type: vless
-  name: ✅ US美国(mibei77.com 米贝节点分享) (14)
+  name: US美国(mibei77.com 米贝节点分享) (14)
   server: 172.67.67.89
   port: 443
   uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
@@ -6912,6 +7036,22 @@ proxies:
     path: /?ed=2560
     headers:
       Host: 1.proxy2.us.ci.
+- name: 🇸🇬[www.v2nodes.com] vless-SG-2...
+  type: vless
+  server: 172.67.74.177
+  port: 2083
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+  tls: false
+  network: ws
+  sni: edge.yzkvm.top
+  servername: edge.yzkvm.top
+  ws-opts:
+    path: /fp=chromesecurity=tls
+    headers:
+      Host: edge.yzkvm.top
+  security_scheme: none
+  proto: vless
+  peer: edge.yzkvm.top
 - type: vless
   name: US美国(mibei77.com 米贝节点分享) (17)
   server: 172.96.192.167
@@ -7010,7 +7150,7 @@ proxies:
   security_scheme: tls
   proto: vless
   peer: rankbackoff.cleanfoodshop.org
-- name: ✅ 🇩🇴_多米尼加共和国
+- name: 🇩🇴_多米尼加共和国
   type: vless
   server: 181.36.229.212
   port: 443
@@ -7654,7 +7794,7 @@ proxies:
   security_scheme: reality
   proto: vless
   peer: thumbs.larchstatic.com
-- name: ✅ 🇩🇪_德国 (26)
+- name: 🇩🇪_德国 (26)
   type: vless
   server: 31.76.127.59
   port: 443
@@ -7702,7 +7842,7 @@ proxies:
   security_scheme: tls
   proto: vless
   peer: xzf.wzs.cs.do
-- name: 🇺🇸 美国 | USA_5
+- name: 🇺🇸 美国 | USA_4
   type: vless
   server: 3f36efx.us3.nodegate.club
   port: 443
@@ -8879,7 +9019,7 @@ proxies:
   proto: vless
   peer: assets.mediahubcorp.uk
 - type: vless
-  name: ✅ US美国(mibei77.com 米贝节点分享) (39)
+  name: US美国(mibei77.com 米贝节点分享) (39)
   server: assets2.plumstatic.com
   port: 443
   uuid: c9c0a897-3a9a-461d-9185-50654ed88180
@@ -10641,7 +10781,7 @@ proxies:
   security_scheme: tls
   proto: vless
   peer: ger10.starmy.store
-- name: '🏳[www.v2nodes.com] vless- #1'
+- name: '✅ 🏳[www.v2nodes.com] vless- #1'
   type: vless
   server: gery.dimoby.ir
   port: 80
@@ -10877,6 +11017,38 @@ proxies:
   security_scheme: reality
   proto: vless
   peer: www.hhgaa.cc
+- name: 🇰🇷 韩国
+  server: se1.kr.fastline0927.com
+  port: 443
+  type: vless
+  uuid: 4f2a8d29-99ad-4775-a7a5-10f56a70414b
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: hEQvdFmBWO9brCiQRp9qxS493ak_AxvUiAbThukwY1M
+    short-id: eae565feb749662c
+  servername: www.apple.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇹🇼 台湾6
+  server: se1.tw.fastline0927.com
+  port: 443
+  type: vless
+  uuid: 9a5548a6-411f-40b0-884f-546e30771741
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: ildWsvggGwooyfw00t-m-sDbYorhHKZ7ZMFfpPHfxnA
+    short-id: 6421c05faa2eddd7
+  servername: www.apple.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
 - name: 🇹🇼_台湾 (13)
   type: vless
   server: sky1.tw.fastline0927.com
@@ -10895,6 +11067,22 @@ proxies:
   security_scheme: reality
   proto: vless
   peer: www.apple.com
+- name: 🇹🇼 台湾1
+  server: sky2.tw.fastline0927.com
+  port: 443
+  type: vless
+  uuid: fcfa5730-09b4-4d98-bb4b-86cbe9d73d48
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: WbqaGptiDyTNTNIcYaezOCmmSJfli9mWY6hs30t-yz8
+    short-id: dd15c2dcc096ae67
+  servername: www.apple.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
 - alpn:
   - http/1.1
   client-fingerprint: chrome
@@ -11732,7 +11920,7 @@ proxies:
     path: /
     headers:
       Host: v7-e4v.pages.dev
-- name: ✅ 🇸🇮_斯洛文尼亚
+- name: 🇸🇮_斯洛文尼亚
   type: vless
   server: xray-bzvhnc.cranl.net
   port: 443
@@ -11748,7 +11936,7 @@ proxies:
   security_scheme: tls
   proto: vless
   peer: xray-bzvhnc.cranl.net
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
+- name: 英国+V2CROSS.COM
   type: vless
   server: xray-c02-3pkt1e.cranl.net
   port: 443
@@ -11758,7 +11946,7 @@ proxies:
   sni: xray-c02-3pkt1e.cranl.net
   servername: xray-c02-3pkt1e.cranl.net
   ws-opts:
-    path: /vlessfp=chrome
+    path: /vless
     headers:
       Host: xray-c02-3pkt1e.cranl.net
   security_scheme: tls
@@ -11876,6 +12064,38 @@ proxies:
     host: xuius.907737.xyz
     mode: auto
     path: /
+- name: 🇹🇼 台湾5
+  server: xw1.tw.fastline0927.com
+  port: 443
+  type: vless
+  uuid: 9770c2ad-b14d-4830-87fd-6032331fdab9
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: YtwDx6ADPfWS2nZ4rfOyhAviKvPhZH5O2znWd-wW-XY
+    short-id: dabd7ab0701e8e66
+  servername: www.hdtou.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇹🇼 台湾8
+  server: xw600.tw.fastinterbf.com
+  port: 443
+  type: vless
+  uuid: f3d6326a-795c-4cd7-bd2a-13ef05ec93a3
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 4OC3KaKmVLLb1opkA9C0HdcATtIJlYy_VQlkCMm0eVc
+    short-id: 7dfc093ffd580612
+  servername: www.apple.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
 - name: BR 🇧🇷 | @Raydikalx | AC00FD
   type: vmess
   server: 103.14.27.207
@@ -12098,6 +12318,19 @@ proxies:
   sni: 23.158.72.131
   proto: vmess
   peer: 23.158.72.131
+- name: DE 🇩🇪 | @Raydikalx | FBE84C
+  type: vmess
+  server: 23.165.200.150
+  port: 52080
+  uuid: 672cdade-bb05-4c86-b578-e5d09b79524a
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: http
+  security_scheme: none
+  sni: down-cdn.dingtalk.com
+  proto: vmess
+  peer: down-cdn.dingtalk.com
 - name: US 🇺🇸 | @Raydikalx | C8BB96
   type: vmess
   server: 366-1095.rabbitpro-in-3.com
