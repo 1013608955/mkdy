@@ -1,6 +1,6 @@
 # Auto-merged subscription (mkdy) — full Clash config with rules
 # sources: s.txt, s1.txt, s2.txt + s2-clash-1.yaml, s2-clash-2.yaml, s2-clash-3.yaml, s2-clash-4.yaml, s2-clash-5.yaml, s2-clash-6.yaml
-# raw=948 unique=733 groups=3 rules=516
+# raw=949 unique=733 groups=3 rules=516
 mode: rule
 log-level: info
 mixed-port: 7890
@@ -145,7 +145,7 @@ proxy-groups:
   - ❓Other_36|1.2MB/s|TK-RO|GPT⁺-RO
   - ✅ 🇱🇻LV_2|2.8MB/s|TK-LV|YT-US|GPT⁺-LV
   - ✅ ❓Other_56|2.3MB/s|TK-AL|YT-US|GPT⁺-AL|GM-AL
-  - ❓Other_21|2.0MB/s|TK-DE|GPT⁺-DE|GM-DE
+  - ✅ ❓Other_21|2.0MB/s|TK-DE|GPT⁺-DE|GM-DE
   - ❓Other_4|3.5MB/s|YT-KR|GPT⁺-KR|GM-KR
   - ✅ ❓Other_37|2.2MB/s|TK-EE|GPT⁺-EE
   - 🇬🇧GB_3|2.2MB/s|TK-GB|GPT⁺-GB|GM-GB
@@ -247,7 +247,8 @@ proxy-groups:
   - '[peasoft/NoMoreWalls]🇨🇦[www.v2nodes.com] ss-CA-1538...'
   - '[peasoft/NoMoreWalls]🇨🇦[www.v2nodes.com] ss-CA-1557...'
   - '[peasoft/NoMoreWalls]🇨🇦[www.v2nodes.com] ss-CA-1559...'
-  - 🇨🇦 加拿大-BEAUHARNOIS-2
+  - '[peasoft/NoMoreWalls]🇨🇦[www.v2nodes.com] ss-CA-1546...'
+  - '[peasoft/NoMoreWalls]🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
   - '[peasoft/NoMoreWalls]🇩🇪[www.v2nodes.com] ss-DE-1592...'
   - '[peasoft/NoMoreWalls]🇨🇭[www.v2nodes.com] ss-CH-1615... #1'
   - '[peasoft/NoMoreWalls]🏳[www.v2nodes.com] ss-'
@@ -302,7 +303,7 @@ proxy-groups:
   - ✅ 🇺🇸_美国 (2)
   - 🇺🇸 美国高速-AI专用-1A
   - 🇩🇪DE_1|762KB/s
-  - ⚡ b2n.ir/v2ray-configs | 5
+  - 🇹🇼 台湾1
   - 🇹🇭_泰国
   - 🇭🇰_香港 (4)
   - 🇭🇰_香港 (3)
@@ -386,6 +387,7 @@ proxy-groups:
   - HK香港(mibei77.com 米贝节点分享) (14)
   - HK香港(mibei77.com 米贝节点分享) (10)
   - 🇻🇳_越南
+  - 芬兰+V2CROSS.COM
   - ✅ 🇳🇱 荷兰 | NLD_2
   - 🇯🇵_日本 (6)
   - 🇯🇵_日本 (14)
@@ -461,7 +463,7 @@ proxy-groups:
   - 🇸🇨_塞舌尔 (14)
   - 🇵🇱_波兰 (4)
   - 🇵🇱_波兰 (3)
-  - 🇺🇸 美国 | USA_3
+  - 🇺🇸 美国 | USA
   - 🇨🇭_瑞士 (3)
   - 🇸🇬_新加坡 (8)
   - 🇩🇪_德国 (8)
@@ -651,9 +653,9 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (36)
   - 🇭🇰 香港 | HKG
   - 🇺🇸US_6|268KB/s|YT-NL|GPT⁺|0%
-  - 🇯🇵 日本 | JPN_2
-  - 🇯🇵 日本 | JPN_3
   - 🇯🇵 日本 | JPN
+  - 🇯🇵 日本 | JPN_3
+  - 🇯🇵 日本 | JPN_2
   - 🇯🇵 日本 | JPN_5
   - 🇯🇵 日本 | JPN_4
   - 🇳🇱_荷兰 (4)
@@ -661,14 +663,14 @@ proxy-groups:
   - 🇳🇴_挪威 (2)
   - 🇺🇸US_5|290KB/s|YT-NL|GPT⁺|NF|0%
   - 🇳🇱 荷兰 | NLD
+  - 🇸🇬 新加坡 | SGP
+  - 🇸🇬 新加坡 | SGP_2
   - 🇺🇸US_8|259KB/s|YT-US|GPT⁺|NF|0%
   - 🇷🇸_塞尔维亚
   - 🇫🇮_芬兰 (2)
   - ⚡ b2n.ir/v2ray-configs | 415
   - 🇹🇼 🇨🇳 台湾 | TWN
   - 🇩🇪DE_4|351KB/s|GPT⁺|NF|17%
-  - 🇺🇸 美国 | USA
-  - 🇺🇸 美国 | USA_2
   - NL荷兰(mibei77.com 米贝节点分享) (4)
   - XRAY-VLESS直连
   - XRAY-TLS2053
@@ -724,8 +726,6 @@ proxy-groups:
   - 🇺🇸US_5|2.9MB/s|YT-US|GPT⁺-US|GM-US
   - 🇺🇸US_4|2.4MB/s|YT-US|GPT⁺-US|GM-US
   - 🇻🇳VN-103.166.183.226-0387
-  - 🏁RELAY-104.19.47.27-1316
-  - US 🇺🇸 | @Raydikalx | 2C0839
   - DE 🇩🇪 | @Raydikalx | EC21A7
   - US 🇺🇸 | @Raydikalx | 4CCAC4
   - SG 🇸🇬 | @Raydikalx | 738D4E
@@ -734,9 +734,9 @@ proxy-groups:
   - US 🇺🇸 | @Raydikalx | F3EB13
   - US 🇺🇸 | @Raydikalx | 6BEF1B
   - JP 🇯🇵 | @Raydikalx | 50EB39
-  - 🇺🇸 美国 | USA_4
-  - 🇺🇸 美国 | USA_5
-  - US 🇺🇸 | @Raydikalx | B889FD
+  - 🇺🇸 美国 | USA_2
+  - 🇺🇸 美国 | USA_3
+  - CA 🇨🇦 | @Raydikalx | E1C3C4
   - RU 🇷🇺 | @Raydikalx | D784E0
   - IN 🇮🇳 | @Raydikalx | E11230
   - ✅ 🇺🇸_美国 (4)
@@ -744,6 +744,7 @@ proxy-groups:
   - JP 🇯🇵 | @Raydikalx | 078A2B
   - US 🇺🇸 | @Raydikalx | 0B7B7C
   - US 🇺🇸 | @Raydikalx | 836C7D
+  - US 🇺🇸 | @Raydikalx | 43D142
   - 🇺🇸 硅谷-01-1A
   - 🇺🇸 硅谷-01-1F
   - 🇺🇸 硅谷-01-1E
@@ -760,19 +761,18 @@ proxy-groups:
   - DE 🇩🇪 | @Raydikalx | E9A338
   - ID 🇮🇩 | @Raydikalx | 58DF62
   - KR 🇰🇷 | @Raydikalx | 86E5FC
-  - US 🇺🇸 | @Raydikalx | AD7574
   - US 🇺🇸 | @Raydikalx | F15D9F
   - 🇺🇸US-103.224.182.215-1187
   - KR 🇰🇷 | @Raydikalx | E9BB1E
   - US 🇺🇸 | @Raydikalx | 77FF60
+  - CA 🇨🇦 | @Raydikalx | 88867B
   - IR 🇮🇷 | @Raydikalx | D42883
   - IR 🇮🇷 | @Raydikalx | F2E52B
-  - 🏁RELAY-104.16.149.244-0765
   - FR 🇫🇷 | @Raydikalx | 22152B
   - 🇺🇸US-162.0.232.36-5001
   - JP 🇯🇵 | @Raydikalx | 63A33B
+  - 🏁RELAY-104.26.9.156-0733
   - HK 🇭🇰 | @Raydikalx | 2E825C
-  - US 🇺🇸 | @Raydikalx | BE6BD0
   - DE 🇩🇪 | @Raydikalx | 3DA64C
   - DE 🇩🇪 | @Raydikalx | 3A1FAD
   - US 🇺🇸 | @Raydikalx | CA4A1E
@@ -881,7 +881,7 @@ proxy-groups:
   - ❓Other_36|1.2MB/s|TK-RO|GPT⁺-RO
   - ✅ 🇱🇻LV_2|2.8MB/s|TK-LV|YT-US|GPT⁺-LV
   - ✅ ❓Other_56|2.3MB/s|TK-AL|YT-US|GPT⁺-AL|GM-AL
-  - ❓Other_21|2.0MB/s|TK-DE|GPT⁺-DE|GM-DE
+  - ✅ ❓Other_21|2.0MB/s|TK-DE|GPT⁺-DE|GM-DE
   - ❓Other_4|3.5MB/s|YT-KR|GPT⁺-KR|GM-KR
   - ✅ ❓Other_37|2.2MB/s|TK-EE|GPT⁺-EE
   - 🇬🇧GB_3|2.2MB/s|TK-GB|GPT⁺-GB|GM-GB
@@ -983,7 +983,8 @@ proxy-groups:
   - '[peasoft/NoMoreWalls]🇨🇦[www.v2nodes.com] ss-CA-1538...'
   - '[peasoft/NoMoreWalls]🇨🇦[www.v2nodes.com] ss-CA-1557...'
   - '[peasoft/NoMoreWalls]🇨🇦[www.v2nodes.com] ss-CA-1559...'
-  - 🇨🇦 加拿大-BEAUHARNOIS-2
+  - '[peasoft/NoMoreWalls]🇨🇦[www.v2nodes.com] ss-CA-1546...'
+  - '[peasoft/NoMoreWalls]🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
   - '[peasoft/NoMoreWalls]🇩🇪[www.v2nodes.com] ss-DE-1592...'
   - '[peasoft/NoMoreWalls]🇨🇭[www.v2nodes.com] ss-CH-1615... #1'
   - '[peasoft/NoMoreWalls]🏳[www.v2nodes.com] ss-'
@@ -1038,7 +1039,7 @@ proxy-groups:
   - ✅ 🇺🇸_美国 (2)
   - 🇺🇸 美国高速-AI专用-1A
   - 🇩🇪DE_1|762KB/s
-  - ⚡ b2n.ir/v2ray-configs | 5
+  - 🇹🇼 台湾1
   - 🇹🇭_泰国
   - 🇭🇰_香港 (4)
   - 🇭🇰_香港 (3)
@@ -1122,6 +1123,7 @@ proxy-groups:
   - HK香港(mibei77.com 米贝节点分享) (14)
   - HK香港(mibei77.com 米贝节点分享) (10)
   - 🇻🇳_越南
+  - 芬兰+V2CROSS.COM
   - ✅ 🇳🇱 荷兰 | NLD_2
   - 🇯🇵_日本 (6)
   - 🇯🇵_日本 (14)
@@ -1197,7 +1199,7 @@ proxy-groups:
   - 🇸🇨_塞舌尔 (14)
   - 🇵🇱_波兰 (4)
   - 🇵🇱_波兰 (3)
-  - 🇺🇸 美国 | USA_3
+  - 🇺🇸 美国 | USA
   - 🇨🇭_瑞士 (3)
   - 🇸🇬_新加坡 (8)
   - 🇩🇪_德国 (8)
@@ -1387,9 +1389,9 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (36)
   - 🇭🇰 香港 | HKG
   - 🇺🇸US_6|268KB/s|YT-NL|GPT⁺|0%
-  - 🇯🇵 日本 | JPN_2
-  - 🇯🇵 日本 | JPN_3
   - 🇯🇵 日本 | JPN
+  - 🇯🇵 日本 | JPN_3
+  - 🇯🇵 日本 | JPN_2
   - 🇯🇵 日本 | JPN_5
   - 🇯🇵 日本 | JPN_4
   - 🇳🇱_荷兰 (4)
@@ -1397,14 +1399,14 @@ proxy-groups:
   - 🇳🇴_挪威 (2)
   - 🇺🇸US_5|290KB/s|YT-NL|GPT⁺|NF|0%
   - 🇳🇱 荷兰 | NLD
+  - 🇸🇬 新加坡 | SGP
+  - 🇸🇬 新加坡 | SGP_2
   - 🇺🇸US_8|259KB/s|YT-US|GPT⁺|NF|0%
   - 🇷🇸_塞尔维亚
   - 🇫🇮_芬兰 (2)
   - ⚡ b2n.ir/v2ray-configs | 415
   - 🇹🇼 🇨🇳 台湾 | TWN
   - 🇩🇪DE_4|351KB/s|GPT⁺|NF|17%
-  - 🇺🇸 美国 | USA
-  - 🇺🇸 美国 | USA_2
   - NL荷兰(mibei77.com 米贝节点分享) (4)
   - XRAY-VLESS直连
   - XRAY-TLS2053
@@ -1460,8 +1462,6 @@ proxy-groups:
   - 🇺🇸US_5|2.9MB/s|YT-US|GPT⁺-US|GM-US
   - 🇺🇸US_4|2.4MB/s|YT-US|GPT⁺-US|GM-US
   - 🇻🇳VN-103.166.183.226-0387
-  - 🏁RELAY-104.19.47.27-1316
-  - US 🇺🇸 | @Raydikalx | 2C0839
   - DE 🇩🇪 | @Raydikalx | EC21A7
   - US 🇺🇸 | @Raydikalx | 4CCAC4
   - SG 🇸🇬 | @Raydikalx | 738D4E
@@ -1470,9 +1470,9 @@ proxy-groups:
   - US 🇺🇸 | @Raydikalx | F3EB13
   - US 🇺🇸 | @Raydikalx | 6BEF1B
   - JP 🇯🇵 | @Raydikalx | 50EB39
-  - 🇺🇸 美国 | USA_4
-  - 🇺🇸 美国 | USA_5
-  - US 🇺🇸 | @Raydikalx | B889FD
+  - 🇺🇸 美国 | USA_2
+  - 🇺🇸 美国 | USA_3
+  - CA 🇨🇦 | @Raydikalx | E1C3C4
   - RU 🇷🇺 | @Raydikalx | D784E0
   - IN 🇮🇳 | @Raydikalx | E11230
   - ✅ 🇺🇸_美国 (4)
@@ -1480,6 +1480,7 @@ proxy-groups:
   - JP 🇯🇵 | @Raydikalx | 078A2B
   - US 🇺🇸 | @Raydikalx | 0B7B7C
   - US 🇺🇸 | @Raydikalx | 836C7D
+  - US 🇺🇸 | @Raydikalx | 43D142
   - 🇺🇸 硅谷-01-1A
   - 🇺🇸 硅谷-01-1F
   - 🇺🇸 硅谷-01-1E
@@ -1496,19 +1497,18 @@ proxy-groups:
   - DE 🇩🇪 | @Raydikalx | E9A338
   - ID 🇮🇩 | @Raydikalx | 58DF62
   - KR 🇰🇷 | @Raydikalx | 86E5FC
-  - US 🇺🇸 | @Raydikalx | AD7574
   - US 🇺🇸 | @Raydikalx | F15D9F
   - 🇺🇸US-103.224.182.215-1187
   - KR 🇰🇷 | @Raydikalx | E9BB1E
   - US 🇺🇸 | @Raydikalx | 77FF60
+  - CA 🇨🇦 | @Raydikalx | 88867B
   - IR 🇮🇷 | @Raydikalx | D42883
   - IR 🇮🇷 | @Raydikalx | F2E52B
-  - 🏁RELAY-104.16.149.244-0765
   - FR 🇫🇷 | @Raydikalx | 22152B
   - 🇺🇸US-162.0.232.36-5001
   - JP 🇯🇵 | @Raydikalx | 63A33B
+  - 🏁RELAY-104.26.9.156-0733
   - HK 🇭🇰 | @Raydikalx | 2E825C
-  - US 🇺🇸 | @Raydikalx | BE6BD0
   - DE 🇩🇪 | @Raydikalx | 3DA64C
   - DE 🇩🇪 | @Raydikalx | 3A1FAD
   - US 🇺🇸 | @Raydikalx | CA4A1E
@@ -1619,7 +1619,7 @@ proxy-groups:
   - ❓Other_36|1.2MB/s|TK-RO|GPT⁺-RO
   - ✅ 🇱🇻LV_2|2.8MB/s|TK-LV|YT-US|GPT⁺-LV
   - ✅ ❓Other_56|2.3MB/s|TK-AL|YT-US|GPT⁺-AL|GM-AL
-  - ❓Other_21|2.0MB/s|TK-DE|GPT⁺-DE|GM-DE
+  - ✅ ❓Other_21|2.0MB/s|TK-DE|GPT⁺-DE|GM-DE
   - ❓Other_4|3.5MB/s|YT-KR|GPT⁺-KR|GM-KR
   - ✅ ❓Other_37|2.2MB/s|TK-EE|GPT⁺-EE
   - 🇬🇧GB_3|2.2MB/s|TK-GB|GPT⁺-GB|GM-GB
@@ -1721,7 +1721,8 @@ proxy-groups:
   - '[peasoft/NoMoreWalls]🇨🇦[www.v2nodes.com] ss-CA-1538...'
   - '[peasoft/NoMoreWalls]🇨🇦[www.v2nodes.com] ss-CA-1557...'
   - '[peasoft/NoMoreWalls]🇨🇦[www.v2nodes.com] ss-CA-1559...'
-  - 🇨🇦 加拿大-BEAUHARNOIS-2
+  - '[peasoft/NoMoreWalls]🇨🇦[www.v2nodes.com] ss-CA-1546...'
+  - '[peasoft/NoMoreWalls]🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
   - '[peasoft/NoMoreWalls]🇩🇪[www.v2nodes.com] ss-DE-1592...'
   - '[peasoft/NoMoreWalls]🇨🇭[www.v2nodes.com] ss-CH-1615... #1'
   - '[peasoft/NoMoreWalls]🏳[www.v2nodes.com] ss-'
@@ -1776,7 +1777,7 @@ proxy-groups:
   - ✅ 🇺🇸_美国 (2)
   - 🇺🇸 美国高速-AI专用-1A
   - 🇩🇪DE_1|762KB/s
-  - ⚡ b2n.ir/v2ray-configs | 5
+  - 🇹🇼 台湾1
   - 🇹🇭_泰国
   - 🇭🇰_香港 (4)
   - 🇭🇰_香港 (3)
@@ -1860,6 +1861,7 @@ proxy-groups:
   - HK香港(mibei77.com 米贝节点分享) (14)
   - HK香港(mibei77.com 米贝节点分享) (10)
   - 🇻🇳_越南
+  - 芬兰+V2CROSS.COM
   - ✅ 🇳🇱 荷兰 | NLD_2
   - 🇯🇵_日本 (6)
   - 🇯🇵_日本 (14)
@@ -1935,7 +1937,7 @@ proxy-groups:
   - 🇸🇨_塞舌尔 (14)
   - 🇵🇱_波兰 (4)
   - 🇵🇱_波兰 (3)
-  - 🇺🇸 美国 | USA_3
+  - 🇺🇸 美国 | USA
   - 🇨🇭_瑞士 (3)
   - 🇸🇬_新加坡 (8)
   - 🇩🇪_德国 (8)
@@ -2125,9 +2127,9 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (36)
   - 🇭🇰 香港 | HKG
   - 🇺🇸US_6|268KB/s|YT-NL|GPT⁺|0%
-  - 🇯🇵 日本 | JPN_2
-  - 🇯🇵 日本 | JPN_3
   - 🇯🇵 日本 | JPN
+  - 🇯🇵 日本 | JPN_3
+  - 🇯🇵 日本 | JPN_2
   - 🇯🇵 日本 | JPN_5
   - 🇯🇵 日本 | JPN_4
   - 🇳🇱_荷兰 (4)
@@ -2135,14 +2137,14 @@ proxy-groups:
   - 🇳🇴_挪威 (2)
   - 🇺🇸US_5|290KB/s|YT-NL|GPT⁺|NF|0%
   - 🇳🇱 荷兰 | NLD
+  - 🇸🇬 新加坡 | SGP
+  - 🇸🇬 新加坡 | SGP_2
   - 🇺🇸US_8|259KB/s|YT-US|GPT⁺|NF|0%
   - 🇷🇸_塞尔维亚
   - 🇫🇮_芬兰 (2)
   - ⚡ b2n.ir/v2ray-configs | 415
   - 🇹🇼 🇨🇳 台湾 | TWN
   - 🇩🇪DE_4|351KB/s|GPT⁺|NF|17%
-  - 🇺🇸 美国 | USA
-  - 🇺🇸 美国 | USA_2
   - NL荷兰(mibei77.com 米贝节点分享) (4)
   - XRAY-VLESS直连
   - XRAY-TLS2053
@@ -2198,8 +2200,6 @@ proxy-groups:
   - 🇺🇸US_5|2.9MB/s|YT-US|GPT⁺-US|GM-US
   - 🇺🇸US_4|2.4MB/s|YT-US|GPT⁺-US|GM-US
   - 🇻🇳VN-103.166.183.226-0387
-  - 🏁RELAY-104.19.47.27-1316
-  - US 🇺🇸 | @Raydikalx | 2C0839
   - DE 🇩🇪 | @Raydikalx | EC21A7
   - US 🇺🇸 | @Raydikalx | 4CCAC4
   - SG 🇸🇬 | @Raydikalx | 738D4E
@@ -2208,9 +2208,9 @@ proxy-groups:
   - US 🇺🇸 | @Raydikalx | F3EB13
   - US 🇺🇸 | @Raydikalx | 6BEF1B
   - JP 🇯🇵 | @Raydikalx | 50EB39
-  - 🇺🇸 美国 | USA_4
-  - 🇺🇸 美国 | USA_5
-  - US 🇺🇸 | @Raydikalx | B889FD
+  - 🇺🇸 美国 | USA_2
+  - 🇺🇸 美国 | USA_3
+  - CA 🇨🇦 | @Raydikalx | E1C3C4
   - RU 🇷🇺 | @Raydikalx | D784E0
   - IN 🇮🇳 | @Raydikalx | E11230
   - ✅ 🇺🇸_美国 (4)
@@ -2218,6 +2218,7 @@ proxy-groups:
   - JP 🇯🇵 | @Raydikalx | 078A2B
   - US 🇺🇸 | @Raydikalx | 0B7B7C
   - US 🇺🇸 | @Raydikalx | 836C7D
+  - US 🇺🇸 | @Raydikalx | 43D142
   - 🇺🇸 硅谷-01-1A
   - 🇺🇸 硅谷-01-1F
   - 🇺🇸 硅谷-01-1E
@@ -2234,19 +2235,18 @@ proxy-groups:
   - DE 🇩🇪 | @Raydikalx | E9A338
   - ID 🇮🇩 | @Raydikalx | 58DF62
   - KR 🇰🇷 | @Raydikalx | 86E5FC
-  - US 🇺🇸 | @Raydikalx | AD7574
   - US 🇺🇸 | @Raydikalx | F15D9F
   - 🇺🇸US-103.224.182.215-1187
   - KR 🇰🇷 | @Raydikalx | E9BB1E
   - US 🇺🇸 | @Raydikalx | 77FF60
+  - CA 🇨🇦 | @Raydikalx | 88867B
   - IR 🇮🇷 | @Raydikalx | D42883
   - IR 🇮🇷 | @Raydikalx | F2E52B
-  - 🏁RELAY-104.16.149.244-0765
   - FR 🇫🇷 | @Raydikalx | 22152B
   - 🇺🇸US-162.0.232.36-5001
   - JP 🇯🇵 | @Raydikalx | 63A33B
+  - 🏁RELAY-104.26.9.156-0733
   - HK 🇭🇰 | @Raydikalx | 2E825C
-  - US 🇺🇸 | @Raydikalx | BE6BD0
   - DE 🇩🇪 | @Raydikalx | 3DA64C
   - DE 🇩🇪 | @Raydikalx | 3A1FAD
   - US 🇺🇸 | @Raydikalx | CA4A1E
@@ -3443,7 +3443,7 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- name: ❓Other_21|2.0MB/s|TK-DE|GPT⁺-DE|GM-DE
+- name: ✅ ❓Other_21|2.0MB/s|TK-DE|GPT⁺-DE|GM-DE
   port: 443
   server: 87.249.132.97
   sin: https://t.me/WangCai2🇨🇳
@@ -4290,13 +4290,24 @@ proxies:
   security_scheme: aead
   proto: ss
   peer: 51.222.141.125
-- name: 🇨🇦 加拿大-BEAUHARNOIS-2
+- name: '[peasoft/NoMoreWalls]🇨🇦[www.v2nodes.com] ss-CA-1546...'
+  type: ss
   server: 51.222.155.113
   port: 5601
-  type: ss
   cipher: aes-256-gcm
   password: Y6R9pAtvxxzmGC
-  udp: true
+  security_scheme: aead
+  proto: ss
+  peer: 51.222.155.113
+- name: '[peasoft/NoMoreWalls]🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
+  type: ss
+  server: 51.222.155.32
+  port: 5003
+  cipher: aes-256-gcm
+  password: g5MeD6Ft3CWlJId
+  security_scheme: aead
+  proto: ss
+  peer: 51.222.155.32
 - name: '[peasoft/NoMoreWalls]🇩🇪[www.v2nodes.com] ss-DE-1592...'
   type: ss
   server: 57.129.113.16
@@ -4887,17 +4898,14 @@ proxies:
     headers:
       User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2490.80 Safari/537.36
     path: /@BlueKnight_net--@BlueKnight_net--@BlueKnight_net
-- name: ⚡ b2n.ir/v2ray-configs | 5
-  type: trojan
+- name: 🇹🇼 台湾1
   server: zhilegelian444.bpca2026.top
   port: 443
+  type: trojan
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  tls: true
-  network: tcp
   sni: zhilegelian444.bpca2026.top
-  security_scheme: tls
-  proto: trojan
-  peer: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  udp: true
 - name: 🇹🇭_泰国
   type: vless
   server: 103.107.53.42
@@ -6266,6 +6274,23 @@ proxies:
   security_scheme: tls
   proto: vless
   peer: tvvtvtv.pages.dev
+- name: 芬兰+V2CROSS.COM
+  type: vless
+  server: 164.5.225.125
+  port: 443
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  tls: true
+  network: tcp
+  sni: 55661dt.nl9.hopnode.icu
+  servername: 55661dt.nl9.hopnode.icu
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+    spider-x: ''
+    fingerprint: firefox
+  security_scheme: reality
+  proto: vless
+  peer: 55661dt.nl9.hopnode.icu
 - name: ✅ 🇳🇱 荷兰 | NLD_2
   type: vless
   server: 165.231.104.218
@@ -7501,7 +7526,7 @@ proxies:
   security_scheme: reality
   proto: vless
   peer: da1c91t.es2.hopnode.icu
-- name: 🇺🇸 美国 | USA_3
+- name: 🇺🇸 美国 | USA
   type: vless
   server: 199.195.254.136
   port: 27393
@@ -10360,7 +10385,7 @@ proxies:
       User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2490.80 Safari/537.36
     path: /ws/7a2e8d77-fef6-77a9-5b70-b233dff53db4
   xudp: true
-- name: 🇯🇵 日本 | JPN_2
+- name: 🇯🇵 日本 | JPN
   type: vless
   server: jp-03.xinghang.org
   port: 443
@@ -10396,7 +10421,7 @@ proxies:
   security_scheme: reality
   proto: vless
   peer: jp-04.xinghang.org
-- name: 🇯🇵 日本 | JPN
+- name: 🇯🇵 日本 | JPN_2
   type: vless
   server: jp-cloudf.cloud4orbit.com
   port: 443
@@ -10534,6 +10559,42 @@ proxies:
   security_scheme: tls
   proto: vless
   peer: ru-nltw1.wemakecode.ru
+- name: 🇸🇬 新加坡 | SGP
+  type: vless
+  server: sg-02.xinghang.org
+  port: 443
+  uuid: 9954bea0-c285-466a-a202-56be02073c0a
+  flow: xtls-rprx-vision
+  tls: true
+  network: tcp
+  sni: sg-02.xinghang.org
+  servername: sg-02.xinghang.org
+  reality-opts:
+    public-key: 6QGjwJ_tQY1vcyI2RBj7rZR72d_6yNQqc-Zvq-T862A
+    short-id: 7d41ef026f176744
+    spider-x: ''
+    fingerprint: chrome
+  security_scheme: reality
+  proto: vless
+  peer: sg-02.xinghang.org
+- name: 🇸🇬 新加坡 | SGP_2
+  type: vless
+  server: sg-03.xinghang.org
+  port: 443
+  uuid: 9954bea0-c285-466a-a202-56be02073c0a
+  flow: xtls-rprx-vision
+  tls: true
+  network: tcp
+  sni: sg-03.xinghang.org
+  servername: sg-03.xinghang.org
+  reality-opts:
+    public-key: 8CvIzNnn58Yhky3eyp8b5a22Qn6hkkOndGbZ26Yc9js
+    short-id: 528c419968d84616
+    spider-x: ''
+    fingerprint: chrome
+  security_scheme: reality
+  proto: vless
+  peer: sg-03.xinghang.org
 - alpn:
   - http/1.1
   client-fingerprint: chrome
@@ -10625,38 +10686,6 @@ proxies:
     headers:
       Host: uwu.blueknightnet.qzz.io
     path: /@BlueKnight_net--@BlueKnight_net
-- name: 🇺🇸 美国 | USA
-  type: vless
-  server: ustv.hkdsync.com
-  port: 443
-  uuid: 47e6a676-0816-45b7-a490-39693282aff3
-  tls: true
-  network: ws
-  sni: us-dl1.fileuscloud.xyz
-  servername: us-dl1.fileuscloud.xyz
-  ws-opts:
-    path: /uslag
-    headers:
-      Host: us-dl1.fileuscloud.xyz
-  security_scheme: tls
-  proto: vless
-  peer: us-dl1.fileuscloud.xyz
-- name: 🇺🇸 美国 | USA_2
-  type: vless
-  server: ustv.hkdsync.com
-  port: 2053
-  uuid: 47e6a676-0816-45b7-a490-39693282aff3
-  tls: true
-  network: ws
-  sni: us-dl3.fileuscloud.xyz
-  servername: us-dl3.fileuscloud.xyz
-  ws-opts:
-    path: /uslag
-    headers:
-      Host: us-dl3.fileuscloud.xyz
-  security_scheme: tls
-  proto: vless
-  peer: us-dl3.fileuscloud.xyz
 - type: vless
   name: NL荷兰(mibei77.com 米贝节点分享) (4)
   server: v1.fi-9.ccwu.cc
@@ -11471,40 +11500,6 @@ proxies:
   sni: dl.kgvn.garenanow.com
   proto: vmess
   peer: dl.kgvn.garenanow.com
-- name: 🏁RELAY-104.19.47.27-1316
-  type: vmess
-  server: 104.19.47.27
-  port: 2086
-  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws-opts:
-    path: github.com/Alvin9999
-    headers:
-      Host: ip1.1457230.xyz
-  security_scheme: none
-  sni: ip1.1457230.xyz
-  proto: vmess
-  peer: ip1.1457230.xyz
-- name: US 🇺🇸 | @Raydikalx | 2C0839
-  type: vmess
-  server: 104.21.224.174
-  port: 80
-  uuid: 7022982f-da4c-48c9-c660-b2315abdcf7e
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws-opts:
-    path: /?ed=2048&Telegram🇨🇳
-    headers:
-      Host: a.prapt1.ir
-  security_scheme: none
-  sni: a.prapt1.ir
-  proto: vmess
-  peer: a.prapt1.ir
 - name: DE 🇩🇪 | @Raydikalx | EC21A7
   type: vmess
   server: 111.88.74.167
@@ -11630,7 +11625,7 @@ proxies:
   sni: zoom.us
   proto: vmess
   peer: zoom.us
-- name: 🇺🇸 美国 | USA_4
+- name: 🇺🇸 美国 | USA_2
   type: vmess
   server: 172.245.106.236
   port: 23567
@@ -11643,7 +11638,7 @@ proxies:
   sni: down-cdn.dingtalk.com
   proto: vmess
   peer: down-cdn.dingtalk.com
-- name: 🇺🇸 美国 | USA_5
+- name: 🇺🇸 美国 | USA_3
   type: vmess
   server: 172.245.106.236
   port: 52080
@@ -11656,24 +11651,23 @@ proxies:
   sni: down-cdn.dingtalk.com
   proto: vmess
   peer: down-cdn.dingtalk.com
-- name: US 🇺🇸 | @Raydikalx | B889FD
+- name: CA 🇨🇦 | @Raydikalx | E1C3C4
   type: vmess
-  server: 172.67.195.146
-  port: 443
-  uuid: f5f0babe-aea2-4f07-a1fc-3c9820253f49
+  server: 188.114.97.2
+  port: 80
+  uuid: c53b8706-7a23-486c-89c5-4dac1209ef11
   alterId: 0
-  cipher: auto
-  tls: true
+  cipher: none
+  tls: false
   network: ws
   ws-opts:
-    path: /Sydney3
+    path: /vmess
     headers:
-      Host: aus.lovehk.xyz
-  servername: aus.lovehk.xyz
-  security_scheme: tls
-  sni: aus.lovehk.xyz
+      Host: Be2.vmess.site.
+  security_scheme: none
+  sni: Be2.vmess.site.
   proto: vmess
-  peer: aus.lovehk.xyz
+  peer: Be2.vmess.site.
 - name: RU 🇷🇺 | @Raydikalx | D784E0
   type: vmess
   server: 194.226.142.120
@@ -11789,6 +11783,20 @@ proxies:
   sni: guanwang.awsno.com
   proto: vmess
   peer: guanwang.awsno.com
+- name: US 🇺🇸 | @Raydikalx | 43D142
+  type: vmess
+  server: 38.91.100.16
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: 38.91.100.16
+  security_scheme: tls
+  sni: 38.91.100.16
+  proto: vmess
+  peer: 38.91.100.16
 - name: 🇺🇸 硅谷-01-1A
   server: 43.130.35.53
   port: 10087
@@ -11994,23 +12002,6 @@ proxies:
   sni: ISroIsuAGFSTPkPJ.v.3dns.vip
   proto: vmess
   peer: ISroIsuAGFSTPkPJ.v.3dns.vip
-- name: US 🇺🇸 | @Raydikalx | AD7574
-  type: vmess
-  server: US032013.ssgreen.org
-  port: 443
-  uuid: 4b6411e3-914d-4d6c-b486-58b1b88f5c5f
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /wes
-    headers:
-      Host: US032013.ssgreen.org
-  security_scheme: tls
-  sni: US032013.ssgreen.org
-  proto: vmess
-  peer: US032013.ssgreen.org
 - name: US 🇺🇸 | @Raydikalx | F15D9F
   type: vmess
   server: USA.SixMax.ir
@@ -12075,6 +12066,19 @@ proxies:
   sni: avgobeat.org
   proto: vmess
   peer: avgobeat.org
+- name: CA 🇨🇦 | @Raydikalx | 88867B
+  type: vmess
+  server: bmi.ir.kolman.com.de
+  port: 80
+  uuid: cfe7a80d-34c6-46df-909d-2daa14f98136
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: httpupgrade
+  security_scheme: none
+  sni: 4n2TjrBWPojRe.6.server.marandcity.com.de.
+  proto: vmess
+  peer: 4n2TjrBWPojRe.6.server.marandcity.com.de.
 - name: IR 🇮🇷 | @Raydikalx | D42883
   type: vmess
   server: dashboard.afrapay.top
@@ -12101,23 +12105,6 @@ proxies:
   sni: dashboard.nixamarket.top
   proto: vmess
   peer: dashboard.nixamarket.top
-- name: 🏁RELAY-104.16.149.244-0765
-  type: vmess
-  server: fbi.gov
-  port: 2095
-  uuid: 18d96190-c10f-448f-a82a-2d36df5c3cde
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws-opts:
-    path: /github.com/Alvin9999
-    headers:
-      Host: ip20.6016725.xyz
-  security_scheme: none
-  sni: ip20.6016725.xyz
-  proto: vmess
-  peer: ip20.6016725.xyz
 - name: FR 🇫🇷 | @Raydikalx | 22152B
   type: vmess
   server: france.paydar.site
@@ -12161,6 +12148,23 @@ proxies:
   sni: lkqf7pi-g05.jp02-e3-vm0.entry.fr0528.art
   proto: vmess
   peer: lkqf7pi-g05.jp02-e3-vm0.entry.fr0528.art
+- name: 🏁RELAY-104.26.9.156-0733
+  type: vmess
+  server: malaysia.com
+  port: 2082
+  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  ws-opts:
+    path: github.com/Alvin9999
+    headers:
+      Host: ip26.6929198.xyz
+  security_scheme: none
+  sni: ip26.6929198.xyz
+  proto: vmess
+  peer: ip26.6929198.xyz
 - name: HK 🇭🇰 | @Raydikalx | 2E825C
   type: vmess
   server: mtckundigepwu3up.v.3dns.vip
@@ -12179,24 +12183,6 @@ proxies:
   sni: mtckundigepwu3up.v.3dns.vip
   proto: vmess
   peer: mtckundigepwu3up.v.3dns.vip
-- name: US 🇺🇸 | @Raydikalx | BE6BD0
-  type: vmess
-  server: nomino.11hi8itbaf.workers.dev
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /guanwang.awsno.com/hls/cctv5phd.m3u8
-    headers:
-      Host: nomino.11hi8itbaf.workers.dev
-  servername: nomino.11hi8itbaf.workers.dev
-  security_scheme: tls
-  sni: nomino.11hi8itbaf.workers.dev
-  proto: vmess
-  peer: nomino.11hi8itbaf.workers.dev
 - name: DE 🇩🇪 | @Raydikalx | 3DA64C
   type: vmess
   server: planb.mojcn.com.linuxlh.xin
