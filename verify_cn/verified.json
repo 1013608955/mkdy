@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-11T02:20:43Z",
+ "generated_at": "2026-12-11T03:19:15Z",
  "target": "https://www.google.com/generate_204",
- "count": 601,
- "ok": 86,
+ "count": 607,
+ "ok": 79,
  "nodes": [
   {
    "name": "✅ 🇭🇰 香港3",
    "proto": "anytls",
-   "ok": true,
-   "latency": 1.169,
+   "ok": false,
+   "latency": 0.0,
    "proxy": {
     "name": "✅ 🇭🇰 香港3",
     "server": "5641sdds.df6h451rh.xin",
@@ -20,13 +20,13 @@
     "sni": "images.ctfassets.net",
     "skip-cert-verify": true
    },
-   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 1169ms)"
+   "detail": "Timeout"
   },
   {
    "name": "✅ 🇹🇼 台湾2",
    "proto": "anytls",
    "ok": true,
-   "latency": 0.147,
+   "latency": 0.151,
    "proxy": {
     "name": "✅ 🇹🇼 台湾2",
     "server": "a54ge.df6h451rh.xin",
@@ -38,13 +38,13 @@
     "sni": "docs.microsoft.com",
     "skip-cert-verify": true
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 147ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 151ms)"
   },
   {
    "name": "✅ 🇹🇼 台湾3",
    "proto": "anytls",
    "ok": true,
-   "latency": 0.059,
+   "latency": 0.123,
    "proxy": {
     "name": "✅ 🇹🇼 台湾3",
     "server": "er8u54dh.df6h451rh.xin",
@@ -55,13 +55,13 @@
     "sni": "px.ads.linkedin.com",
     "skip-cert-verify": true
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 59ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 123ms)"
   },
   {
    "name": "✅ 🇭🇰 香港2",
    "proto": "anytls",
    "ok": true,
-   "latency": 0.08,
+   "latency": 0.053,
    "proxy": {
     "name": "✅ 🇭🇰 香港2",
     "server": "ibsdsf.df6h451rh.xin",
@@ -73,7 +73,7 @@
     "sni": "docs.microsoft.com",
     "skip-cert-verify": true
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 80ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 53ms)"
   },
   {
    "name": "🇹🇼 台湾",
@@ -94,30 +94,14 @@
    "detail": "Timeout"
   },
   {
-   "name": "🇦🇺AU_3|3.4MB/s|YT-AU|GPT⁺-AU|GM-AU",
-   "proto": "http",
-   "ok": true,
-   "latency": 0.431,
-   "proxy": {
-    "name": "🇦🇺AU_3|3.4MB/s|YT-AU|GPT⁺-AU|GM-AU",
-    "port": 443,
-    "server": "103.1.212.242",
-    "sin": "https://t.me/WangCai2🇨🇳",
-    "skip-cert-verify": true,
-    "tls": true,
-    "type": "http"
-   },
-   "detail": "ok via https://www.google.com/generate_204 (delay 431ms)"
-  },
-  {
-   "name": "✅ 🇦🇺AU_2|3.0MB/s|YT-AU|GPT⁺|GM-AU",
+   "name": "✅ 🇦🇺AU_3|3.4MB/s|YT-AU|GPT⁺-AU|GM-AU",
    "proto": "http",
    "ok": false,
    "latency": 0.0,
    "proxy": {
-    "name": "✅ 🇦🇺AU_2|3.0MB/s|YT-AU|GPT⁺|GM-AU",
+    "name": "✅ 🇦🇺AU_3|3.4MB/s|YT-AU|GPT⁺-AU|GM-AU",
     "port": 443,
-    "server": "103.1.213.210",
+    "server": "103.1.212.242",
     "sin": "https://t.me/WangCai2🇨🇳",
     "skip-cert-verify": true,
     "tls": true,
@@ -126,25 +110,41 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "🇦🇺AU_1|2.7MB/s|YT-AU|GPT⁺-AU|GM-AU",
+   "name": "🇦🇺AU_2|3.0MB/s|YT-AU|GPT⁺|GM-AU",
    "proto": "http",
    "ok": true,
-   "latency": 0.436,
+   "latency": 1.38,
    "proxy": {
-    "name": "🇦🇺AU_1|2.7MB/s|YT-AU|GPT⁺-AU|GM-AU",
+    "name": "🇦🇺AU_2|3.0MB/s|YT-AU|GPT⁺|GM-AU",
+    "port": 443,
+    "server": "103.1.213.210",
+    "sin": "https://t.me/WangCai2🇨🇳",
+    "skip-cert-verify": true,
+    "tls": true,
+    "type": "http"
+   },
+   "detail": "ok via https://www.google.com/generate_204 (delay 1380ms)"
+  },
+  {
+   "name": "✅ 🇦🇺AU_1|2.7MB/s|YT-AU|GPT⁺-AU|GM-AU",
+   "proto": "http",
+   "ok": true,
+   "latency": 0.46,
+   "proxy": {
+    "name": "✅ 🇦🇺AU_1|2.7MB/s|YT-AU|GPT⁺-AU|GM-AU",
     "port": 9443,
     "server": "103.107.197.146",
     "skip-cert-verify": true,
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 436ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 460ms)"
   },
   {
    "name": "✅ 🇸🇬SG_6|5.1MB/s|TK-SG|YT-SG|GPT⁺-JP|GM-SG",
    "proto": "http",
    "ok": true,
-   "latency": 0.433,
+   "latency": 0.466,
    "proxy": {
     "name": "✅ 🇸🇬SG_6|5.1MB/s|TK-SG|YT-SG|GPT⁺-JP|GM-SG",
     "port": 443,
@@ -154,13 +154,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 433ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 466ms)"
   },
   {
    "name": "✅ 🇦🇺AU_4|3.2MB/s|YT-AU|GPT⁺-AU|GM-AU",
    "proto": "http",
-   "ok": true,
-   "latency": 0.405,
+   "ok": false,
+   "latency": 0.0,
    "proxy": {
     "name": "✅ 🇦🇺AU_4|3.2MB/s|YT-AU|GPT⁺-AU|GM-AU",
     "port": 443,
@@ -170,7 +170,7 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 405ms)"
+   "detail": "An error occurred in the delay test"
   },
   {
    "name": "🇮🇳IN_1|2.6MB/s|YT-IN|GPT⁺-IN|GM-IN",
@@ -207,7 +207,7 @@
    "name": "✅ ❓Other_16|2.0MB/s|TK-GB|GPT⁺-BG",
    "proto": "http",
    "ok": true,
-   "latency": 0.3,
+   "latency": 0.294,
    "proxy": {
     "name": "✅ ❓Other_16|2.0MB/s|TK-GB|GPT⁺-BG",
     "port": 443,
@@ -216,7 +216,7 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 300ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 294ms)"
   },
   {
    "name": "❓Other_43|2.1MB/s|YT-US|GPT⁺-LV",
@@ -265,25 +265,25 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "❓Other_18|2.2MB/s|TK-US|YT-US|GPT⁺-US",
+   "name": "✅ ❓Other_18|2.2MB/s|TK-US|YT-US|GPT⁺-US",
    "proto": "http",
    "ok": true,
-   "latency": 0.31,
+   "latency": 0.25,
    "proxy": {
-    "name": "❓Other_18|2.2MB/s|TK-US|YT-US|GPT⁺-US",
+    "name": "✅ ❓Other_18|2.2MB/s|TK-US|YT-US|GPT⁺-US",
     "port": 443,
     "server": "12.202.180.10",
     "skip-cert-verify": true,
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 310ms)"
+   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 250ms)"
   },
   {
    "name": "✅ 🇪🇸ES_2|3.4MB/s|TK-ES|GPT⁺-ES|GM-ES",
    "proto": "http",
    "ok": true,
-   "latency": 0.897,
+   "latency": 0.259,
    "proxy": {
     "name": "✅ 🇪🇸ES_2|3.4MB/s|TK-ES|GPT⁺-ES|GM-ES",
     "port": 443,
@@ -293,13 +293,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 897ms)"
+   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 259ms)"
   },
   {
    "name": "✅ 🇪🇸ES_1|3.8MB/s|TK-ES|GPT⁺-ES|GM-ES",
    "proto": "http",
    "ok": true,
-   "latency": 0.251,
+   "latency": 0.229,
    "proxy": {
     "name": "✅ 🇪🇸ES_1|3.8MB/s|TK-ES|GPT⁺-ES|GM-ES",
     "port": 443,
@@ -309,13 +309,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 251ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 229ms)"
   },
   {
    "name": "✅ 🇯🇵JP_1|3.1MB/s|YT-JP|GPT⁺-JP|GM-JP",
    "proto": "http",
    "ok": true,
-   "latency": 0.159,
+   "latency": 0.388,
    "proxy": {
     "name": "✅ 🇯🇵JP_1|3.1MB/s|YT-JP|GPT⁺-JP|GM-JP",
     "port": 343,
@@ -324,7 +324,7 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 159ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 388ms)"
   },
   {
    "name": "🇰🇷KR_3|4.8MB/s|YT-KR|GPT⁺-KR|GM-KR",
@@ -345,7 +345,7 @@
    "name": "✅ 🇹🇭TH_1|2.5MB/s|YT-TH|GPT⁺-TH|GM-TH",
    "proto": "http",
    "ok": true,
-   "latency": 0.382,
+   "latency": 0.383,
    "proxy": {
     "name": "✅ 🇹🇭TH_1|2.5MB/s|YT-TH|GPT⁺-TH|GM-TH",
     "port": 443,
@@ -354,13 +354,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 382ms)"
+   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 383ms)"
   },
   {
    "name": "✅ 🇧🇪BE_1|4.7MB/s|TK-BE|GPT⁺-BE|GM-BE",
    "proto": "http",
    "ok": true,
-   "latency": 0.206,
+   "latency": 0.248,
    "proxy": {
     "name": "✅ 🇧🇪BE_1|4.7MB/s|TK-BE|GPT⁺-BE|GM-BE",
     "port": 443,
@@ -370,13 +370,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 206ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 248ms)"
   },
   {
    "name": "✅ 🇸🇪SE_1|2.5MB/s|TK-SE|GPT⁺-SE|GM-SE",
    "proto": "http",
    "ok": true,
-   "latency": 0.216,
+   "latency": 0.228,
    "proxy": {
     "name": "✅ 🇸🇪SE_1|2.5MB/s|TK-SE|GPT⁺-SE|GM-SE",
     "port": 443,
@@ -386,13 +386,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 216ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 228ms)"
   },
   {
    "name": "✅ ❓Other_45|2.1MB/s|TK-AT|GPT⁺-AT|GM-AT",
    "proto": "http",
    "ok": true,
-   "latency": 0.709,
+   "latency": 0.189,
    "proxy": {
     "name": "✅ ❓Other_45|2.1MB/s|TK-AT|GPT⁺-AT|GM-AT",
     "port": 443,
@@ -402,7 +402,7 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 709ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 189ms)"
   },
   {
    "name": "🇸🇬SG_3|3.4MB/s|TK-SG|YT-ID|GPT⁺-SG|GM-ID",
@@ -425,7 +425,7 @@
    "name": "✅ 🇭🇰HK_1|5.0MB/s|YT-HK",
    "proto": "http",
    "ok": true,
-   "latency": 0.431,
+   "latency": 0.418,
    "proxy": {
     "name": "✅ 🇭🇰HK_1|5.0MB/s|YT-HK",
     "port": 443,
@@ -435,13 +435,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 431ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 418ms)"
   },
   {
    "name": "✅ ❓Other_49|2.2MB/s|TK-FR|GPT⁺-FR|GM-FR",
    "proto": "http",
    "ok": true,
-   "latency": 1.688,
+   "latency": 0.269,
    "proxy": {
     "name": "✅ ❓Other_49|2.2MB/s|TK-FR|GPT⁺-FR|GM-FR",
     "port": 443,
@@ -451,13 +451,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 1688ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 269ms)"
   },
   {
    "name": "✅ ❓Other_44|2.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US",
    "proto": "http",
    "ok": true,
-   "latency": 0.26,
+   "latency": 0.252,
    "proxy": {
     "name": "✅ ❓Other_44|2.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US",
     "port": 443,
@@ -466,13 +466,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 260ms)"
+   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 252ms)"
   },
   {
    "name": "✅ ❓Other_13|2.5MB/s|TK-DE|GPT⁺-DE|GM-DE",
    "proto": "http",
    "ok": true,
-   "latency": 0.176,
+   "latency": 0.194,
    "proxy": {
     "name": "✅ ❓Other_13|2.5MB/s|TK-DE|GPT⁺-DE|GM-DE",
     "port": 443,
@@ -482,13 +482,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 176ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 194ms)"
   },
   {
    "name": "✅ ❓Other_50|2.4MB/s|GPT⁺-DE|GM-DE",
    "proto": "http",
    "ok": true,
-   "latency": 0.164,
+   "latency": 0.188,
    "proxy": {
     "name": "✅ ❓Other_50|2.4MB/s|GPT⁺-DE|GM-DE",
     "port": 443,
@@ -498,13 +498,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 164ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 188ms)"
   },
   {
    "name": "✅ ❓Other_51|2.3MB/s|TK-DE|GPT⁺-DE|GM-DE",
    "proto": "http",
    "ok": true,
-   "latency": 0.66,
+   "latency": 0.215,
    "proxy": {
     "name": "✅ ❓Other_51|2.3MB/s|TK-DE|GPT⁺-DE|GM-DE",
     "port": 443,
@@ -514,13 +514,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 660ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 215ms)"
   },
   {
    "name": "✅ ❓Other_28|2.9MB/s|TK-NL|GPT⁺-NL|GM-NL",
    "proto": "http",
    "ok": true,
-   "latency": 0.169,
+   "latency": 0.224,
    "proxy": {
     "name": "✅ ❓Other_28|2.9MB/s|TK-NL|GPT⁺-NL|GM-NL",
     "port": 443,
@@ -530,13 +530,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 169ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 224ms)"
   },
   {
    "name": "✅ ❓Other_38|1.8MB/s|TK-US|YT-US|GPT⁺-US|GM-US",
    "proto": "http",
    "ok": true,
-   "latency": 0.264,
+   "latency": 0.243,
    "proxy": {
     "name": "✅ ❓Other_38|1.8MB/s|TK-US|YT-US|GPT⁺-US|GM-US",
     "port": 9443,
@@ -545,13 +545,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 264ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 243ms)"
   },
   {
    "name": "✅ ❓Other_17|1.6MB/s|TK-CH|GPT⁺-CH|GM-CH",
    "proto": "http",
    "ok": true,
-   "latency": 0.184,
+   "latency": 0.174,
    "proxy": {
     "name": "✅ ❓Other_17|1.6MB/s|TK-CH|GPT⁺-CH|GM-CH",
     "port": 9443,
@@ -560,7 +560,7 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 184ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 174ms)"
   },
   {
    "name": "❓Other_31|2.4MB/s|GPT⁺-SG|GM-GB",
@@ -611,7 +611,7 @@
    "name": "✅ ❓Other_27|1.1MB/s|TK-DE|GPT⁺-DE|GM-DE",
    "proto": "http",
    "ok": true,
-   "latency": 0.262,
+   "latency": 0.284,
    "proxy": {
     "name": "✅ ❓Other_27|1.1MB/s|TK-DE|GPT⁺-DE|GM-DE",
     "port": 443,
@@ -620,13 +620,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 262ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 284ms)"
   },
   {
    "name": "❓Other_33|1.1MB/s|YT-SG|GPT⁺-SG|GM-SG",
    "proto": "http",
-   "ok": false,
-   "latency": 0.0,
+   "ok": true,
+   "latency": 1.029,
    "proxy": {
     "name": "❓Other_33|1.1MB/s|YT-SG|GPT⁺-SG|GM-SG",
     "port": 443,
@@ -636,13 +636,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "Timeout"
+   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 1029ms)"
   },
   {
    "name": "✅ 🇭🇷HR_1|2.5MB/s|TK-HR|GPT⁺-HR|GM-HR",
    "proto": "http",
    "ok": true,
-   "latency": 0.271,
+   "latency": 0.292,
    "proxy": {
     "name": "✅ 🇭🇷HR_1|2.5MB/s|TK-HR|GPT⁺-HR|GM-HR",
     "port": 443,
@@ -652,7 +652,7 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 271ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 292ms)"
   },
   {
    "name": "🇿🇦ZA_1|3.6MB/s|YT-US|GPT⁺-US|GM-US",
@@ -685,12 +685,12 @@
    "detail": "Timeout"
   },
   {
-   "name": "❓Other_26|2.7MB/s|YT-SG|GPT⁺-JP|GM-SG",
+   "name": "✅ ❓Other_26|2.7MB/s|YT-SG|GPT⁺-JP|GM-SG",
    "proto": "http",
-   "ok": true,
-   "latency": 2.735,
+   "ok": false,
+   "latency": 0.0,
    "proxy": {
-    "name": "❓Other_26|2.7MB/s|YT-SG|GPT⁺-JP|GM-SG",
+    "name": "✅ ❓Other_26|2.7MB/s|YT-SG|GPT⁺-JP|GM-SG",
     "port": 443,
     "server": "156.146.56.110",
     "sin": "https://t.me/WangCai2🇨🇳",
@@ -698,15 +698,15 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 2735ms)"
+   "detail": "Timeout"
   },
   {
-   "name": "❓Other_62|2.5MB/s|YT-SG|GPT⁺-SG|GM-SG",
+   "name": "✅ ❓Other_62|2.5MB/s|YT-SG|GPT⁺-SG|GM-SG",
    "proto": "http",
-   "ok": true,
-   "latency": 0.263,
+   "ok": false,
+   "latency": 0.0,
    "proxy": {
-    "name": "❓Other_62|2.5MB/s|YT-SG|GPT⁺-SG|GM-SG",
+    "name": "✅ ❓Other_62|2.5MB/s|YT-SG|GPT⁺-SG|GM-SG",
     "port": 443,
     "server": "156.146.56.97",
     "sin": "https://t.me/WangCai2🇨🇳",
@@ -714,7 +714,7 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 263ms)"
+   "detail": "Timeout"
   },
   {
    "name": "❓Other_11|2.1MB/s|TK-US|GPT⁺-US|GM-US",
@@ -770,7 +770,7 @@
    "name": "✅ ❓Other_40|2.7MB/s|TK-NL|YT-US|GPT⁺-NL",
    "proto": "http",
    "ok": true,
-   "latency": 0.229,
+   "latency": 0.25,
    "proxy": {
     "name": "✅ ❓Other_40|2.7MB/s|TK-NL|YT-US|GPT⁺-NL",
     "port": 443,
@@ -779,13 +779,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 229ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 250ms)"
   },
   {
    "name": "✅ ❓Other_23|2.7MB/s|GPT-US",
    "proto": "http",
    "ok": true,
-   "latency": 0.24,
+   "latency": 0.237,
    "proxy": {
     "name": "✅ ❓Other_23|2.7MB/s|GPT-US",
     "port": 443,
@@ -795,13 +795,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 240ms)"
+   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 237ms)"
   },
   {
    "name": "✅ ❓Other_29|1.3MB/s|GPT⁺-CA|GM-CA",
    "proto": "http",
    "ok": true,
-   "latency": 0.288,
+   "latency": 0.27,
    "proxy": {
     "name": "✅ ❓Other_29|1.3MB/s|GPT⁺-CA|GM-CA",
     "port": 9443,
@@ -810,13 +810,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 288ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 270ms)"
   },
   {
    "name": "✅ 🇮🇹IT_2|3.7MB/s|TK-IT|GPT⁺-IT|GM-IT",
    "proto": "http",
    "ok": true,
-   "latency": 0.234,
+   "latency": 0.61,
    "proxy": {
     "name": "✅ 🇮🇹IT_2|3.7MB/s|TK-IT|GPT⁺-IT|GM-IT",
     "port": 443,
@@ -826,13 +826,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 234ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 610ms)"
   },
   {
    "name": "✅ 🇨🇿CZ_1|3.8MB/s|TK-CZ|GPT⁺-CZ|GM-CZ",
    "proto": "http",
    "ok": true,
-   "latency": 0.192,
+   "latency": 0.173,
    "proxy": {
     "name": "✅ 🇨🇿CZ_1|3.8MB/s|TK-CZ|GPT⁺-CZ|GM-CZ",
     "port": 443,
@@ -842,7 +842,7 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 192ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 173ms)"
   },
   {
    "name": "❓Other_25|2.2MB/s|TK-GB|GPT⁺-GB|GM-GB",
@@ -880,7 +880,7 @@
    "name": "✅ ❓Other_35|3.0MB/s|TK-RU|YT-US",
    "proto": "http",
    "ok": true,
-   "latency": 0.231,
+   "latency": 0.863,
    "proxy": {
     "name": "✅ ❓Other_35|3.0MB/s|TK-RU|YT-US",
     "port": 9443,
@@ -889,13 +889,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 231ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 863ms)"
   },
   {
    "name": "✅ 🇷🇴RO_5|1.7MB/s|TK-RO|GPT⁺-RO|GM-RO",
    "proto": "http",
    "ok": true,
-   "latency": 0.204,
+   "latency": 0.254,
    "proxy": {
     "name": "✅ 🇷🇴RO_5|1.7MB/s|TK-RO|GPT⁺-RO|GM-RO",
     "port": 9002,
@@ -904,13 +904,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 204ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 254ms)"
   },
   {
    "name": "✅ 🇷🇴RO_7|1.7MB/s|TK-RO|GPT⁺-RO",
    "proto": "http",
    "ok": true,
-   "latency": 0.215,
+   "latency": 0.206,
    "proxy": {
     "name": "✅ 🇷🇴RO_7|1.7MB/s|TK-RO|GPT⁺-RO",
     "password": "None",
@@ -920,7 +920,7 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 215ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 206ms)"
   },
   {
    "name": "❓Other_7|1.7MB/s|TK-US|YT-US|GPT⁺-US|GM-US",
@@ -941,7 +941,7 @@
    "name": "✅ ❓Other_59|2.7MB/s|TK-US|YT-US|GPT⁺-US|GM-US",
    "proto": "http",
    "ok": true,
-   "latency": 0.163,
+   "latency": 0.197,
    "proxy": {
     "name": "✅ ❓Other_59|2.7MB/s|TK-US|YT-US|GPT⁺-US|GM-US",
     "port": 443,
@@ -951,7 +951,7 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 163ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 197ms)"
   },
   {
    "name": "❓Other_24|2.1MB/s|TK-GB|GPT⁺-GB|GM-GB",
@@ -974,7 +974,7 @@
    "name": "✅ ❓Other_60|2.2MB/s|YT-CA|GPT⁺-CA|GM-CA",
    "proto": "http",
    "ok": true,
-   "latency": 0.264,
+   "latency": 0.225,
    "proxy": {
     "name": "✅ ❓Other_60|2.2MB/s|YT-CA|GPT⁺-CA|GM-CA",
     "port": 443,
@@ -984,13 +984,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 264ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 225ms)"
   },
   {
    "name": "✅ ❓Other_48|2.0MB/s|YT-CA|GPT⁺-CA|GM-CA",
    "proto": "http",
    "ok": true,
-   "latency": 0.233,
+   "latency": 0.228,
    "proxy": {
     "name": "✅ ❓Other_48|2.0MB/s|YT-CA|GPT⁺-CA|GM-CA",
     "port": 443,
@@ -1000,13 +1000,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 233ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 228ms)"
   },
   {
    "name": "✅ ❓Other_12|2.2MB/s|TK-GB|GPT⁺-GB|GM-GB",
    "proto": "http",
    "ok": true,
-   "latency": 0.238,
+   "latency": 0.241,
    "proxy": {
     "name": "✅ ❓Other_12|2.2MB/s|TK-GB|GPT⁺-GB|GM-GB",
     "port": 443,
@@ -1016,13 +1016,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 238ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 241ms)"
   },
   {
    "name": "✅ ❓Other_22|2.5MB/s|TK-CY|YT-US|GPT⁺-CY",
    "proto": "http",
    "ok": true,
-   "latency": 0.385,
+   "latency": 0.344,
    "proxy": {
     "name": "✅ ❓Other_22|2.5MB/s|TK-CY|YT-US|GPT⁺-CY",
     "port": 443,
@@ -1031,13 +1031,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 385ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 344ms)"
   },
   {
    "name": "✅ ❓Other_57|1.5MB/s|YT-US|GPT⁺-US|GM-US",
    "proto": "http",
    "ok": true,
-   "latency": 0.224,
+   "latency": 0.237,
    "proxy": {
     "name": "✅ ❓Other_57|1.5MB/s|YT-US|GPT⁺-US|GM-US",
     "port": 443,
@@ -1046,13 +1046,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 224ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 237ms)"
   },
   {
    "name": "✅ ❓Other_30|3.2MB/s|TK-CH|YT-PA|GPT⁺-CH|GM-PA",
    "proto": "http",
    "ok": true,
-   "latency": 0.191,
+   "latency": 0.229,
    "proxy": {
     "name": "✅ ❓Other_30|3.2MB/s|TK-CH|YT-PA|GPT⁺-CH|GM-PA",
     "port": 443,
@@ -1062,7 +1062,7 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 191ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 229ms)"
   },
   {
    "name": "❓Other_1|1.6MB/s|YT-CN|GPT⁺-US",
@@ -1085,7 +1085,7 @@
    "name": "✅ ❓Other_55|2.3MB/s|TK-PL|GPT⁺-PL",
    "proto": "http",
    "ok": true,
-   "latency": 0.219,
+   "latency": 0.177,
    "proxy": {
     "name": "✅ ❓Other_55|2.3MB/s|TK-PL|GPT⁺-PL",
     "port": 443,
@@ -1095,13 +1095,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 219ms)"
+   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 177ms)"
   },
   {
    "name": "✅ ❓Other_15|2.1MB/s|TK-GB|GPT⁺-GB|GM-GB",
    "proto": "http",
    "ok": true,
-   "latency": 0.184,
+   "latency": 0.175,
    "proxy": {
     "name": "✅ ❓Other_15|2.1MB/s|TK-GB|GPT⁺-GB|GM-GB",
     "port": 443,
@@ -1111,13 +1111,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 184ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 175ms)"
   },
   {
    "name": "✅ ❓Other_20|1.5MB/s|TK-GB|GPT⁺-GB|GM-GB",
    "proto": "http",
    "ok": true,
-   "latency": 0.221,
+   "latency": 0.233,
    "proxy": {
     "name": "✅ ❓Other_20|1.5MB/s|TK-GB|GPT⁺-GB|GM-GB",
     "port": 9443,
@@ -1126,13 +1126,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 221ms)"
+   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 233ms)"
   },
   {
    "name": "✅ ❓Other_41|2.2MB/s|YT-EC|GPT⁺-EC|GM-EC",
    "proto": "http",
    "ok": true,
-   "latency": 0.292,
+   "latency": 0.313,
    "proxy": {
     "name": "✅ ❓Other_41|2.2MB/s|YT-EC|GPT⁺-EC|GM-EC",
     "port": 9443,
@@ -1141,13 +1141,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 292ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 313ms)"
   },
   {
    "name": "✅ ❓Other_58|2.8MB/s|YT-US|GPT⁺-US|GM-US",
    "proto": "http",
-   "ok": true,
-   "latency": 0.177,
+   "ok": false,
+   "latency": 0.0,
    "proxy": {
     "name": "✅ ❓Other_58|2.8MB/s|YT-US|GPT⁺-US|GM-US",
     "port": 9443,
@@ -1156,13 +1156,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 177ms)"
+   "detail": "An error occurred in the delay test"
   },
   {
    "name": "✅ ❓Other_53|3.1MB/s|YT-US|GPT⁺-US|GM-US",
    "proto": "http",
    "ok": true,
-   "latency": 0.161,
+   "latency": 0.205,
    "proxy": {
     "name": "✅ ❓Other_53|3.1MB/s|YT-US|GPT⁺-US|GM-US",
     "port": 9443,
@@ -1171,7 +1171,7 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 161ms)"
+   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 205ms)"
   },
   {
    "name": "❓Other_14|1.0MB/s|YT-US|GPT⁺-US|GM-US",
@@ -1253,7 +1253,7 @@
    "name": "✅ 🇳🇱NL_2|2.1MB/s|TK-NL|GPT⁺-NL|GM-NL",
    "proto": "http",
    "ok": true,
-   "latency": 0.336,
+   "latency": 0.347,
    "proxy": {
     "cc": 0,
     "delay": 258,
@@ -1266,13 +1266,13 @@
     "type": "http",
     "vv": 260626.1313
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 336ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 347ms)"
   },
   {
    "name": "✅ ❓Other_46|2.0MB/s|YT-JP|GPT⁺-JP|GM-JP",
    "proto": "http",
    "ok": true,
-   "latency": 0.175,
+   "latency": 0.287,
    "proxy": {
     "name": "✅ ❓Other_46|2.0MB/s|YT-JP|GPT⁺-JP|GM-JP",
     "port": 8443,
@@ -1281,7 +1281,7 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 175ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 287ms)"
   },
   {
    "name": "🇺🇸US_7|3.5MB/s|YT-US|GPT⁺-US|GM-US",
@@ -1317,7 +1317,7 @@
    "name": "✅ ❓Other_32|2.5MB/s|TK-SE|GPT⁺-SE|GM-SE",
    "proto": "http",
    "ok": true,
-   "latency": 0.279,
+   "latency": 0.297,
    "proxy": {
     "name": "✅ ❓Other_32|2.5MB/s|TK-SE|GPT⁺-SE|GM-SE",
     "port": 443,
@@ -1327,15 +1327,15 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 279ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 297ms)"
   },
   {
-   "name": "✅ 🇸🇬SG_4|3.4MB/s|YT-SG|GPT⁺-JP|GM-SG",
+   "name": "🇸🇬SG_4|3.4MB/s|YT-SG|GPT⁺-JP|GM-SG",
    "proto": "http",
    "ok": false,
    "latency": 0.0,
    "proxy": {
-    "name": "✅ 🇸🇬SG_4|3.4MB/s|YT-SG|GPT⁺-JP|GM-SG",
+    "name": "🇸🇬SG_4|3.4MB/s|YT-SG|GPT⁺-JP|GM-SG",
     "port": 443,
     "server": "82.102.25.210",
     "sin": "https://t.me/WangCai2🇨🇳",
@@ -1343,7 +1343,7 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "An error occurred in the delay test"
+   "detail": "Timeout"
   },
   {
    "name": "🇸🇬SG_5|4.6MB/s|YT-US|GPT⁺-JP",
@@ -1359,7 +1359,7 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "An error occurred in the delay test"
+   "detail": "Timeout"
   },
   {
    "name": "❓Other_54|2.6MB/s|TK-US|YT-US|GPT⁺-US|GM-US",
@@ -1380,7 +1380,7 @@
    "name": "✅ 🇬🇧GB_4|2.3MB/s|TK-GB|GPT⁺-GB|GM-GB",
    "proto": "http",
    "ok": true,
-   "latency": 0.275,
+   "latency": 0.239,
    "proxy": {
     "name": "✅ 🇬🇧GB_4|2.3MB/s|TK-GB|GPT⁺-GB|GM-GB",
     "port": 443,
@@ -1390,13 +1390,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 275ms)"
+   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 239ms)"
   },
   {
    "name": "✅ ❓Other_19|2.0MB/s|TK-US|YT-US|GPT⁺-US|GM-US",
    "proto": "http",
    "ok": true,
-   "latency": 0.253,
+   "latency": 0.26,
    "proxy": {
     "name": "✅ ❓Other_19|2.0MB/s|TK-US|YT-US|GPT⁺-US|GM-US",
     "port": 9443,
@@ -1405,7 +1405,7 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 253ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 260ms)"
   },
   {
    "name": "❓Other_63|1.5MB/s|TK-RO|GPT⁺-RO|GM-RO",
@@ -1453,7 +1453,7 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "Timeout"
+   "detail": "An error occurred in the delay test"
   },
   {
    "name": "❓Other_52|1.6MB/s|TK-RO|YT-UA|GPT⁺-RO",
@@ -1538,7 +1538,7 @@
    "name": "✅ 🇱🇻LV_2|2.8MB/s|TK-LV|YT-US|GPT⁺-LV",
    "proto": "http",
    "ok": true,
-   "latency": 0.261,
+   "latency": 0.229,
    "proxy": {
     "name": "✅ 🇱🇻LV_2|2.8MB/s|TK-LV|YT-US|GPT⁺-LV",
     "port": 443,
@@ -1547,13 +1547,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 261ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 229ms)"
   },
   {
    "name": "✅ ❓Other_56|2.3MB/s|TK-AL|YT-US|GPT⁺-AL|GM-AL",
    "proto": "http",
    "ok": true,
-   "latency": 0.221,
+   "latency": 0.24,
    "proxy": {
     "name": "✅ ❓Other_56|2.3MB/s|TK-AL|YT-US|GPT⁺-AL|GM-AL",
     "port": 443,
@@ -1563,13 +1563,13 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 221ms)"
+   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 240ms)"
   },
   {
    "name": "✅ ❓Other_21|2.0MB/s|TK-DE|GPT⁺-DE|GM-DE",
    "proto": "http",
    "ok": true,
-   "latency": 0.183,
+   "latency": 0.177,
    "proxy": {
     "name": "✅ ❓Other_21|2.0MB/s|TK-DE|GPT⁺-DE|GM-DE",
     "port": 443,
@@ -1579,7 +1579,7 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 183ms)"
+   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 177ms)"
   },
   {
    "name": "❓Other_4|3.5MB/s|YT-KR|GPT⁺-KR|GM-KR",
@@ -1602,7 +1602,7 @@
    "name": "✅ ❓Other_37|2.2MB/s|TK-EE|GPT⁺-EE",
    "proto": "http",
    "ok": true,
-   "latency": 0.216,
+   "latency": 0.211,
    "proxy": {
     "name": "✅ ❓Other_37|2.2MB/s|TK-EE|GPT⁺-EE",
     "port": 9443,
@@ -1611,7 +1611,7 @@
     "tls": true,
     "type": "http"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 216ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 211ms)"
   },
   {
    "name": "🇬🇧GB_3|2.2MB/s|TK-GB|GPT⁺-GB|GM-GB",
@@ -1761,12 +1761,12 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "🇺🇸 美国 | USA_4",
+   "name": "🇺🇸 美国 | USA_6",
    "proto": "hysteria2",
    "ok": false,
    "latency": 0.0,
    "proxy": {
-    "name": "🇺🇸 美国 | USA_4",
+    "name": "🇺🇸 美国 | USA_6",
     "type": "hysteria2",
     "server": "173.249.207.119",
     "port": 443,
@@ -2164,7 +2164,7 @@
     "type": "ss",
     "udp": true
    },
-   "detail": "Timeout"
+   "detail": "An error occurred in the delay test"
   },
   {
    "name": "CHILE-1B",
@@ -2196,7 +2196,7 @@
     "password": "e936372a-d976-4e25-8b3b-29c1a5841e06",
     "udp": true
    },
-   "detail": "Timeout"
+   "detail": "An error occurred in the delay test"
   },
   {
    "name": "🇬🇧GB_1|2.5MB/s|TK-GB|GPT-GB",
@@ -2425,6 +2425,24 @@
     "cipher": "chacha20-ietf-poly1305",
     "password": "e936372a-d976-4e25-8b3b-29c1a5841e06",
     "udp": true
+   },
+   "detail": "Timeout"
+  },
+  {
+   "name": "[peasoft/NoMoreWalls]🇳🇱[www.v2nodes.com] ss-NL-1565...",
+   "proto": "ss",
+   "ok": false,
+   "latency": 0.0,
+   "proxy": {
+    "name": "[peasoft/NoMoreWalls]🇳🇱[www.v2nodes.com] ss-NL-1565...",
+    "type": "ss",
+    "server": "140.82.56.38",
+    "port": 8388,
+    "cipher": "aes-256-gcm",
+    "password": "iOaIXNsQXVIxwmkY",
+    "security_scheme": "aead",
+    "proto": "ss",
+    "peer": "140.82.56.38"
    },
    "detail": "Timeout"
   },
@@ -2884,7 +2902,7 @@
     "password": "e936372a-d976-4e25-8b3b-29c1a5841e06",
     "udp": true
    },
-   "detail": "An error occurred in the delay test"
+   "detail": "Timeout"
   },
   {
    "name": "🇭🇰 HONG KONG-1B",
@@ -2900,13 +2918,13 @@
     "password": "be6cbb46-ebb0-4726-9202-6a3bac1d0afb",
     "udp": true
    },
-   "detail": "An error occurred in the delay test"
+   "detail": "Timeout"
   },
   {
    "name": "✅ 意大利2|@ripaojiedian",
    "proto": "ss",
    "ok": true,
-   "latency": 0.331,
+   "latency": 0.384,
    "proxy": {
     "name": "✅ 意大利2|@ripaojiedian",
     "type": "ss",
@@ -2918,13 +2936,13 @@
     "proto": "ss",
     "peer": "202.50.253.18"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 331ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 384ms)"
   },
   {
    "name": "✅ [Rawdroid/Free-servers]新西兰+V2CROSS.COM",
    "proto": "ss",
    "ok": true,
-   "latency": 0.371,
+   "latency": 1.146,
    "proxy": {
     "name": "✅ [Rawdroid/Free-servers]新西兰+V2CROSS.COM",
     "type": "ss",
@@ -2936,13 +2954,13 @@
     "proto": "ss",
     "peer": "202.50.253.27"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 371ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 1146ms)"
   },
   {
    "name": "✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #5",
    "proto": "ss",
    "ok": true,
-   "latency": 0.309,
+   "latency": 0.374,
    "proxy": {
     "name": "✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #5",
     "type": "ss",
@@ -2954,13 +2972,13 @@
     "proto": "ss",
     "peer": "202.50.253.36"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 309ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 374ms)"
   },
   {
    "name": "✅ [Rawdroid/Free-servers]新西兰+V2CROSS.COM_2",
    "proto": "ss",
    "ok": true,
-   "latency": 0.34,
+   "latency": 0.296,
    "proxy": {
     "name": "✅ [Rawdroid/Free-servers]新西兰+V2CROSS.COM_2",
     "type": "ss",
@@ -2972,13 +2990,13 @@
     "proto": "ss",
     "peer": "202.50.253.45"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 340ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 296ms)"
   },
   {
    "name": "✅ [peasoft/NoMoreWalls]🇮🇹 意大利 | ITA #9",
    "proto": "ss",
    "ok": true,
-   "latency": 0.347,
+   "latency": 0.359,
    "proxy": {
     "name": "✅ [peasoft/NoMoreWalls]🇮🇹 意大利 | ITA #9",
     "type": "ss",
@@ -2990,13 +3008,13 @@
     "proto": "ss",
     "peer": "202.50.253.54"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 347ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 359ms)"
   },
   {
    "name": "✅ 意大利|@ripaojiedian",
    "proto": "ss",
    "ok": true,
-   "latency": 0.334,
+   "latency": 0.311,
    "proxy": {
     "name": "✅ 意大利|@ripaojiedian",
     "type": "ss",
@@ -3008,13 +3026,13 @@
     "proto": "ss",
     "peer": "202.50.253.63"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 334ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 311ms)"
   },
   {
    "name": "✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #2",
    "proto": "ss",
    "ok": true,
-   "latency": 0.327,
+   "latency": 0.332,
    "proxy": {
     "name": "✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #2",
     "type": "ss",
@@ -3026,13 +3044,13 @@
     "proto": "ss",
     "peer": "202.50.253.72"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 327ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 332ms)"
   },
   {
    "name": "✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #6",
    "proto": "ss",
    "ok": true,
-   "latency": 0.293,
+   "latency": 1.225,
    "proxy": {
     "name": "✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #6",
     "type": "ss",
@@ -3044,13 +3062,13 @@
     "proto": "ss",
     "peer": "202.50.253.81"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 293ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 1225ms)"
   },
   {
    "name": "✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA",
    "proto": "ss",
    "ok": true,
-   "latency": 0.289,
+   "latency": 0.338,
    "proxy": {
     "name": "✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA",
     "type": "ss",
@@ -3062,13 +3080,13 @@
     "proto": "ss",
     "peer": "202.50.253.90"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 289ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 338ms)"
   },
   {
    "name": "✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #1",
    "proto": "ss",
    "ok": true,
-   "latency": 1.232,
+   "latency": 0.384,
    "proxy": {
     "name": "✅ [ermaozi/get_subscribe]🇮🇹 意大利 | ITA #1",
     "type": "ss",
@@ -3080,7 +3098,7 @@
     "proto": "ss",
     "peer": "202.50.253.99"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 1232ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 384ms)"
   },
   {
    "name": "🇮🇹IT_1|1.6MB/s|YT-RO|GPT⁺-IT|GM-RO",
@@ -3401,7 +3419,7 @@
     "password": "Y6R9pAtvxxzmGC",
     "udp": true
    },
-   "detail": "An error occurred in the delay test"
+   "detail": "Timeout"
   },
   {
    "name": "[ermaozi/get_subscribe]🇨🇦[www.v2nodes.com] ss-CA-1546... #1",
@@ -3419,7 +3437,7 @@
     "proto": "ss",
     "peer": "51.222.155.32"
    },
-   "detail": "An error occurred in the delay test"
+   "detail": "Timeout"
   },
   {
    "name": "[ermaozi/get_subscribe]🇨🇦[www.v2nodes.com] ss-CA-1559... #1",
@@ -3507,7 +3525,7 @@
     "proto": "ss",
     "peer": "82.110.60.9"
    },
-   "detail": "Timeout"
+   "detail": "An error occurred in the delay test"
   },
   {
    "name": "[peasoft/NoMoreWalls]🇳🇱[www.v2nodes.com] ss-NL-1510...",
@@ -3815,7 +3833,7 @@
     "type": "ss",
     "udp": true
    },
-   "detail": "An error occurred in the delay test"
+   "detail": "Timeout"
   },
   {
    "name": "🇭🇰HK_1|1.3MB/s",
@@ -4225,13 +4243,13 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "✅ US美国(mibei77.com 米贝节点分享) (12)",
+   "name": "US美国(mibei77.com 米贝节点分享) (10)",
    "proto": "trojan",
    "ok": false,
    "latency": 0.0,
    "proxy": {
     "type": "trojan",
-    "name": "✅ US美国(mibei77.com 米贝节点分享) (12)",
+    "name": "US美国(mibei77.com 米贝节点分享) (10)",
     "server": "104.19.9.47",
     "port": 2096,
     "password": "vP!XvZBNdw.e*ddSgmH!",
@@ -4319,13 +4337,13 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "✅ US美国(mibei77.com 米贝节点分享) (3)",
+   "name": "US美国(mibei77.com 米贝节点分享) (3)",
    "proto": "trojan",
    "ok": false,
    "latency": 0.0,
    "proxy": {
     "type": "trojan",
-    "name": "✅ US美国(mibei77.com 米贝节点分享) (3)",
+    "name": "US美国(mibei77.com 米贝节点分享) (3)",
     "server": "188.114.96.3",
     "port": 2096,
     "password": "vP!XvZBNdw.e*ddSgmH!",
@@ -4346,13 +4364,13 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "FI芬兰(mibei77.com 米贝节点分享)",
+   "name": "✅ FI芬兰(mibei77.com 米贝节点分享)",
    "proto": "trojan",
    "ok": true,
-   "latency": 0.903,
+   "latency": 0.211,
    "proxy": {
     "type": "trojan",
-    "name": "FI芬兰(mibei77.com 米贝节点分享)",
+    "name": "✅ FI芬兰(mibei77.com 米贝节点分享)",
     "server": "31.77.138.59",
     "port": 443,
     "password": "wmE07TDrSE4z1-c6weJurQP827HLp6wQ",
@@ -4370,7 +4388,7 @@
      "grpc-service-name": "ajv"
     }
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 903ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 211ms)"
   },
   {
    "name": "🇫🇷FR_4|299KB/s|GPT⁺|NF",
@@ -4425,8 +4443,8 @@
   {
    "name": "✅ [peasoft/NoMoreWalls]🇹🇼 🇨🇳 台湾 | TWN #1",
    "proto": "trojan",
-   "ok": true,
-   "latency": 0.496,
+   "ok": false,
+   "latency": 0.0,
    "proxy": {
     "name": "✅ [peasoft/NoMoreWalls]🇹🇼 🇨🇳 台湾 | TWN #1",
     "type": "trojan",
@@ -4441,7 +4459,7 @@
     "proto": "trojan",
     "peer": "r.KR3.cat.bilibili.com"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 496ms)"
+   "detail": "An error occurred in the delay test"
   },
   {
    "name": "🇹🇭TH_1|450KB/s|YT-CN|GPT⁺|NF|0%",
@@ -4464,7 +4482,7 @@
    "name": "✅ 🇺🇸_美国 (2)",
    "proto": "trojan",
    "ok": true,
-   "latency": 0.345,
+   "latency": 0.334,
    "proxy": {
     "name": "✅ 🇺🇸_美国 (2)",
     "type": "trojan",
@@ -4478,7 +4496,7 @@
     "proto": "trojan",
     "peer": "hk.catxstar.com"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 345ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 334ms)"
   },
   {
    "name": "🇺🇸 美国高速-AI专用-1A",
@@ -4594,7 +4612,7 @@
      }
     }
    },
-   "detail": "An error occurred in the delay test"
+   "detail": "Timeout"
   },
   {
    "name": "HK香港(mibei77.com 米贝节点分享) (9)",
@@ -4626,8 +4644,8 @@
   {
    "name": "✅ HK香港(mibei77.com 米贝节点分享) (13)",
    "proto": "vless",
-   "ok": true,
-   "latency": 0.265,
+   "ok": false,
+   "latency": 0.0,
    "proxy": {
     "type": "vless",
     "name": "✅ HK香港(mibei77.com 米贝节点分享) (13)",
@@ -4648,7 +4666,7 @@
      }
     }
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 265ms)"
+   "detail": "An error occurred in the delay test"
   },
   {
    "name": "US美国(mibei77.com 米贝节点分享) (87)",
@@ -5051,7 +5069,7 @@
      }
     }
    },
-   "detail": "Timeout"
+   "detail": "An error occurred in the delay test"
   },
   {
    "name": "US美国(mibei77.com 米贝节点分享) (76)",
@@ -5105,7 +5123,7 @@
      }
     }
    },
-   "detail": "Timeout"
+   "detail": "An error occurred in the delay test"
   },
   {
    "name": "US美国(mibei77.com 米贝节点分享) (5)",
@@ -5538,13 +5556,13 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "✅ US美国(mibei77.com 米贝节点分享) (27)",
+   "name": "US美国(mibei77.com 米贝节点分享) (22)",
    "proto": "vless",
    "ok": false,
    "latency": 0.0,
    "proxy": {
     "type": "vless",
-    "name": "✅ US美国(mibei77.com 米贝节点分享) (27)",
+    "name": "US美国(mibei77.com 米贝节点分享) (22)",
     "server": "107.189.17.141",
     "port": 443,
     "uuid": "92e8d9dc-8e3b-4f81-a278-d18c6bf1b962",
@@ -5619,7 +5637,7 @@
     "proto": "vless",
     "peer": "v1n3.11676767.xyz"
    },
-   "detail": "An error occurred in the delay test"
+   "detail": "Timeout"
   },
   {
    "name": "🇳🇱_荷兰 (5)",
@@ -5865,29 +5883,28 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "美国+V2CROSS.COM_2",
+   "name": "US美国(mibei77.com 米贝节点分享) (19)",
    "proto": "vless",
    "ok": false,
    "latency": 0.0,
    "proxy": {
-    "name": "美国+V2CROSS.COM_2",
     "type": "vless",
+    "name": "US美国(mibei77.com 米贝节点分享) (19)",
     "server": "137.184.159.228",
     "port": 8443,
     "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
+    "udp": true,
     "tls": true,
-    "network": "ws",
-    "sni": "v1n3.11676767.xyz",
     "servername": "v1n3.11676767.xyz",
+    "sni": "v1n3.11676767.xyz",
+    "skip-cert-verify": false,
+    "network": "ws",
     "ws-opts": {
-     "path": "/",
+     "path": "/go.php/products",
      "headers": {
       "Host": "v1n3.11676767.xyz"
      }
-    },
-    "security_scheme": "tls",
-    "proto": "vless",
-    "peer": "v1n3.11676767.xyz"
+    }
    },
    "detail": "An error occurred in the delay test"
   },
@@ -5919,28 +5936,29 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "AU澳大利亚(mibei77.com 米贝节点分享)",
+   "name": "澳大利亚+V2CROSS.COM",
    "proto": "vless",
    "ok": false,
    "latency": 0.0,
    "proxy": {
+    "name": "澳大利亚+V2CROSS.COM",
     "type": "vless",
-    "name": "AU澳大利亚(mibei77.com 米贝节点分享)",
     "server": "140.83.53.180",
     "port": 443,
     "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
-    "udp": true,
     "tls": true,
-    "servername": "v1n3.11676767.xyz",
-    "sni": "v1n3.11676767.xyz",
-    "skip-cert-verify": false,
     "network": "ws",
+    "sni": "v1n3.11676767.xyz",
+    "servername": "v1n3.11676767.xyz",
     "ws-opts": {
-     "path": "/go.php/products",
+     "path": "/",
      "headers": {
       "Host": "v1n3.11676767.xyz"
      }
-    }
+    },
+    "security_scheme": "tls",
+    "proto": "vless",
+    "peer": "v1n3.11676767.xyz"
    },
    "detail": "An error occurred in the delay test"
   },
@@ -6025,13 +6043,13 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "✅ FR法国(mibei77.com 米贝节点分享)",
+   "name": "FR法国(mibei77.com 米贝节点分享)",
    "proto": "vless",
    "ok": false,
    "latency": 0.0,
    "proxy": {
     "type": "vless",
-    "name": "✅ FR法国(mibei77.com 米贝节点分享)",
+    "name": "FR法国(mibei77.com 米贝节点分享)",
     "server": "147.90.14.132",
     "port": 443,
     "uuid": "92e8d9dc-8e3b-4f81-a278-d18c6bf1b962",
@@ -6636,13 +6654,13 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "✅ HK香港(mibei77.com 米贝节点分享) (2)",
+   "name": "HK香港(mibei77.com 米贝节点分享) (2)",
    "proto": "vless",
    "ok": false,
    "latency": 0.0,
    "proxy": {
     "type": "vless",
-    "name": "✅ HK香港(mibei77.com 米贝节点分享) (2)",
+    "name": "HK香港(mibei77.com 米贝节点分享) (2)",
     "server": "172.64.150.197",
     "port": 443,
     "uuid": "b789f9f2-4c24-49f5-8c8d-d023b8777f3f",
@@ -6738,7 +6756,7 @@
      "path": "/"
     }
    },
-   "detail": "Timeout"
+   "detail": "An error occurred in the delay test"
   },
   {
    "name": "US美国(mibei77.com 米贝节点分享) (45)",
@@ -6980,7 +6998,7 @@
      }
     }
    },
-   "detail": "An error occurred in the delay test"
+   "detail": "Timeout"
   },
   {
    "name": "US美国(mibei77.com 米贝节点分享) (29)",
@@ -7037,29 +7055,29 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "✅ HK香港(mibei77.com 米贝节点分享) (4)",
+   "name": "美国+CloudFlare节点",
    "proto": "vless",
    "ok": false,
    "latency": 0.0,
    "proxy": {
+    "name": "美国+CloudFlare节点",
     "type": "vless",
-    "name": "✅ HK香港(mibei77.com 米贝节点分享) (4)",
     "server": "172.66.216.123",
     "port": 443,
     "uuid": "b789f9f2-4c24-49f5-8c8d-d023b8777f3f",
-    "udp": true,
     "tls": true,
-    "servername": "senflarelink-node-z6sdco.pages.dev",
-    "sni": "senflarelink-node-z6sdco.pages.dev",
-    "skip-cert-verify": false,
-    "client-fingerprint": "chrome",
     "network": "ws",
+    "sni": "senflarelink-node-z6sdco.pages.dev",
+    "servername": "senflarelink-node-z6sdco.pages.dev",
     "ws-opts": {
      "path": "/",
      "headers": {
       "Host": "senflarelink-node-z6sdco.pages.dev"
      }
-    }
+    },
+    "security_scheme": "tls",
+    "proto": "vless",
+    "peer": "senflarelink-node-z6sdco.pages.dev"
    },
    "detail": "An error occurred in the delay test"
   },
@@ -7253,13 +7271,13 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "✅ US美国(mibei77.com 米贝节点分享) (55)",
+   "name": "US美国(mibei77.com 米贝节点分享) (30)",
    "proto": "vless",
    "ok": false,
    "latency": 0.0,
    "proxy": {
     "type": "vless",
-    "name": "✅ US美国(mibei77.com 米贝节点分享) (55)",
+    "name": "US美国(mibei77.com 米贝节点分享) (30)",
     "server": "172.67.67.89",
     "port": 443,
     "uuid": "4859c235-2530-4062-9a0b-ea859cbbf861",
@@ -7420,13 +7438,13 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "✅ US美国(mibei77.com 米贝节点分享) (69)",
+   "name": "US美国(mibei77.com 米贝节点分享) (41)",
    "proto": "vless",
    "ok": false,
    "latency": 0.0,
    "proxy": {
     "type": "vless",
-    "name": "✅ US美国(mibei77.com 米贝节点分享) (69)",
+    "name": "US美国(mibei77.com 米贝节点分享) (41)",
     "server": "181.36.229.212",
     "port": 443,
     "uuid": "4859c235-2530-4062-9a0b-ea859cbbf861",
@@ -7452,13 +7470,13 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "✅ 西班牙(mibei77.com 米贝节点分享) (2)",
+   "name": "西班牙(mibei77.com 米贝节点分享)",
    "proto": "vless",
    "ok": false,
    "latency": 0.0,
    "proxy": {
     "type": "vless",
-    "name": "✅ 西班牙(mibei77.com 米贝节点分享) (2)",
+    "name": "西班牙(mibei77.com 米贝节点分享)",
     "server": "185.18.250.252",
     "port": 443,
     "uuid": "f77299ea-e13d-417d-8cdc-ce5566dfc94b",
@@ -7642,32 +7660,6 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "✅ US美国(mibei77.com 米贝节点分享) (14)",
-   "proto": "vless",
-   "ok": false,
-   "latency": 0.0,
-   "proxy": {
-    "type": "vless",
-    "name": "✅ US美国(mibei77.com 米贝节点分享) (14)",
-    "server": "188.114.97.6",
-    "port": 443,
-    "uuid": "c148c68d-aba0-44b8-8f93-ded816246e2c",
-    "udp": true,
-    "tls": true,
-    "servername": "zaintest.vuclip.com.r3xxe.eu.cc",
-    "sni": "zaintest.vuclip.com.r3xxe.eu.cc",
-    "skip-cert-verify": false,
-    "network": "ws",
-    "ws-opts": {
-     "path": "/us-gllc",
-     "headers": {
-      "Host": "zaintest.vuclip.com.r3xxe.eu.cc"
-     }
-    }
-   },
-   "detail": "An error occurred in the delay test"
-  },
-  {
    "name": "US美国(mibei77.com 米贝节点分享) (11)",
    "proto": "vless",
    "ok": false,
@@ -7686,6 +7678,32 @@
     "network": "ws",
     "ws-opts": {
      "path": "/id-amz"
+    }
+   },
+   "detail": "An error occurred in the delay test"
+  },
+  {
+   "name": "US美国(mibei77.com 米贝节点分享) (12)",
+   "proto": "vless",
+   "ok": false,
+   "latency": 0.0,
+   "proxy": {
+    "type": "vless",
+    "name": "US美国(mibei77.com 米贝节点分享) (12)",
+    "server": "188.114.97.6",
+    "port": 443,
+    "uuid": "c148c68d-aba0-44b8-8f93-ded816246e2c",
+    "udp": true,
+    "tls": true,
+    "servername": "zaintest.vuclip.com.r3xxe.eu.cc",
+    "sni": "zaintest.vuclip.com.r3xxe.eu.cc",
+    "skip-cert-verify": false,
+    "network": "ws",
+    "ws-opts": {
+     "path": "/us-gllc",
+     "headers": {
+      "Host": "zaintest.vuclip.com.r3xxe.eu.cc"
+     }
     }
    },
    "detail": "An error occurred in the delay test"
@@ -7767,13 +7785,13 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "✅ NL荷兰(mibei77.com 米贝节点分享) (2)",
+   "name": "NL荷兰(mibei77.com 米贝节点分享) (2)",
    "proto": "vless",
    "ok": false,
    "latency": 0.0,
    "proxy": {
     "type": "vless",
-    "name": "✅ NL荷兰(mibei77.com 米贝节点分享) (2)",
+    "name": "NL荷兰(mibei77.com 米贝节点分享) (2)",
     "server": "188.164.248.110",
     "port": 443,
     "uuid": "13134515-adc7-404b-8d2a-f9ad99e8dcbd",
@@ -7873,29 +7891,28 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "俄罗斯+V2CROSS.COM",
+   "name": "RU俄罗斯(mibei77.com 米贝节点分享) (2)",
    "proto": "vless",
    "ok": false,
    "latency": 0.0,
    "proxy": {
-    "name": "俄罗斯+V2CROSS.COM",
     "type": "vless",
+    "name": "RU俄罗斯(mibei77.com 米贝节点分享) (2)",
     "server": "193.36.38.135",
     "port": 443,
     "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
+    "udp": true,
     "tls": true,
-    "network": "ws",
-    "sni": "v1n3.11676767.xyz",
     "servername": "v1n3.11676767.xyz",
+    "sni": "v1n3.11676767.xyz",
+    "skip-cert-verify": false,
+    "network": "ws",
     "ws-opts": {
-     "path": "/",
+     "path": "/go.php/products",
      "headers": {
       "Host": "v1n3.11676767.xyz"
      }
-    },
-    "security_scheme": "tls",
-    "proto": "vless",
-    "peer": "v1n3.11676767.xyz"
+    }
    },
    "detail": "An error occurred in the delay test"
   },
@@ -7903,7 +7920,7 @@
    "name": "✅ 🇨🇭_瑞士 (3)",
    "proto": "vless",
    "ok": true,
-   "latency": 0.208,
+   "latency": 0.552,
    "proxy": {
     "name": "✅ 🇨🇭_瑞士 (3)",
     "type": "vless",
@@ -7924,7 +7941,7 @@
     "proto": "vless",
     "peer": "uk1.connectsuite.org"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 208ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 552ms)"
   },
   {
    "name": "🇳🇱_荷兰 (4)",
@@ -8038,12 +8055,12 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "🇳🇱 荷兰 | NLD_4",
+   "name": "✅ 🇳🇱 荷兰 | NLD_4",
    "proto": "vless",
    "ok": true,
-   "latency": 0.407,
+   "latency": 0.847,
    "proxy": {
-    "name": "🇳🇱 荷兰 | NLD_4",
+    "name": "✅ 🇳🇱 荷兰 | NLD_4",
     "type": "vless",
     "server": "196.240.4.22",
     "port": 443,
@@ -8056,15 +8073,15 @@
     "proto": "vless",
     "peer": "4c922a45.ferrin.uk"
    },
-   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 407ms)"
+   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 847ms)"
   },
   {
-   "name": "🇳🇱 荷兰 | NLD_2",
+   "name": "✅ 🇳🇱 荷兰 | NLD_2",
    "proto": "vless",
    "ok": true,
-   "latency": 0.826,
+   "latency": 1.29,
    "proxy": {
-    "name": "🇳🇱 荷兰 | NLD_2",
+    "name": "✅ 🇳🇱 荷兰 | NLD_2",
     "type": "vless",
     "server": "196.240.4.23",
     "port": 443,
@@ -8077,15 +8094,15 @@
     "proto": "vless",
     "peer": "0a6d793d.ferrin.uk"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 826ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 1290ms)"
   },
   {
-   "name": "🇳🇱 荷兰 | NLD_3",
+   "name": "✅ 🇳🇱 荷兰 | NLD_3",
    "proto": "vless",
    "ok": true,
-   "latency": 0.39,
+   "latency": 1.647,
    "proxy": {
-    "name": "🇳🇱 荷兰 | NLD_3",
+    "name": "✅ 🇳🇱 荷兰 | NLD_3",
     "type": "vless",
     "server": "196.240.6.121",
     "port": 443,
@@ -8098,7 +8115,7 @@
     "proto": "vless",
     "peer": "20be5387.ferrin.uk"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 390ms)"
+   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 1647ms)"
   },
   {
    "name": "🇨🇭_瑞士",
@@ -8182,28 +8199,29 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "SG新加坡(mibei77.com 米贝节点分享)",
+   "name": "新加坡+DigitalOcean数据中心",
    "proto": "vless",
    "ok": false,
    "latency": 0.0,
    "proxy": {
+    "name": "新加坡+DigitalOcean数据中心",
     "type": "vless",
-    "name": "SG新加坡(mibei77.com 米贝节点分享)",
     "server": "209.97.163.209",
     "port": 443,
     "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
-    "udp": true,
     "tls": true,
-    "servername": "v1n3.11676767.xyz",
-    "sni": "v1n3.11676767.xyz",
-    "skip-cert-verify": false,
     "network": "ws",
+    "sni": "v1n3.11676767.xyz",
+    "servername": "v1n3.11676767.xyz",
     "ws-opts": {
-     "path": "/picture/lessons",
+     "path": "/",
      "headers": {
       "Host": "v1n3.11676767.xyz"
      }
-    }
+    },
+    "security_scheme": "tls",
+    "proto": "vless",
+    "peer": "v1n3.11676767.xyz"
    },
    "detail": "An error occurred in the delay test"
   },
@@ -8281,13 +8299,13 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "✅ GB英国(mibei77.com 米贝节点分享) (2)",
+   "name": "GB英国(mibei77.com 米贝节点分享) (2)",
    "proto": "vless",
    "ok": false,
    "latency": 0.0,
    "proxy": {
     "type": "vless",
-    "name": "✅ GB英国(mibei77.com 米贝节点分享) (2)",
+    "name": "GB英国(mibei77.com 米贝节点分享) (2)",
     "server": "217.154.185.87",
     "port": 443,
     "uuid": "92e8d9dc-8e3b-4f81-a278-d18c6bf1b962",
@@ -8779,33 +8797,6 @@
    "detail": "Timeout"
   },
   {
-   "name": "🇺🇸_美国 (16)",
-   "proto": "vless",
-   "ok": false,
-   "latency": 0.0,
-   "proxy": {
-    "name": "🇺🇸_美国 (16)",
-    "type": "vless",
-    "server": "3h-unitedstates1.09vpn.com",
-    "port": 80,
-    "uuid": "18cf8db1-9f86-43f7-baa0-382efb7f2dfa",
-    "tls": false,
-    "network": "ws",
-    "sni": "3h-unitedstates1.09vpn.com",
-    "servername": "3h-unitedstates1.09vpn.com",
-    "ws-opts": {
-     "path": "/vless/",
-     "headers": {
-      "Host": "3h-unitedstates1.09vpn.com"
-     }
-    },
-    "security_scheme": "none",
-    "proto": "vless",
-    "peer": "3h-unitedstates1.09vpn.com"
-   },
-   "detail": "An error occurred in the delay test"
-  },
-  {
    "name": "🇰🇷_韩国 (5)",
    "proto": "vless",
    "ok": false,
@@ -9189,7 +9180,7 @@
    "name": "✅ 🇸🇬_新加坡 (3)",
    "proto": "vless",
    "ok": true,
-   "latency": 0.092,
+   "latency": 0.079,
    "proxy": {
     "name": "✅ 🇸🇬_新加坡 (3)",
     "type": "vless",
@@ -9210,7 +9201,7 @@
     "proto": "vless",
     "peer": "senflarelink-node-8f0f7s.pages.dev"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 92ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 79ms)"
   },
   {
    "name": "🇪🇪_爱沙尼亚 (4)",
@@ -9371,7 +9362,7 @@
     "proto": "vless",
     "peer": "tvvtvtv.pages.dev"
    },
-   "detail": "An error occurred in the delay test"
+   "detail": "Timeout"
   },
   {
    "name": "🇫🇷_法国 (9)",
@@ -9452,7 +9443,7 @@
      }
     }
    },
-   "detail": "An error occurred in the delay test"
+   "detail": "Timeout"
   },
   {
    "name": "DE德国(mibei77.com 米贝节点分享) (4)",
@@ -9591,31 +9582,31 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "US美国(mibei77.com 米贝节点分享) (83)",
+   "name": "🇲🇾_马来西亚 (3)",
    "proto": "vless",
    "ok": false,
    "latency": 0.0,
    "proxy": {
+    "name": "🇲🇾_马来西亚 (3)",
     "type": "vless",
-    "name": "US美国(mibei77.com 米贝节点分享) (83)",
     "server": "76.13.218.192",
     "port": 8443,
     "uuid": "13a35482-25e7-4939-831f-4fb3b70c493a",
-    "udp": true,
     "tls": true,
-    "servername": "tvvtvtv.pages.dev",
-    "sni": "tvvtvtv.pages.dev",
-    "skip-cert-verify": false,
-    "client-fingerprint": "chrome",
     "network": "ws",
+    "sni": "tvvtvtv.pages.dev",
+    "servername": "tvvtvtv.pages.dev",
     "ws-opts": {
      "path": "/",
      "headers": {
       "Host": "tvvtvtv.pages.dev"
      }
-    }
+    },
+    "security_scheme": "tls",
+    "proto": "vless",
+    "peer": "tvvtvtv.pages.dev"
    },
-   "detail": "Timeout"
+   "detail": "An error occurred in the delay test"
   },
   {
    "name": "马来西亚(mibei77.com 米贝节点分享) (2)",
@@ -9696,7 +9687,7 @@
      }
     }
    },
-   "detail": "Timeout"
+   "detail": "An error occurred in the delay test"
   },
   {
    "name": "US美国(mibei77.com 米贝节点分享) (38)",
@@ -9750,7 +9741,7 @@
      }
     }
    },
-   "detail": "Timeout"
+   "detail": "An error occurred in the delay test"
   },
   {
    "name": "🇨🇭_瑞士 (2)",
@@ -9945,7 +9936,7 @@
    "name": "✅ 🇩🇪_德国 (58)",
    "proto": "vless",
    "ok": true,
-   "latency": 0.37,
+   "latency": 0.361,
    "proxy": {
     "name": "✅ 🇩🇪_德国 (58)",
     "type": "vless",
@@ -9966,7 +9957,7 @@
     "proto": "vless",
     "peer": "insightfailover.ratethatrestaurant.org"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 370ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 361ms)"
   },
   {
    "name": "🇩🇪_德国 (6)",
@@ -10180,7 +10171,7 @@
      "grpc-service-name": "SJbu3BwzPpQdDbMxyRBQmevaj"
     }
    },
-   "detail": "Timeout"
+   "detail": "An error occurred in the delay test"
   },
   {
    "name": "🇳🇱NL_1|896KB/s",
@@ -10214,7 +10205,7 @@
    "name": "✅ HK香港(mibei77.com 米贝节点分享) (11)",
    "proto": "vless",
    "ok": true,
-   "latency": 0.974,
+   "latency": 0.316,
    "proxy": {
     "type": "vless",
     "name": "✅ HK香港(mibei77.com 米贝节点分享) (11)",
@@ -10239,13 +10230,13 @@
      "v2ray-http-upgrade": true
     }
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 974ms)"
+   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 316ms)"
   },
   {
    "name": "✅ RU俄罗斯(mibei77.com 米贝节点分享) (6)",
    "proto": "vless",
    "ok": true,
-   "latency": 0.396,
+   "latency": 0.324,
    "proxy": {
     "type": "vless",
     "name": "✅ RU俄罗斯(mibei77.com 米贝节点分享) (6)",
@@ -10270,7 +10261,7 @@
      "v2ray-http-upgrade": true
     }
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 396ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 324ms)"
   },
   {
    "name": "US美国(mibei77.com 米贝节点分享) (2)",
@@ -10363,7 +10354,7 @@
    "name": "✅ 🇩🇪_德国 (57)",
    "proto": "vless",
    "ok": true,
-   "latency": 0.363,
+   "latency": 0.38,
    "proxy": {
     "name": "✅ 🇩🇪_德国 (57)",
     "type": "vless",
@@ -10384,7 +10375,7 @@
     "proto": "vless",
     "peer": "insightfailover.ratethatrestaurant.org"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 363ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 380ms)"
   },
   {
    "name": "🇸🇨_塞舌尔 (6)",
@@ -10404,6 +10395,34 @@
     "security_scheme": "tls",
     "proto": "vless",
     "peer": "45.145.56.78"
+   },
+   "detail": "An error occurred in the delay test"
+  },
+  {
+   "name": "⚡ b2n.ir/v2ray-configs | 755",
+   "proto": "vless",
+   "ok": false,
+   "latency": 0.0,
+   "proxy": {
+    "name": "⚡ b2n.ir/v2ray-configs | 755",
+    "type": "vless",
+    "server": "mail.stargazing.wiki",
+    "port": 443,
+    "uuid": "106a7dd1-8701-4016-82fb-eb75226390ff",
+    "flow": "xtls-rprx-vision",
+    "tls": true,
+    "network": "tcp",
+    "sni": "mail.stargazing.wiki",
+    "servername": "mail.stargazing.wiki",
+    "reality-opts": {
+     "public-key": "22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo",
+     "short-id": "",
+     "spider-x": "",
+     "fingerprint": "firefox"
+    },
+    "security_scheme": "reality",
+    "proto": "vless",
+    "peer": "mail.stargazing.wiki"
    },
    "detail": "An error occurred in the delay test"
   },
@@ -10435,13 +10454,13 @@
    "detail": "Timeout"
   },
   {
-   "name": "NL荷兰(mibei77.com 米贝节点分享) (5)",
+   "name": "✅ NL荷兰(mibei77.com 米贝节点分享) (5)",
    "proto": "vless",
    "ok": true,
-   "latency": 0.295,
+   "latency": 0.344,
    "proxy": {
     "type": "vless",
-    "name": "NL荷兰(mibei77.com 米贝节点分享) (5)",
+    "name": "✅ NL荷兰(mibei77.com 米贝节点分享) (5)",
     "server": "mskmmg.dynv6.net",
     "port": 443,
     "uuid": "31bb50c4-06cf-43f0-a599-71cc3e76dc10",
@@ -10458,7 +10477,7 @@
      }
     }
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 295ms)"
+   "detail": "ok via https://www.google.com/generate_204 (delay 344ms)"
   },
   {
    "name": "US美国(mibei77.com 米贝节点分享) (25)",
@@ -10746,12 +10765,12 @@
    "detail": "Timeout"
   },
   {
-   "name": "🇺🇸_美国 (34)",
+   "name": "✅ 🇺🇸_美国 (34)",
    "proto": "vless",
-   "ok": true,
-   "latency": 0.447,
+   "ok": false,
+   "latency": 0.0,
    "proxy": {
-    "name": "🇺🇸_美国 (34)",
+    "name": "✅ 🇺🇸_美国 (34)",
     "type": "vless",
     "server": "tt.hysenvedio.top",
     "port": 443,
@@ -10764,7 +10783,34 @@
     "proto": "vless",
     "peer": "tt.hysenvedio.top"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 447ms)"
+   "detail": "Timeout"
+  },
+  {
+   "name": "🇺🇸 美国 | USA",
+   "proto": "vless",
+   "ok": false,
+   "latency": 0.0,
+   "proxy": {
+    "name": "🇺🇸 美国 | USA",
+    "type": "vless",
+    "server": "u0.w-2.de5.net",
+    "port": 443,
+    "uuid": "978a52ab-646a-4460-a5a4-8a57e0c2085b",
+    "tls": true,
+    "network": "ws",
+    "sni": "u0.w-2.de5.net",
+    "servername": "u0.w-2.de5.net",
+    "ws-opts": {
+     "path": "/cAZEFdwMKxCQ5Ururch94",
+     "headers": {
+      "Host": "u0.w-2.de5.net"
+     }
+    },
+    "security_scheme": "tls",
+    "proto": "vless",
+    "peer": "u0.w-2.de5.net"
+   },
+   "detail": "Timeout"
   },
   {
    "name": "🇩🇪DE_4|351KB/s|GPT⁺|NF|17%",
@@ -11141,7 +11187,7 @@
     },
     "udp": true
    },
-   "detail": "An error occurred in the delay test"
+   "detail": "Timeout"
   },
   {
    "name": "🇺🇸 美国 抗封线-2A",
@@ -11999,7 +12045,7 @@
     },
     "udp": true
    },
-   "detail": "Timeout"
+   "detail": "An error occurred in the delay test"
   },
   {
    "name": "10G试用智能线路-1D",
@@ -12023,6 +12069,33 @@
      }
     },
     "udp": true
+   },
+   "detail": "Timeout"
+  },
+  {
+   "name": "🇺🇸 美国 | USA_2",
+   "proto": "vless",
+   "ok": false,
+   "latency": 0.0,
+   "proxy": {
+    "name": "🇺🇸 美国 | USA_2",
+    "type": "vless",
+    "server": "x4.j-9.de5.net",
+    "port": 443,
+    "uuid": "978a52ab-646a-4460-a5a4-8a57e0c2085b",
+    "tls": true,
+    "network": "ws",
+    "sni": "x4.j-9.de5.net",
+    "servername": "x4.j-9.de5.net",
+    "ws-opts": {
+     "path": "/cAZEFdwMKxCQ5Ururch94",
+     "headers": {
+      "Host": "x4.j-9.de5.net"
+     }
+    },
+    "security_scheme": "tls",
+    "proto": "vless",
+    "peer": "x4.j-9.de5.net"
    },
    "detail": "Timeout"
   },
@@ -12245,6 +12318,63 @@
    "detail": "Timeout"
   },
   {
+   "name": "🏁RELAY-154.92.9.156-7876",
+   "proto": "vmess",
+   "ok": false,
+   "latency": 0.0,
+   "proxy": {
+    "name": "🏁RELAY-154.92.9.156-7876",
+    "type": "vmess",
+    "server": "154.92.9.156",
+    "port": 80,
+    "uuid": "dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3",
+    "alterId": 0,
+    "cipher": "auto",
+    "tls": false,
+    "network": "ws",
+    "ws-opts": {
+     "path": "/blue",
+     "headers": {
+      "Host": "154.92.9.156"
+     }
+    },
+    "security_scheme": "none",
+    "sni": "154.92.9.156",
+    "proto": "vmess",
+    "peer": "154.92.9.156"
+   },
+   "detail": "An error occurred in the delay test"
+  },
+  {
+   "name": "🇨🇦_加拿大 (3)",
+   "proto": "vmess",
+   "ok": false,
+   "latency": 0.0,
+   "proxy": {
+    "name": "🇨🇦_加拿大 (3)",
+    "type": "vmess",
+    "server": "158.51.123.34",
+    "port": 443,
+    "uuid": "ee716238-0808-4db5-a6be-145dab475114",
+    "alterId": 0,
+    "cipher": "auto",
+    "tls": true,
+    "network": "ws",
+    "ws-opts": {
+     "path": "/linkvws",
+     "headers": {
+      "Host": "avgobeat.org"
+     }
+    },
+    "servername": "avgobeat.org",
+    "security_scheme": "tls",
+    "sni": "avgobeat.org",
+    "proto": "vmess",
+    "peer": "avgobeat.org"
+   },
+   "detail": "Timeout"
+  },
+  {
    "name": "🇯🇵_日本 (4)",
    "proto": "vmess",
    "ok": false,
@@ -12375,12 +12505,12 @@
    "detail": "An error occurred in the delay test"
   },
   {
-   "name": "🇺🇸 美国 | USA_3",
+   "name": "🇺🇸 美国 | USA_5",
    "proto": "vmess",
    "ok": false,
    "latency": 0.0,
    "proxy": {
-    "name": "🇺🇸 美国 | USA_3",
+    "name": "🇺🇸 美国 | USA_5",
     "type": "vmess",
     "server": "172.245.106.236",
     "port": 52080,
@@ -12530,7 +12660,7 @@
    "name": "✅ 🇺🇸_美国 (4)",
    "proto": "vmess",
    "ok": true,
-   "latency": 0.308,
+   "latency": 0.312,
    "proxy": {
     "name": "✅ 🇺🇸_美国 (4)",
     "type": "vmess",
@@ -12553,7 +12683,7 @@
     "proto": "vmess",
     "peer": "avgobeat.org"
    },
-   "detail": "ok via https://www.google.com/generate_204 (delay 308ms)"
+   "detail": "ok via https://www.cloudflare.com/cdn-cgi/trace (delay 312ms)"
   },
   {
    "name": "🇺🇸_美国 (14)",
@@ -13107,6 +13237,35 @@
    "detail": "An error occurred in the delay test"
   },
   {
+   "name": "🇨🇦_加拿大 (2)",
+   "proto": "vmess",
+   "ok": false,
+   "latency": 0.0,
+   "proxy": {
+    "name": "🇨🇦_加拿大 (2)",
+    "type": "vmess",
+    "server": "avgobeat.org",
+    "port": 443,
+    "uuid": "ee716238-0808-4db5-a6be-145dab475114",
+    "alterId": 0,
+    "cipher": "auto",
+    "tls": true,
+    "network": "ws",
+    "ws-opts": {
+     "path": "/linkvws",
+     "headers": {
+      "Host": "avgobeat.org"
+     }
+    },
+    "servername": "avgobeat.org",
+    "security_scheme": "tls",
+    "sni": "avgobeat.org",
+    "proto": "vmess",
+    "peer": "avgobeat.org"
+   },
+   "detail": "Timeout"
+  },
+  {
    "name": "🇭🇰_香港 (4)",
    "proto": "vmess",
    "ok": false,
@@ -13260,6 +13419,34 @@
     "sni": "lg10.cfcdn1.xyz",
     "proto": "vmess",
     "peer": "lg10.cfcdn1.xyz"
+   },
+   "detail": "An error occurred in the delay test"
+  },
+  {
+   "name": "US 🇺🇸 | @Raydikalx | 8762D2",
+   "proto": "vmess",
+   "ok": false,
+   "latency": 0.0,
+   "proxy": {
+    "name": "US 🇺🇸 | @Raydikalx | 8762D2",
+    "type": "vmess",
+    "server": "node.socks5.kdns.fr",
+    "port": 443,
+    "uuid": "de2b04aa-cc4d-4bc8-86e2-eca350671ea8",
+    "alterId": 0,
+    "cipher": "auto",
+    "tls": true,
+    "network": "ws",
+    "ws-opts": {
+     "path": "/de2b04aa-cc4d-4bc8-86e2-eca350671ea8-vm",
+     "headers": {
+      "Host": "hawaiian-bald-shed-goes.trycloudflare.com"
+     }
+    },
+    "security_scheme": "tls",
+    "sni": "hawaiian-bald-shed-goes.trycloudflare.com",
+    "proto": "vmess",
+    "peer": "hawaiian-bald-shed-goes.trycloudflare.com"
    },
    "detail": "An error occurred in the delay test"
   },
@@ -13425,34 +13612,6 @@
     "peer": "us-23.hihu.net"
    },
    "detail": "Timeout"
-  },
-  {
-   "name": "🇺🇸US-104.219.250.37-2459",
-   "proto": "vmess",
-   "ok": false,
-   "latency": 0.0,
-   "proxy": {
-    "name": "🇺🇸US-104.219.250.37-2459",
-    "type": "vmess",
-    "server": "us3.31vpn.com",
-    "port": 443,
-    "uuid": "2ef64dc8-ca3c-45b8-ad5f-20871452143b",
-    "alterId": 0,
-    "cipher": "auto",
-    "tls": true,
-    "network": "ws",
-    "ws-opts": {
-     "path": "/fastssh/3102637493qqcom/626cf7d8bd49b/",
-     "headers": {
-      "Host": "us3.31vpn.com"
-     }
-    },
-    "security_scheme": "tls",
-    "sni": "us3.31vpn.com",
-    "proto": "vmess",
-    "peer": "us3.31vpn.com"
-   },
-   "detail": "An error occurred in the delay test"
   },
   {
    "name": "🇺🇸US-76.223.120.82-4940",
